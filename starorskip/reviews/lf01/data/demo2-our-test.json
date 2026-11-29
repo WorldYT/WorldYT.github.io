@@ -1,0 +1,92 @@
+{
+ "after_add_3": [
+  {
+   "items": 3,
+   "completed": 0,
+   "count": "3 items left"
+  },
+  {
+   "items": 3,
+   "completed": 0,
+   "count": "3 items left"
+  }
+ ],
+ "after_complete_1": [
+  {
+   "items": 3,
+   "completed": 1,
+   "count": "2 items left"
+  },
+  {
+   "items": 3,
+   "completed": 1,
+   "count": "2 items left"
+  }
+ ],
+ "filter_active": [
+  {
+   "items": 2,
+   "completed": 0,
+   "count": "2 items left"
+  },
+  {
+   "items": 2,
+   "completed": 0,
+   "count": "2 items left"
+  }
+ ],
+ "filter_completed": [
+  {
+   "items": 1,
+   "completed": 1,
+   "count": "2 items left"
+  },
+  {
+   "items": 1,
+   "completed": 1,
+   "count": "2 items left"
+  }
+ ],
+ "edited": [
+  "Film the Craft Anything review (STAR IT?)",
+  "Post the verdict (STAR IT?)"
+ ],
+ "after_clear_completed": [
+  {
+   "items": 2,
+   "completed": 0,
+   "count": "2 items left"
+  },
+  {
+   "items": 2,
+   "completed": 0,
+   "count": "2 items left"
+  }
+ ],
+ "after_delete": [
+  {
+   "items": 1,
+   "completed": 0,
+   "count": "1 item left"
+  },
+  {
+   "items": 1,
+   "completed": 0,
+   "count": "1 item left"
+  }
+ ],
+ "after_reload": [
+  {
+   "items": 0,
+   "completed": 0,
+   "count": "0 items left"
+  },
+  {
+   "items": 1,
+   "completed": 0,
+   "count": "1 item left"
+  }
+ ],
+ "pass": false,
+ "time": "Tue Nov 24 2026 19:56:34 GMT-0600 (Central Standard Time)"
+}
