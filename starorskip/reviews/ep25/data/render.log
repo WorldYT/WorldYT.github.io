@@ -1,0 +1,1274 @@
+START chunked render Thu Nov 26 11:38:19 CST 2026 mem=1.80G
+mem ok 1.80G
+RENDER 0-59 mem=1.80G 11:38:19
+Getting composition
+Composition          ep18-trial-22s
+Codec                h264
+Output               .render/ep18-trial-22s-chunks/0000-0059.mp4
+Concurrency          1x
+Rendered 0/60
+Rendered 1/60, time remaining: 4m 21s
+Rendered 2/60, time remaining: 2m 43s
+Rendered 3/60, time remaining: 2m 19s
+Rendered 4/60, time remaining: 2m 2s
+Rendered 5/60, time remaining: 1m 59s
+Rendered 6/60, time remaining: 1m 49s
+Rendered 7/60, time remaining: 1m 50s
+Rendered 8/60, time remaining: 1m 47s
+Rendered 9/60, time remaining: 1m 42s
+Rendered 10/60, time remaining: 1m 38s
+Rendered 11/60, time remaining: 1m 33s
+Rendered 12/60, time remaining: 1m 29s
+Rendered 13/60, time remaining: 1m 26s
+Rendered 14/60, time remaining: 1m 22s
+Rendered 15/60, time remaining: 1m 18s
+Rendered 16/60, time remaining: 1m 17s
+Rendered 17/60, time remaining: 1m 15s
+Rendered 18/60, time remaining: 1m 13s
+Rendered 19/60, time remaining: 1m 11s
+Rendered 20/60, time remaining: 1m 9s
+Rendered 21/60, time remaining: 1m 10s
+Rendered 22/60, time remaining: 1m 9s
+Rendered 23/60, time remaining: 1m 9s
+Rendered 24/60, time remaining: 1m 8s
+Rendered 25/60, time remaining: 1m 8s
+Rendered 26/60, time remaining: 1m 8s
+Rendered 27/60, time remaining: 1m 7s
+Rendered 28/60, time remaining: 1m 6s
+Rendered 29/60, time remaining: 1m 5s
+Rendered 30/60, time remaining: 1m 4s
+Rendered 31/60, time remaining: 1m 4s
+Rendered 32/60, time remaining: 1m 2s
+Rendered 33/60, time remaining: 1m 0s
+Rendered 34/60, time remaining: 59s
+Rendered 35/60, time remaining: 57s
+Rendered 36/60, time remaining: 55s
+Rendered 37/60, time remaining: 55s
+Rendered 38/60, time remaining: 1m 3s
+Rendered 39/60, time remaining: 1m 0s
+Rendered 40/60, time remaining: 56s
+Rendered 41/60, time remaining: 53s
+Rendered 42/60, time remaining: 50s
+Rendered 42/60, time remaining: 50s
+Rendered 42/60, time remaining: 50s
+Rendered 42/60, time remaining: 50s
+Rendered 42/60, time remaining: 50s
+Rendered 42/60, time remaining: 50s
+Rendered 42/60, time remaining: 50s
+Rendered 43/60, time remaining: 48s
+Rendered 43/60, time remaining: 48s
+Rendered 43/60, time remaining: 48s
+Rendered 43/60, time remaining: 48s
+Rendered 43/60, time remaining: 48s
+Rendered 43/60, time remaining: 48s
+Rendered 43/60, time remaining: 48s
+Rendered 43/60, time remaining: 48s
+Rendered 43/60, time remaining: 48s
+Rendered 44/60, time remaining: 45s
+Rendered 44/60, time remaining: 45s
+Rendered 44/60, time remaining: 45s
+Rendered 44/60, time remaining: 45s
+Rendered 44/60, time remaining: 45s
+Rendered 44/60, time remaining: 45s
+Rendered 44/60, time remaining: 45s
+Rendered 44/60, time remaining: 45s
+Rendered 44/60, time remaining: 45s
+Rendered 44/60, time remaining: 45s
+Rendered 44/60, time remaining: 45s
+Rendered 45/60, time remaining: 43s
+Rendered 45/60, time remaining: 43s
+Rendered 45/60, time remaining: 43s
+Rendered 45/60, time remaining: 43s
+Rendered 45/60, time remaining: 43s
+Rendered 45/60, time remaining: 43s
+Rendered 45/60, time remaining: 43s
+Rendered 45/60, time remaining: 43s
+Rendered 45/60, time remaining: 43s
+Rendered 45/60, time remaining: 43s
+Rendered 45/60, time remaining: 43s
+Rendered 45/60, time remaining: 43s
+Rendered 45/60, time remaining: 43s
+Rendered 45/60, time remaining: 43s
+Rendered 46/60, time remaining: 52s
+Rendered 46/60, time remaining: 52s
+Rendered 46/60, time remaining: 52s
+Rendered 46/60, time remaining: 52s
+Rendered 46/60, time remaining: 52s
+Rendered 46/60, time remaining: 52s
+Rendered 47/60, time remaining: 48s
+Rendered 47/60, time remaining: 48s
+Rendered 47/60, time remaining: 48s
+Rendered 47/60, time remaining: 48s
+Rendered 47/60, time remaining: 48s
+Rendered 47/60, time remaining: 48s
+Rendered 47/60, time remaining: 48s
+Rendered 47/60, time remaining: 48s
+Rendered 48/60, time remaining: 44s
+Rendered 48/60, time remaining: 44s
+Rendered 48/60, time remaining: 44s
+Rendered 48/60, time remaining: 44s
+Rendered 48/60, time remaining: 44s
+Rendered 48/60, time remaining: 44s
+Rendered 48/60, time remaining: 44s
+Rendered 49/60, time remaining: 40s
+Rendered 49/60, time remaining: 40s
+Rendered 49/60, time remaining: 40s
+Rendered 49/60, time remaining: 40s
+Rendered 49/60, time remaining: 40s
+Rendered 49/60, time remaining: 40s
+Rendered 49/60, time remaining: 40s
+Rendered 49/60, time remaining: 40s
+Rendered 50/60, time remaining: 36s
+Rendered 50/60, time remaining: 36s
+Rendered 50/60, time remaining: 36s
+Rendered 50/60, time remaining: 36s
+Rendered 50/60, time remaining: 36s
+Rendered 50/60, time remaining: 36s
+Rendered 50/60, time remaining: 36s
+Rendered 50/60, time remaining: 36s
+Rendered 50/60, time remaining: 36s
+Rendered 51/60, time remaining: 33s
+Rendered 51/60, time remaining: 33s
+Rendered 51/60, time remaining: 33s
+Rendered 51/60, time remaining: 33s
+Rendered 51/60, time remaining: 33s
+Rendered 51/60, time remaining: 33s
+Rendered 51/60, time remaining: 33s
+Rendered 51/60, time remaining: 33s
+Rendered 51/60, time remaining: 33s
+Rendered 52/60, time remaining: 31s
+Rendered 52/60, time remaining: 31s
+Rendered 52/60, time remaining: 31s
+Rendered 52/60, time remaining: 31s
+Rendered 52/60, time remaining: 31s
+Rendered 52/60, time remaining: 31s
+Rendered 52/60, time remaining: 31s
+Rendered 52/60, time remaining: 31s
+Rendered 52/60, time remaining: 31s
+Rendered 53/60, time remaining: 27s
+Rendered 53/60, time remaining: 27s
+Rendered 53/60, time remaining: 27s
+Rendered 53/60, time remaining: 27s
+Rendered 53/60, time remaining: 27s
+Rendered 53/60, time remaining: 27s
+Rendered 53/60, time remaining: 27s
+Rendered 54/60, time remaining: 23s
+Rendered 54/60, time remaining: 23s
+Rendered 54/60, time remaining: 23s
+Rendered 54/60, time remaining: 23s
+Rendered 54/60, time remaining: 23s
+Rendered 54/60, time remaining: 23s
+Rendered 54/60, time remaining: 23s
+Rendered 54/60, time remaining: 23s
+Rendered 55/60, time remaining: 19s
+Rendered 55/60, time remaining: 19s
+Rendered 55/60, time remaining: 19s
+Rendered 55/60, time remaining: 19s
+Rendered 55/60, time remaining: 19s
+Rendered 55/60, time remaining: 19s
+Rendered 55/60, time remaining: 19s
+Rendered 56/60, time remaining: 15s
+Rendered 56/60, time remaining: 15s
+Rendered 56/60, time remaining: 15s
+Rendered 56/60, time remaining: 15s
+Rendered 56/60, time remaining: 15s
+Rendered 56/60, time remaining: 15s
+Rendered 56/60, time remaining: 15s
+Rendered 57/60, time remaining: 11s
+Rendered 57/60, time remaining: 11s
+Rendered 57/60, time remaining: 11s
+Rendered 57/60, time remaining: 11s
+Rendered 57/60, time remaining: 11s
+Rendered 57/60, time remaining: 11s
+Rendered 57/60, time remaining: 11s
+Rendered 57/60, time remaining: 11s
+Rendered 57/60, time remaining: 11s
+Rendered 57/60, time remaining: 11s
+
+Error: Page crashed!
+    at Page._Page_onTargetCrashed (/workspace/starorskip/node_modules/@remotion/renderer/dist/browser/BrowserPage.js:370:24)
+    at /workspace/starorskip/node_modules/@remotion/renderer/dist/browser/BrowserPage.js:224:94
+    at /workspace/starorskip/node_modules/@remotion/renderer/dist/browser/mitt/index.js:40:17
+    at Array.forEach (<anonymous>)
+    at Object.emit (/workspace/starorskip/node_modules/@remotion/renderer/dist/browser/mitt/index.js:39:18)
+    at CDPSession.emit (/workspace/starorskip/node_modules/@remotion/renderer/dist/browser/EventEmitter.js:26:22)
+    at CDPSession._onMessage (/workspace/starorskip/node_modules/@remotion/renderer/dist/browser/Connection.js:222:18)
+    at Connection._Connection_onMessage (/workspace/starorskip/node_modules/@remotion/renderer/dist/browser/Connection.js:131:21)
+    at WebSocket.<anonymous> (/workspace/starorskip/node_modules/@remotion/renderer/dist/browser/NodeWebSocketTransport.js:55:32)
+    at callListener (/workspace/starorskip/node_modules/ws/lib/event-target.js:290:14)
+FAIL 0-59 rc=1
+retry 1 for 0-59 in 25s
+mem ok 1.95G
+RENDER 0-59 mem=1.98G 11:43:14
+Getting composition
+Composition          ep18-trial-22s
+Codec                h264
+Output               .render/ep18-trial-22s-chunks/0000-0059.mp4
+Concurrency          1x
+Rendered 0/60
+Rendered 1/60, time remaining: 7m 37s
+Rendered 2/60, time remaining: 6m 38s
+Rendered 3/60, time remaining: 6m 10s
+Rendered 4/60, time remaining: 5m 19s
+Rendered 5/60, time remaining: 5m 5s
+Rendered 6/60, time remaining: 4m 35s
+Rendered 7/60, time remaining: 4m 8s
+Rendered 8/60, time remaining: 3m 45s
+
+Error: Page crashed!
+    at Page._Page_onTargetCrashed (/workspace/starorskip/node_modules/@remotion/renderer/dist/browser/BrowserPage.js:370:24)
+    at /workspace/starorskip/node_modules/@remotion/renderer/dist/browser/BrowserPage.js:224:94
+    at /workspace/starorskip/node_modules/@remotion/renderer/dist/browser/mitt/index.js:40:17
+    at Array.forEach (<anonymous>)
+    at Object.emit (/workspace/starorskip/node_modules/@remotion/renderer/dist/browser/mitt/index.js:39:18)
+    at CDPSession.emit (/workspace/starorskip/node_modules/@remotion/renderer/dist/browser/EventEmitter.js:26:22)
+    at CDPSession._onMessage (/workspace/starorskip/node_modules/@remotion/renderer/dist/browser/Connection.js:222:18)
+    at Connection._Connection_onMessage (/workspace/starorskip/node_modules/@remotion/renderer/dist/browser/Connection.js:131:21)
+    at WebSocket.<anonymous> (/workspace/starorskip/node_modules/@remotion/renderer/dist/browser/NodeWebSocketTransport.js:55:32)
+    at callListener (/workspace/starorskip/node_modules/ws/lib/event-target.js:290:14)
+FAIL 0-59 rc=1
+retry 2 for 0-59 in 25s
+mem low 0.70G — waiting 20s (1)
+mem ok 1.52G
+RENDER 0-59 mem=1.52G 11:45:44
+Getting composition
+Composition          ep18-trial-22s
+Codec                h264
+Output               .render/ep18-trial-22s-chunks/0000-0059.mp4
+Concurrency          1x
+Rendered 0/60
+Rendered 1/60, time remaining: 4m 47s
+Rendered 2/60, time remaining: 3m 40s
+Rendered 3/60, time remaining: 3m 2s
+Rendered 4/60, time remaining: 2m 37s
+Rendered 5/60, time remaining: 2m 28s
+Rendered 6/60, time remaining: 2m 19s
+Rendered 7/60, time remaining: 2m 13s
+Rendered 8/60, time remaining: 2m 7s
+Rendered 9/60, time remaining: 2m 4s
+Rendered 10/60, time remaining: 1m 57s
+Rendered 11/60, time remaining: 1m 54s
+Rendered 12/60, time remaining: 1m 51s
+Rendered 13/60, time remaining: 1m 51s
+Rendered 14/60, time remaining: 1m 46s
+Rendered 15/60, time remaining: 1m 42s
+Rendered 16/60, time remaining: 1m 37s
+Rendered 17/60, time remaining: 1m 36s
+Rendered 18/60, time remaining: 1m 34s
+Rendered 19/60, time remaining: 1m 30s
+Rendered 20/60, time remaining: 1m 27s
+Rendered 21/60, time remaining: 1m 26s
+Rendered 22/60, time remaining: 1m 24s
+Rendered 23/60, time remaining: 1m 23s
+Rendered 24/60, time remaining: 1m 20s
+Rendered 25/60, time remaining: 1m 17s
+Rendered 26/60, time remaining: 1m 14s
+Rendered 27/60, time remaining: 1m 12s
+Rendered 28/60, time remaining: 1m 9s
+Rendered 29/60, time remaining: 1m 6s
+Rendered 30/60, time remaining: 1m 3s
+Rendered 31/60, time remaining: 1m 0s
+Rendered 32/60, time remaining: 58s
+Rendered 33/60, time remaining: 57s
+Rendered 34/60, time remaining: 56s
+Rendered 35/60, time remaining: 53s
+Rendered 36/60, time remaining: 52s
+Rendered 37/60, time remaining: 50s
+Rendered 38/60, time remaining: 48s
+Rendered 39/60, time remaining: 46s
+Rendered 40/60, time remaining: 44s
+Rendered 41/60, time remaining: 41s
+Rendered 42/60, time remaining: 38s
+Rendered 42/60, time remaining: 38s
+Rendered 42/60, time remaining: 38s
+Rendered 42/60, time remaining: 38s
+Rendered 42/60, time remaining: 38s
+Rendered 43/60, time remaining: 36s
+Rendered 43/60, time remaining: 36s
+Rendered 43/60, time remaining: 36s
+Rendered 43/60, time remaining: 36s
+Rendered 43/60, time remaining: 36s
+Rendered 43/60, time remaining: 36s
+Rendered 43/60, time remaining: 36s
+Rendered 44/60, time remaining: 35s
+Rendered 44/60, time remaining: 35s
+Rendered 44/60, time remaining: 35s
+Rendered 44/60, time remaining: 35s
+Rendered 44/60, time remaining: 35s
+Rendered 44/60, time remaining: 35s
+Rendered 45/60, time remaining: 33s
+Rendered 45/60, time remaining: 33s
+Rendered 45/60, time remaining: 33s
+Rendered 45/60, time remaining: 33s
+Rendered 45/60, time remaining: 33s
+Rendered 45/60, time remaining: 33s
+Rendered 46/60, time remaining: 30s
+Rendered 46/60, time remaining: 30s
+Rendered 46/60, time remaining: 30s
+Rendered 46/60, time remaining: 30s
+Rendered 46/60, time remaining: 30s
+Rendered 47/60, time remaining: 28s
+Rendered 47/60, time remaining: 28s
+Rendered 47/60, time remaining: 28s
+Rendered 47/60, time remaining: 28s
+Rendered 47/60, time remaining: 28s
+Rendered 48/60, time remaining: 26s
+Rendered 48/60, time remaining: 26s
+Rendered 48/60, time remaining: 26s
+Rendered 48/60, time remaining: 26s
+Rendered 49/60, time remaining: 23s
+Rendered 49/60, time remaining: 23s
+Rendered 49/60, time remaining: 23s
+Rendered 49/60, time remaining: 23s
+Rendered 49/60, time remaining: 23s
+Rendered 49/60, time remaining: 23s
+Rendered 50/60, time remaining: 21s
+Rendered 50/60, time remaining: 21s
+Rendered 50/60, time remaining: 21s
+Rendered 50/60, time remaining: 21s
+Rendered 50/60, time remaining: 21s
+Rendered 51/60, time remaining: 19s
+Rendered 51/60, time remaining: 19s
+Rendered 51/60, time remaining: 19s
+Rendered 51/60, time remaining: 19s
+Rendered 51/60, time remaining: 19s
+Rendered 52/60, time remaining: 17s
+Rendered 52/60, time remaining: 17s
+Rendered 52/60, time remaining: 17s
+Rendered 52/60, time remaining: 17s
+Rendered 52/60, time remaining: 17s
+Rendered 53/60, time remaining: 15s
+Rendered 53/60, time remaining: 15s
+Rendered 53/60, time remaining: 15s
+Rendered 53/60, time remaining: 15s
+Rendered 53/60, time remaining: 15s
+Rendered 54/60, time remaining: 13s
+Rendered 54/60, time remaining: 13s
+Rendered 54/60, time remaining: 13s
+Rendered 54/60, time remaining: 13s
+Rendered 54/60, time remaining: 13s
+Rendered 55/60, time remaining: 10s
+Rendered 55/60, time remaining: 10s
+Rendered 55/60, time remaining: 10s
+Rendered 56/60, time remaining: 8s
+Rendered 56/60, time remaining: 8s
+Rendered 56/60, time remaining: 8s
+Rendered 56/60, time remaining: 8s
+Rendered 57/60, time remaining: 6s
+Rendered 57/60, time remaining: 6s
+Rendered 57/60, time remaining: 6s
+Rendered 57/60, time remaining: 6s
+Rendered 57/60, time remaining: 6s
+Rendered 57/60, time remaining: 6s
+Rendered 58/60, time remaining: 4s
+Rendered 58/60, time remaining: 4s
+Rendered 58/60, time remaining: 4s
+Rendered 58/60, time remaining: 4s
+Rendered 59/60, time remaining: 2s
+Rendered 59/60, time remaining: 2s
+Rendered 59/60, time remaining: 2s
+Rendered 59/60, time remaining: 2s
+Rendered 59/60, time remaining: 2s
+Rendered 59/60, time remaining: 2s
+Rendered 59/60, time remaining: 2s
+Rendered 59/60, time remaining: 2s
+Rendered 59/60, time remaining: 2s
+Rendered 59/60, time remaining: 2s
+Rendered 59/60, time remaining: 2s
+Encoded 2/60
+Encoded 2/60
+Encoded 13/60
+Encoded 15/60
+Encoded 18/60
+Encoded 30/60
+Encoded 40/60
+Encoded 48/60
+Encoded 60/60
++                    .render/ep18-trial-22s-chunks/0000-0059.mp4 661.6 kB
+OK 0-59 647K
+mem low 1.30G — waiting 20s (1)
+mem ok 1.84G
+RENDER 60-119 mem=1.84G 11:49:23
+Getting composition
+Composition          ep18-trial-22s
+Codec                h264
+Output               .render/ep18-trial-22s-chunks/0060-0119.mp4
+Concurrency          1x
+Rendered 0/60
+Rendered 1/60, time remaining: 3m 24s
+Rendered 2/60, time remaining: 2m 33s
+Rendered 3/60, time remaining: 2m 16s
+Rendered 4/60, time remaining: 1m 56s
+Rendered 5/60, time remaining: 1m 46s
+Rendered 6/60, time remaining: 1m 37s
+Rendered 7/60, time remaining: 1m 35s
+Rendered 8/60, time remaining: 1m 33s
+Rendered 9/60, time remaining: 1m 31s
+Rendered 10/60, time remaining: 1m 24s
+Rendered 11/60, time remaining: 1m 22s
+Rendered 12/60, time remaining: 1m 22s
+Rendered 13/60, time remaining: 1m 20s
+Rendered 14/60, time remaining: 1m 17s
+Rendered 15/60, time remaining: 1m 14s
+Rendered 16/60, time remaining: 1m 15s
+Rendered 17/60, time remaining: 1m 14s
+Rendered 18/60, time remaining: 1m 10s
+Rendered 19/60, time remaining: 1m 9s
+Rendered 20/60, time remaining: 1m 7s
+Rendered 21/60, time remaining: 1m 4s
+Rendered 22/60, time remaining: 1m 2s
+Rendered 23/60, time remaining: 1m 0s
+Rendered 24/60, time remaining: 59s
+Rendered 25/60, time remaining: 57s
+Rendered 26/60, time remaining: 55s
+Rendered 27/60, time remaining: 54s
+Rendered 28/60, time remaining: 53s
+Rendered 29/60, time remaining: 53s
+Rendered 30/60, time remaining: 51s
+Rendered 31/60, time remaining: 50s
+Rendered 32/60, time remaining: 49s
+Rendered 33/60, time remaining: 48s
+Rendered 34/60, time remaining: 46s
+Rendered 35/60, time remaining: 45s
+Rendered 36/60, time remaining: 43s
+Rendered 37/60, time remaining: 41s
+Rendered 38/60, time remaining: 40s
+Rendered 39/60, time remaining: 38s
+Rendered 40/60, time remaining: 36s
+Rendered 41/60, time remaining: 34s
+Rendered 42/60, time remaining: 32s
+Rendered 43/60, time remaining: 31s
+Rendered 44/60, time remaining: 29s
+Rendered 45/60, time remaining: 27s
+Rendered 46/60, time remaining: 25s
+Rendered 47/60, time remaining: 24s
+Rendered 48/60, time remaining: 22s
+Rendered 49/60, time remaining: 20s
+Rendered 50/60, time remaining: 18s
+Rendered 51/60, time remaining: 17s
+Rendered 52/60, time remaining: 15s
+Rendered 53/60, time remaining: 13s
+Rendered 54/60, time remaining: 11s
+Rendered 55/60, time remaining: 9s
+Rendered 56/60, time remaining: 7s
+Rendered 57/60, time remaining: 5s
+Rendered 58/60, time remaining: 3s
+Rendered 59/60, time remaining: 1s
+Rendered 60/60
+Rendered 60/60
+Rendered 60/60
+Rendered 60/60
+Rendered 60/60
+Rendered 60/60
+Encoded 14/60
+Encoded 34/60
+Encoded 41/60
+Encoded 48/60
+Encoded 60/60
++                    .render/ep18-trial-22s-chunks/0060-0119.mp4 395.3 kB
+OK 60-119 387K
+mem ok 1.57G
+RENDER 120-179 mem=1.57G 11:51:24
+Getting composition
+Composition          ep18-trial-22s
+Codec                h264
+Output               .render/ep18-trial-22s-chunks/0120-0179.mp4
+Concurrency          1x
+Rendered 0/60
+Rendered 1/60, time remaining: 3m 38s
+Rendered 2/60, time remaining: 2m 27s
+Rendered 3/60, time remaining: 2m 8s
+Rendered 4/60, time remaining: 2m 6s
+Rendered 5/60, time remaining: 2m 2s
+Rendered 6/60, time remaining: 1m 53s
+Rendered 7/60, time remaining: 1m 45s
+Rendered 8/60, time remaining: 1m 41s
+Rendered 9/60, time remaining: 1m 40s
+Rendered 10/60, time remaining: 1m 41s
+Rendered 11/60, time remaining: 1m 36s
+Rendered 12/60, time remaining: 1m 33s
+Rendered 13/60, time remaining: 1m 32s
+Rendered 14/60, time remaining: 1m 27s
+Rendered 15/60, time remaining: 1m 24s
+Rendered 16/60, time remaining: 1m 20s
+Rendered 17/60, time remaining: 1m 17s
+Rendered 18/60, time remaining: 1m 14s
+Rendered 19/60, time remaining: 1m 12s
+Rendered 20/60, time remaining: 1m 10s
+Rendered 21/60, time remaining: 1m 8s
+Rendered 22/60, time remaining: 1m 6s
+Rendered 23/60, time remaining: 1m 4s
+Rendered 24/60, time remaining: 1m 2s
+Rendered 25/60, time remaining: 1m 1s
+Rendered 26/60, time remaining: 58s
+Rendered 27/60, time remaining: 56s
+Rendered 28/60, time remaining: 54s
+Rendered 29/60, time remaining: 54s
+Rendered 30/60, time remaining: 52s
+Rendered 31/60, time remaining: 50s
+Rendered 32/60, time remaining: 49s
+Rendered 33/60, time remaining: 47s
+Rendered 34/60, time remaining: 45s
+Rendered 35/60, time remaining: 43s
+Rendered 36/60, time remaining: 41s
+Rendered 37/60, time remaining: 39s
+Rendered 38/60, time remaining: 37s
+Rendered 39/60, time remaining: 35s
+Rendered 40/60, time remaining: 33s
+Rendered 41/60, time remaining: 31s
+Rendered 42/60, time remaining: 30s
+Rendered 43/60, time remaining: 28s
+Rendered 44/60, time remaining: 26s
+Rendered 45/60, time remaining: 24s
+Rendered 46/60, time remaining: 22s
+Rendered 47/60, time remaining: 20s
+Rendered 48/60, time remaining: 19s
+Rendered 49/60, time remaining: 17s
+Rendered 50/60, time remaining: 16s
+Rendered 51/60, time remaining: 14s
+Rendered 52/60, time remaining: 13s
+Rendered 53/60, time remaining: 11s
+Rendered 54/60, time remaining: 9s
+Rendered 55/60, time remaining: 8s
+Rendered 56/60, time remaining: 6s
+Rendered 57/60, time remaining: 4s
+Rendered 58/60, time remaining: 3s
+Rendered 59/60, time remaining: 1s
+Rendered 60/60
+Rendered 60/60
+Rendered 60/60
+Rendered 60/60
+Rendered 60/60
+Rendered 60/60
+Encoded 12/60
+Encoded 38/60
+Encoded 48/60
+Encoded 60/60
++                    .render/ep18-trial-22s-chunks/0120-0179.mp4 367.6 kB
+OK 120-179 359K
+mem ok 2.47G
+RENDER 180-239 mem=2.47G 11:53:18
+Getting composition
+Composition          ep18-trial-22s
+Codec                h264
+Output               .render/ep18-trial-22s-chunks/0180-0239.mp4
+Concurrency          1x
+Rendered 0/60
+Rendered 1/60, time remaining: 4m 3s
+Rendered 2/60, time remaining: 3m 16s
+Rendered 3/60, time remaining: 2m 47s
+Rendered 4/60, time remaining: 2m 28s
+Rendered 5/60, time remaining: 2m 12s
+Rendered 6/60, time remaining: 2m 8s
+Rendered 7/60, time remaining: 2m 10s
+Rendered 8/60, time remaining: 2m 6s
+Rendered 9/60, time remaining: 2m 2s
+Rendered 10/60, time remaining: 1m 56s
+Rendered 11/60, time remaining: 1m 51s
+Rendered 12/60, time remaining: 1m 44s
+Rendered 13/60, time remaining: 1m 41s
+Rendered 14/60, time remaining: 1m 40s
+Rendered 15/60, time remaining: 1m 38s
+Rendered 16/60, time remaining: 1m 37s
+Rendered 17/60, time remaining: 1m 35s
+Rendered 18/60, time remaining: 1m 34s
+Rendered 19/60, time remaining: 1m 33s
+Rendered 20/60, time remaining: 1m 32s
+Rendered 21/60, time remaining: 1m 29s
+Rendered 22/60, time remaining: 1m 27s
+Rendered 23/60, time remaining: 1m 24s
+Rendered 24/60, time remaining: 1m 22s
+Rendered 25/60, time remaining: 1m 19s
+Rendered 26/60, time remaining: 1m 16s
+Rendered 27/60, time remaining: 1m 14s
+Rendered 28/60, time remaining: 1m 13s
+Rendered 29/60, time remaining: 1m 11s
+Rendered 30/60, time remaining: 1m 9s
+Rendered 31/60, time remaining: 1m 6s
+Rendered 32/60, time remaining: 1m 3s
+Rendered 33/60, time remaining: 1m 0s
+Rendered 34/60, time remaining: 58s
+Rendered 35/60, time remaining: 56s
+Rendered 36/60, time remaining: 53s
+Rendered 37/60, time remaining: 51s
+Rendered 38/60, time remaining: 49s
+Rendered 39/60, time remaining: 47s
+Rendered 40/60, time remaining: 44s
+Rendered 41/60, time remaining: 41s
+Rendered 42/60, time remaining: 39s
+Rendered 43/60, time remaining: 36s
+Rendered 44/60, time remaining: 34s
+Rendered 45/60, time remaining: 32s
+Rendered 46/60, time remaining: 30s
+Rendered 47/60, time remaining: 28s
+Rendered 48/60, time remaining: 25s
+Rendered 48/60, time remaining: 25s
+Rendered 48/60, time remaining: 25s
+Rendered 48/60, time remaining: 25s
+Rendered 49/60, time remaining: 23s
+Rendered 49/60, time remaining: 23s
+Rendered 49/60, time remaining: 23s
+Rendered 49/60, time remaining: 23s
+Rendered 50/60, time remaining: 21s
+Rendered 50/60, time remaining: 21s
+Rendered 50/60, time remaining: 21s
+Rendered 50/60, time remaining: 21s
+Rendered 51/60, time remaining: 18s
+Rendered 51/60, time remaining: 18s
+Rendered 51/60, time remaining: 18s
+Rendered 51/60, time remaining: 18s
+Rendered 51/60, time remaining: 18s
+Rendered 52/60, time remaining: 16s
+Rendered 52/60, time remaining: 16s
+Rendered 52/60, time remaining: 16s
+Rendered 53/60, time remaining: 14s
+Rendered 53/60, time remaining: 14s
+Rendered 53/60, time remaining: 14s
+Rendered 53/60, time remaining: 14s
+Rendered 54/60, time remaining: 12s
+Rendered 54/60, time remaining: 12s
+Rendered 54/60, time remaining: 12s
+Rendered 54/60, time remaining: 12s
+Rendered 54/60, time remaining: 12s
+Rendered 55/60, time remaining: 10s
+Rendered 55/60, time remaining: 10s
+Rendered 55/60, time remaining: 10s
+Rendered 55/60, time remaining: 10s
+Rendered 55/60, time remaining: 10s
+Rendered 56/60, time remaining: 8s
+Rendered 56/60, time remaining: 8s
+Rendered 56/60, time remaining: 8s
+Rendered 56/60, time remaining: 8s
+Rendered 56/60, time remaining: 8s
+Rendered 57/60, time remaining: 6s
+Rendered 57/60, time remaining: 6s
+Rendered 57/60, time remaining: 6s
+Rendered 57/60, time remaining: 6s
+Rendered 57/60, time remaining: 6s
+Rendered 58/60, time remaining: 4s
+Rendered 58/60, time remaining: 4s
+Rendered 58/60, time remaining: 4s
+Rendered 59/60, time remaining: 2s
+Rendered 59/60, time remaining: 2s
+Rendered 59/60, time remaining: 2s
+Encoded 2/60
+Encoded 2/60
+Encoded 18/60
+Encoded 35/60
+Encoded 48/60
+Encoded 60/60
++                    .render/ep18-trial-22s-chunks/0180-0239.mp4 662.3 kB
+OK 180-239 647K
+mem ok 2.51G
+RENDER 240-299 mem=2.51G 11:55:29
+Getting composition
+Composition          ep18-trial-22s
+Codec                h264
+Output               .render/ep18-trial-22s-chunks/0240-0299.mp4
+Concurrency          1x
+Rendered 0/60
+Rendered 1/60, time remaining: 4m 2s
+Rendered 2/60, time remaining: 2m 25s
+Rendered 3/60, time remaining: 2m 9s
+Rendered 4/60, time remaining: 1m 58s
+Rendered 5/60, time remaining: 1m 53s
+Rendered 6/60, time remaining: 1m 57s
+Rendered 7/60, time remaining: 1m 54s
+Rendered 8/60, time remaining: 1m 51s
+Rendered 9/60, time remaining: 1m 51s
+Rendered 10/60, time remaining: 1m 46s
+Rendered 11/60, time remaining: 1m 42s
+Rendered 12/60, time remaining: 1m 38s
+Rendered 13/60, time remaining: 1m 35s
+Rendered 14/60, time remaining: 1m 31s
+Rendered 15/60, time remaining: 1m 26s
+Rendered 16/60, time remaining: 1m 23s
+Rendered 17/60, time remaining: 1m 21s
+Rendered 18/60, time remaining: 1m 18s
+Rendered 19/60, time remaining: 1m 16s
+Rendered 20/60, time remaining: 1m 19s
+Rendered 21/60, time remaining: 1m 17s
+Rendered 22/60, time remaining: 1m 14s
+Rendered 23/60, time remaining: 1m 11s
+Rendered 24/60, time remaining: 1m 8s
+Rendered 25/60, time remaining: 1m 7s
+Rendered 26/60, time remaining: 1m 5s
+Rendered 27/60, time remaining: 1m 4s
+Rendered 28/60, time remaining: 1m 2s
+Rendered 29/60, time remaining: 1m 0s
+Rendered 30/60, time remaining: 58s
+Rendered 31/60, time remaining: 55s
+Rendered 32/60, time remaining: 54s
+Rendered 33/60, time remaining: 52s
+Rendered 34/60, time remaining: 49s
+Rendered 35/60, time remaining: 47s
+Rendered 36/60, time remaining: 45s
+Rendered 37/60, time remaining: 43s
+Rendered 38/60, time remaining: 41s
+Rendered 39/60, time remaining: 39s
+Rendered 40/60, time remaining: 38s
+Rendered 41/60, time remaining: 36s
+Rendered 41/60, time remaining: 36s
+Rendered 41/60, time remaining: 36s
+Rendered 41/60, time remaining: 36s
+Rendered 42/60, time remaining: 34s
+Rendered 42/60, time remaining: 34s
+Rendered 42/60, time remaining: 34s
+Rendered 42/60, time remaining: 34s
+Rendered 42/60, time remaining: 34s
+Rendered 43/60, time remaining: 32s
+Rendered 43/60, time remaining: 32s
+Rendered 43/60, time remaining: 32s
+Rendered 44/60, time remaining: 30s
+Rendered 44/60, time remaining: 30s
+Rendered 44/60, time remaining: 30s
+Rendered 45/60, time remaining: 27s
+Rendered 45/60, time remaining: 27s
+Rendered 45/60, time remaining: 27s
+Rendered 45/60, time remaining: 27s
+Rendered 46/60, time remaining: 25s
+Rendered 46/60, time remaining: 25s
+Rendered 46/60, time remaining: 25s
+Rendered 46/60, time remaining: 25s
+Rendered 46/60, time remaining: 25s
+Rendered 47/60, time remaining: 24s
+Rendered 47/60, time remaining: 24s
+Rendered 47/60, time remaining: 24s
+Rendered 47/60, time remaining: 24s
+Rendered 47/60, time remaining: 24s
+Rendered 47/60, time remaining: 24s
+Rendered 48/60, time remaining: 22s
+Rendered 48/60, time remaining: 22s
+Rendered 48/60, time remaining: 22s
+Rendered 48/60, time remaining: 22s
+Rendered 48/60, time remaining: 22s
+Rendered 49/60, time remaining: 20s
+Rendered 49/60, time remaining: 20s
+Rendered 49/60, time remaining: 20s
+Rendered 50/60, time remaining: 18s
+Rendered 50/60, time remaining: 18s
+Rendered 50/60, time remaining: 18s
+Rendered 50/60, time remaining: 18s
+Rendered 50/60, time remaining: 18s
+Rendered 51/60, time remaining: 16s
+Rendered 51/60, time remaining: 16s
+Rendered 51/60, time remaining: 16s
+Rendered 52/60, time remaining: 14s
+Rendered 52/60, time remaining: 14s
+Rendered 52/60, time remaining: 14s
+Rendered 53/60, time remaining: 12s
+Rendered 53/60, time remaining: 12s
+Rendered 53/60, time remaining: 12s
+Rendered 53/60, time remaining: 12s
+Rendered 54/60, time remaining: 10s
+Rendered 54/60, time remaining: 10s
+Rendered 54/60, time remaining: 10s
+Rendered 54/60, time remaining: 10s
+Rendered 55/60, time remaining: 9s
+Rendered 55/60, time remaining: 9s
+Rendered 55/60, time remaining: 9s
+Rendered 55/60, time remaining: 9s
+Rendered 56/60, time remaining: 7s
+Rendered 56/60, time remaining: 7s
+Rendered 56/60, time remaining: 7s
+Rendered 56/60, time remaining: 7s
+Rendered 57/60, time remaining: 5s
+Rendered 57/60, time remaining: 5s
+Rendered 57/60, time remaining: 5s
+Rendered 57/60, time remaining: 5s
+Rendered 57/60, time remaining: 5s
+Rendered 58/60, time remaining: 3s
+Rendered 58/60, time remaining: 3s
+Rendered 58/60, time remaining: 3s
+Rendered 58/60, time remaining: 3s
+Rendered 58/60, time remaining: 3s
+Rendered 59/60, time remaining: 1s
+Rendered 59/60, time remaining: 1s
+Rendered 59/60, time remaining: 1s
+Rendered 59/60, time remaining: 1s
+Rendered 59/60, time remaining: 1s
+Encoded 2/60
+Encoded 10/60
+Encoded 21/60
+Encoded 37/60
+Encoded 48/60
+Encoded 60/60
++                    .render/ep18-trial-22s-chunks/0240-0299.mp4 726 kB
+OK 240-299 709K
+mem ok 3.25G
+RENDER 300-359 mem=3.25G 11:57:26
+Getting composition
+Composition          ep18-trial-22s
+Codec                h264
+Output               .render/ep18-trial-22s-chunks/0300-0359.mp4
+Concurrency          1x
+Rendered 0/60
+Rendered 1/60, time remaining: 4m 7s
+Rendered 2/60, time remaining: 2m 43s
+Rendered 3/60, time remaining: 2m 24s
+Rendered 4/60, time remaining: 2m 16s
+Rendered 5/60, time remaining: 2m 3s
+Rendered 6/60, time remaining: 1m 55s
+Rendered 7/60, time remaining: 1m 43s
+Rendered 8/60, time remaining: 1m 35s
+Rendered 9/60, time remaining: 1m 30s
+Rendered 10/60, time remaining: 1m 29s
+Rendered 11/60, time remaining: 1m 27s
+Rendered 12/60, time remaining: 1m 23s
+Rendered 13/60, time remaining: 1m 22s
+Rendered 14/60, time remaining: 1m 21s
+Rendered 15/60, time remaining: 1m 18s
+Rendered 16/60, time remaining: 1m 17s
+Rendered 17/60, time remaining: 1m 14s
+Rendered 18/60, time remaining: 1m 11s
+Rendered 19/60, time remaining: 1m 8s
+Rendered 20/60, time remaining: 1m 6s
+Rendered 21/60, time remaining: 1m 4s
+Rendered 22/60, time remaining: 1m 2s
+Rendered 23/60, time remaining: 59s
+Rendered 24/60, time remaining: 57s
+Rendered 25/60, time remaining: 55s
+Rendered 26/60, time remaining: 55s
+Rendered 27/60, time remaining: 53s
+Rendered 28/60, time remaining: 52s
+Rendered 29/60, time remaining: 50s
+Rendered 30/60, time remaining: 48s
+Rendered 31/60, time remaining: 46s
+Rendered 32/60, time remaining: 44s
+Rendered 33/60, time remaining: 42s
+Rendered 34/60, time remaining: 40s
+Rendered 35/60, time remaining: 39s
+Rendered 36/60, time remaining: 37s
+Rendered 37/60, time remaining: 36s
+Rendered 38/60, time remaining: 34s
+Rendered 39/60, time remaining: 32s
+Rendered 40/60, time remaining: 30s
+Rendered 41/60, time remaining: 29s
+Rendered 42/60, time remaining: 27s
+Rendered 43/60, time remaining: 25s
+Rendered 44/60, time remaining: 24s
+Rendered 45/60, time remaining: 22s
+Rendered 46/60, time remaining: 21s
+Rendered 47/60, time remaining: 19s
+Rendered 48/60, time remaining: 18s
+Rendered 49/60, time remaining: 16s
+Rendered 50/60, time remaining: 15s
+Rendered 50/60, time remaining: 15s
+Rendered 50/60, time remaining: 15s
+Rendered 50/60, time remaining: 15s
+Rendered 50/60, time remaining: 15s
+Rendered 51/60, time remaining: 13s
+Rendered 51/60, time remaining: 13s
+Rendered 51/60, time remaining: 13s
+Rendered 51/60, time remaining: 13s
+Rendered 51/60, time remaining: 13s
+Rendered 52/60, time remaining: 12s
+Rendered 52/60, time remaining: 12s
+Rendered 52/60, time remaining: 12s
+Rendered 52/60, time remaining: 12s
+Rendered 52/60, time remaining: 12s
+Rendered 53/60, time remaining: 10s
+Rendered 53/60, time remaining: 10s
+Rendered 53/60, time remaining: 10s
+Rendered 54/60, time remaining: 9s
+Rendered 54/60, time remaining: 9s
+Rendered 54/60, time remaining: 9s
+Rendered 54/60, time remaining: 9s
+Rendered 55/60, time remaining: 7s
+Rendered 55/60, time remaining: 7s
+Rendered 55/60, time remaining: 7s
+Rendered 55/60, time remaining: 7s
+Rendered 56/60, time remaining: 6s
+Rendered 56/60, time remaining: 6s
+Rendered 56/60, time remaining: 6s
+Rendered 57/60, time remaining: 4s
+Rendered 57/60, time remaining: 4s
+Rendered 57/60, time remaining: 4s
+Rendered 58/60, time remaining: 3s
+Rendered 58/60, time remaining: 3s
+Rendered 58/60, time remaining: 3s
+Rendered 58/60, time remaining: 3s
+Rendered 59/60, time remaining: 1s
+Rendered 59/60, time remaining: 1s
+Rendered 59/60, time remaining: 1s
+Rendered 59/60, time remaining: 1s
+Rendered 59/60, time remaining: 1s
+Encoded 2/60
+Encoded 2/60
+Encoded 11/60
+Encoded 22/60
+Encoded 39/60
+Encoded 48/60
+Encoded 60/60
++                    .render/ep18-trial-22s-chunks/0300-0359.mp4 499.8 kB
+OK 300-359 489K
+mem ok 2.85G
+RENDER 360-419 mem=2.85G 11:59:06
+Getting composition
+Composition          ep18-trial-22s
+Codec                h264
+Output               .render/ep18-trial-22s-chunks/0360-0419.mp4
+Concurrency          1x
+Rendered 0/60
+Rendered 1/60, time remaining: 4m 57s
+Rendered 2/60, time remaining: 3m 0s
+Rendered 3/60, time remaining: 2m 28s
+Rendered 4/60, time remaining: 2m 8s
+Rendered 5/60, time remaining: 1m 56s
+Rendered 6/60, time remaining: 1m 45s
+Rendered 7/60, time remaining: 1m 35s
+Rendered 8/60, time remaining: 1m 30s
+Rendered 9/60, time remaining: 1m 27s
+Rendered 10/60, time remaining: 1m 22s
+Rendered 11/60, time remaining: 1m 18s
+Rendered 12/60, time remaining: 1m 16s
+Rendered 13/60, time remaining: 1m 12s
+Rendered 14/60, time remaining: 1m 15s
+Rendered 15/60, time remaining: 1m 13s
+Rendered 16/60, time remaining: 1m 12s
+Rendered 17/60, time remaining: 1m 12s
+Rendered 18/60, time remaining: 1m 10s
+Rendered 19/60, time remaining: 1m 7s
+Rendered 20/60, time remaining: 1m 4s
+Rendered 21/60, time remaining: 1m 2s
+Rendered 22/60, time remaining: 59s
+Rendered 23/60, time remaining: 58s
+Rendered 24/60, time remaining: 56s
+Rendered 25/60, time remaining: 54s
+Rendered 26/60, time remaining: 52s
+Rendered 27/60, time remaining: 50s
+Rendered 28/60, time remaining: 49s
+Rendered 29/60, time remaining: 47s
+Rendered 30/60, time remaining: 46s
+Rendered 31/60, time remaining: 45s
+Rendered 32/60, time remaining: 43s
+Rendered 33/60, time remaining: 40s
+Rendered 34/60, time remaining: 39s
+Rendered 35/60, time remaining: 37s
+Rendered 36/60, time remaining: 35s
+Rendered 37/60, time remaining: 34s
+Rendered 38/60, time remaining: 32s
+Rendered 39/60, time remaining: 31s
+Rendered 40/60, time remaining: 29s
+Rendered 41/60, time remaining: 28s
+Rendered 42/60, time remaining: 27s
+Rendered 43/60, time remaining: 25s
+Rendered 44/60, time remaining: 23s
+Rendered 45/60, time remaining: 22s
+Rendered 46/60, time remaining: 20s
+Rendered 47/60, time remaining: 19s
+Rendered 48/60, time remaining: 17s
+Rendered 48/60, time remaining: 17s
+Rendered 48/60, time remaining: 17s
+Rendered 49/60, time remaining: 16s
+Rendered 49/60, time remaining: 16s
+Rendered 49/60, time remaining: 16s
+Rendered 49/60, time remaining: 16s
+Rendered 50/60, time remaining: 14s
+Rendered 50/60, time remaining: 14s
+Rendered 50/60, time remaining: 14s
+Rendered 50/60, time remaining: 14s
+Rendered 50/60, time remaining: 14s
+Rendered 51/60, time remaining: 13s
+Rendered 51/60, time remaining: 13s
+Rendered 51/60, time remaining: 13s
+Rendered 51/60, time remaining: 13s
+Rendered 52/60, time remaining: 11s
+Rendered 52/60, time remaining: 11s
+Rendered 52/60, time remaining: 11s
+Rendered 52/60, time remaining: 11s
+Rendered 52/60, time remaining: 11s
+Rendered 53/60, time remaining: 10s
+Rendered 53/60, time remaining: 10s
+Rendered 53/60, time remaining: 10s
+Rendered 54/60, time remaining: 8s
+Rendered 54/60, time remaining: 8s
+Rendered 54/60, time remaining: 8s
+Rendered 54/60, time remaining: 8s
+Rendered 55/60, time remaining: 7s
+Rendered 55/60, time remaining: 7s
+Rendered 55/60, time remaining: 7s
+Rendered 55/60, time remaining: 7s
+Rendered 56/60, time remaining: 5s
+Rendered 56/60, time remaining: 5s
+Rendered 56/60, time remaining: 5s
+Rendered 57/60, time remaining: 4s
+Rendered 57/60, time remaining: 4s
+Rendered 57/60, time remaining: 4s
+Rendered 57/60, time remaining: 4s
+Rendered 58/60, time remaining: 2s
+Rendered 58/60, time remaining: 2s
+Rendered 58/60, time remaining: 2s
+Rendered 58/60, time remaining: 2s
+Rendered 59/60, time remaining: 1s
+Rendered 59/60, time remaining: 1s
+Rendered 59/60, time remaining: 1s
+Encoded 2/60
+Encoded 11/60
+Encoded 30/60
+Encoded 48/60
+Encoded 60/60
++                    .render/ep18-trial-22s-chunks/0360-0419.mp4 612.9 kB
+OK 360-419 599K
+mem ok 3.77G
+RENDER 420-479 mem=3.77G 12:00:44
+Getting composition
+Composition          ep18-trial-22s
+Codec                h264
+Output               .render/ep18-trial-22s-chunks/0420-0479.mp4
+Concurrency          1x
+Rendered 0/60
+Rendered 1/60, time remaining: 4m 10s
+Rendered 2/60, time remaining: 2m 36s
+Rendered 3/60, time remaining: 2m 7s
+Rendered 4/60, time remaining: 1m 50s
+Rendered 5/60, time remaining: 1m 41s
+Rendered 6/60, time remaining: 1m 39s
+Rendered 7/60, time remaining: 1m 36s
+Rendered 8/60, time remaining: 1m 32s
+Rendered 9/60, time remaining: 1m 32s
+Rendered 10/60, time remaining: 1m 33s
+Rendered 11/60, time remaining: 1m 27s
+Rendered 12/60, time remaining: 1m 23s
+Rendered 13/60, time remaining: 1m 20s
+Rendered 14/60, time remaining: 1m 17s
+Rendered 15/60, time remaining: 1m 13s
+Rendered 16/60, time remaining: 1m 9s
+Rendered 17/60, time remaining: 1m 6s
+Rendered 18/60, time remaining: 1m 3s
+Rendered 19/60, time remaining: 1m 0s
+Rendered 20/60, time remaining: 57s
+Rendered 21/60, time remaining: 56s
+Rendered 22/60, time remaining: 54s
+Rendered 23/60, time remaining: 54s
+Rendered 24/60, time remaining: 51s
+Rendered 25/60, time remaining: 49s
+Rendered 26/60, time remaining: 48s
+Rendered 27/60, time remaining: 46s
+Rendered 28/60, time remaining: 44s
+Rendered 29/60, time remaining: 42s
+Rendered 30/60, time remaining: 40s
+Rendered 31/60, time remaining: 39s
+Rendered 32/60, time remaining: 37s
+Rendered 33/60, time remaining: 36s
+Rendered 34/60, time remaining: 34s
+Rendered 35/60, time remaining: 32s
+Rendered 36/60, time remaining: 31s
+Rendered 37/60, time remaining: 29s
+Rendered 38/60, time remaining: 28s
+Rendered 39/60, time remaining: 27s
+Rendered 40/60, time remaining: 26s
+Rendered 41/60, time remaining: 24s
+Rendered 42/60, time remaining: 23s
+Rendered 43/60, time remaining: 21s
+Rendered 44/60, time remaining: 20s
+Rendered 45/60, time remaining: 19s
+Rendered 46/60, time remaining: 17s
+Rendered 47/60, time remaining: 16s
+Rendered 48/60, time remaining: 14s
+Rendered 49/60, time remaining: 13s
+Rendered 50/60, time remaining: 12s
+Rendered 51/60, time remaining: 11s
+Rendered 52/60, time remaining: 9s
+Rendered 53/60, time remaining: 8s
+Rendered 54/60, time remaining: 7s
+Rendered 55/60, time remaining: 6s
+Rendered 56/60, time remaining: 4s
+Rendered 57/60, time remaining: 3s
+Rendered 58/60, time remaining: 2s
+Rendered 58/60, time remaining: 2s
+Rendered 59/60, time remaining: 1s
+Rendered 59/60, time remaining: 1s
+Rendered 59/60, time remaining: 1s
+Rendered 60/60
+Encoded 2/60
+Encoded 17/60
+Encoded 48/60
+Encoded 60/60
++                    .render/ep18-trial-22s-chunks/0420-0479.mp4 405.8 kB
+OK 420-479 397K
+mem ok 5.96G
+RENDER 480-539 mem=5.96G 12:02:04
+Getting composition
+Composition          ep18-trial-22s
+Codec                h264
+Output               .render/ep18-trial-22s-chunks/0480-0539.mp4
+Concurrency          1x
+Rendered 0/60
+Rendered 1/60, time remaining: 2m 22s
+Rendered 2/60, time remaining: 1m 48s
+Rendered 3/60, time remaining: 1m 31s
+Rendered 4/60, time remaining: 1m 14s
+Rendered 5/60, time remaining: 1m 9s
+Rendered 6/60, time remaining: 1m 5s
+Rendered 7/60, time remaining: 1m 0s
+Rendered 8/60, time remaining: 56s
+Rendered 9/60, time remaining: 54s
+Rendered 10/60, time remaining: 51s
+Rendered 11/60, time remaining: 50s
+Rendered 12/60, time remaining: 47s
+Rendered 13/60, time remaining: 46s
+Rendered 14/60, time remaining: 45s
+Rendered 15/60, time remaining: 43s
+Rendered 16/60, time remaining: 41s
+Rendered 17/60, time remaining: 40s
+Rendered 18/60, time remaining: 40s
+Rendered 19/60, time remaining: 39s
+Rendered 20/60, time remaining: 39s
+Rendered 21/60, time remaining: 37s
+Rendered 22/60, time remaining: 36s
+Rendered 23/60, time remaining: 35s
+Rendered 24/60, time remaining: 35s
+Rendered 25/60, time remaining: 33s
+Rendered 26/60, time remaining: 32s
+Rendered 27/60, time remaining: 32s
+Rendered 28/60, time remaining: 30s
+Rendered 29/60, time remaining: 30s
+Rendered 30/60, time remaining: 29s
+Rendered 31/60, time remaining: 28s
+Rendered 32/60, time remaining: 27s
+Rendered 33/60, time remaining: 26s
+Rendered 34/60, time remaining: 25s
+Rendered 35/60, time remaining: 25s
+Rendered 36/60, time remaining: 24s
+Rendered 37/60, time remaining: 23s
+Rendered 38/60, time remaining: 22s
+Rendered 39/60, time remaining: 21s
+Rendered 40/60, time remaining: 20s
+Rendered 41/60, time remaining: 19s
+Rendered 42/60, time remaining: 18s
+Rendered 43/60, time remaining: 17s
+Rendered 44/60, time remaining: 16s
+Rendered 45/60, time remaining: 15s
+Rendered 46/60, time remaining: 14s
+Rendered 47/60, time remaining: 13s
+Rendered 48/60, time remaining: 12s
+Rendered 49/60, time remaining: 11s
+Rendered 50/60, time remaining: 10s
+Rendered 51/60, time remaining: 9s
+Rendered 52/60, time remaining: 8s
+Rendered 53/60, time remaining: 7s
+Rendered 54/60, time remaining: 6s
+Rendered 55/60, time remaining: 5s
+Rendered 56/60, time remaining: 4s
+Rendered 57/60, time remaining: 3s
+Rendered 58/60, time remaining: 2s
+Rendered 59/60, time remaining: 1s
+Rendered 60/60
+Rendered 60/60
+Rendered 60/60
+Rendered 60/60
+Encoded 10/60
+Encoded 21/60
+Encoded 40/60
+Encoded 48/60
+Encoded 60/60
++                    .render/ep18-trial-22s-chunks/0480-0539.mp4 358.5 kB
+OK 480-539 351K
+mem ok 5.01G
+RENDER 540-599 mem=5.01G 12:03:16
+Getting composition
+Composition          ep18-trial-22s
+Codec                h264
+Output               .render/ep18-trial-22s-chunks/0540-0599.mp4
+Concurrency          1x
+Rendered 0/60
+Rendered 1/60, time remaining: 3m 39s
+Rendered 2/60, time remaining: 2m 17s
+Rendered 3/60, time remaining: 1m 50s
+Rendered 4/60, time remaining: 1m 34s
+Rendered 5/60, time remaining: 1m 33s
+Rendered 6/60, time remaining: 1m 32s
+Rendered 7/60, time remaining: 1m 26s
+Rendered 8/60, time remaining: 1m 28s
+Rendered 9/60, time remaining: 1m 27s
+Rendered 10/60, time remaining: 1m 24s
+Rendered 11/60, time remaining: 1m 24s
+Rendered 12/60, time remaining: 1m 19s
+Rendered 13/60, time remaining: 1m 14s
+Rendered 14/60, time remaining: 1m 11s
+Rendered 15/60, time remaining: 1m 8s
+Rendered 16/60, time remaining: 1m 6s
+Rendered 17/60, time remaining: 1m 4s
+Rendered 18/60, time remaining: 1m 1s
+Rendered 19/60, time remaining: 58s
+Rendered 20/60, time remaining: 56s
+Rendered 21/60, time remaining: 54s
+Rendered 22/60, time remaining: 52s
+Rendered 23/60, time remaining: 51s
+Rendered 24/60, time remaining: 49s
+Rendered 25/60, time remaining: 48s
+Rendered 26/60, time remaining: 47s
+Rendered 27/60, time remaining: 45s
+Rendered 28/60, time remaining: 44s
+Rendered 29/60, time remaining: 42s
+Rendered 30/60, time remaining: 41s
+Rendered 31/60, time remaining: 39s
+Rendered 32/60, time remaining: 38s
+Rendered 33/60, time remaining: 37s
+Rendered 34/60, time remaining: 36s
+Rendered 35/60, time remaining: 34s
+Rendered 36/60, time remaining: 33s
+Rendered 37/60, time remaining: 31s
+Rendered 38/60, time remaining: 30s
+Rendered 39/60, time remaining: 28s
+Rendered 40/60, time remaining: 27s
+Rendered 41/60, time remaining: 25s
+Rendered 42/60, time remaining: 24s
+Rendered 43/60, time remaining: 22s
+Rendered 44/60, time remaining: 21s
+Rendered 45/60, time remaining: 19s
+Rendered 46/60, time remaining: 18s
+Rendered 47/60, time remaining: 17s
+Rendered 48/60, time remaining: 15s
+Rendered 49/60, time remaining: 14s
+Rendered 50/60, time remaining: 13s
+Rendered 51/60, time remaining: 11s
+Rendered 52/60, time remaining: 10s
+Rendered 53/60, time remaining: 9s
+Rendered 54/60, time remaining: 7s
+Rendered 55/60, time remaining: 6s
+Rendered 56/60, time remaining: 5s
+Rendered 57/60, time remaining: 3s
+Rendered 58/60, time remaining: 2s
+Rendered 59/60, time remaining: 1s
+Rendered 60/60
+Rendered 60/60
+Rendered 60/60
+Rendered 60/60
+Rendered 60/60
+Rendered 60/60
+Rendered 60/60
+Encoded 14/60
+Encoded 48/60
+Encoded 60/60
++                    .render/ep18-trial-22s-chunks/0540-0599.mp4 175.7 kB
+OK 540-599 172K
+mem ok 4.00G
+RENDER 600-600 mem=4.00G 12:04:44
+Getting composition
+Composition          ep18-trial-22s
+Codec                h264
+Output               .render/ep18-trial-22s-chunks/0600-0600.mp4
+Concurrency          1x
+Rendered 0/1
+Rendered 1/1
+Encoded 1/1
+Encoded 1/1
++                    .render/ep18-trial-22s-chunks/0600-0600.mp4 41.8 kB
+OK 600-600 41K
+CONCAT 11 chunks
+CONCAT_EXIT=0
+[STREAM]
+width=1080
+height=1920
+r_frame_rate=30/1
+nb_frames=601
+[SIDE_DATA]
+[/SIDE_DATA]
+[/STREAM]
+[FORMAT]
+duration=20.033333
+[/FORMAT]
+-rw-r--r-- 1 box box 4.7M Nov 26 12:04 .render/ep18-trial-22s-video.mp4
+DONE Thu Nov 26 12:04:57 CST 2026
