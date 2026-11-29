@@ -1,0 +1,32 @@
+I tested Craft Anything (#1 new repo on GitHub this month) with Claude Code: it cloned my website 96% in 5:50 and a working TodoMVC app 99% in 4:30.
+What it is, how it works, install, both tests side by side, Deep mode, the catches and the verdict (STAR IT).
+
+Chapters
+0:00 Hook
+0:32 What it is
+1:19 How it works
+2:03 Install
+2:51 Test 1: my website
+3:55 Test 2: a real app
+5:08 Deep mode: look inside
+5:45 The catch
+6:45 Who it's for
+7:15 Verdict
+
+It's alpha, it leans on a paid coding agent (Claude Code), and its score is visual only, so check behavior yourself. It also renamed my show "Hit or Miss" because it wouldn't copy words it couldn't confirm I own.
+
+Repo: https://github.com/storytold/craft-anything (Apache-2.0, Rust)
+Version tested: v0.6.1, Linux x86_64, with Claude Code as the builder
+
+How I tested (Nov 24, 2026)
+- Test 1: craft-anything-cli rebuild https://worldyt.github.io/starorskip/ "Recreate this website as a static site" --backend "Claude Code" --rounds 1 --unattended. 5:50 total. First build 86%, after one fix round 96% (desktop 97, tablet 95, phone 94; page heights identical). Text 67%: ownership wasn't confirmed, so it used sample wording and the placeholder name "Hit or Miss." 2,039,401 input tokens, its own meter: $1.60 (billed $0 extra on my Claude subscription).
+- Test 2: TodoMVC (JavaScript ES6 example, MIT). Asked for add/complete/edit/delete/filters/clear completed/remember after reload. 4:30, 99% alike at all three widths, its own browser test passed. My side-by-side test with identical clicks: everything matched except (1) new items go to the bottom in the clone and to the top in the original, and (2) after a reload the original forgets the list, while the clone remembers (because I asked for it). 1,051,320 input tokens, $1.26 on its meter.
+- Deep mode, "Just look inside" on jq: instant first look with evidence (64-bit Linux, stripped, entry point). Plain-language answers need a separate AI key (e.g. Gemini, OpenRouter).
+
+The catch: early alpha (Codex adapter not verified per the README), it costs tokens, it isn't a sandbox (the agent runs as you; dependency installs run code), only use it on things you own or are allowed to copy, and the similarity score doesn't test behavior.
+
+Watch next: my rea-video breakdown: https://youtube.com/shorts/20sAKTKhqAo
+
+Star it, watch it, or skip it? Tell me in the comments.
+
+#CraftAnything #ClaudeCode #AIcoding #GitHub #OpenSource

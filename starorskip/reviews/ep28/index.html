@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>whisper — STAR IT · Star or Skip</title>
+  <meta name="description" content="Proof page for whisper on Star or Skip — STAR IT.">
+  <meta name="theme-color" content="#07070B">
+  <meta name="referrer" content="no-referrer">
+  <meta property="og:title" content="whisper — STAR IT · Star or Skip">
+  <meta property="og:description" content="Proof page for whisper on Star or Skip — STAR IT.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://worldyt.github.io/starorskip/reviews/ep28/">
+  <link rel="canonical" href="https://worldyt.github.io/starorskip/reviews/ep28/">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%2307070B'/%3E%3Cpath fill='%23FFD400' d='M32 8l6.5 18.5H58l-15.5 11.4 6 18.6L32 45.2 15.5 56.5l6-18.6L6 26.5h19.5z'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="/starorskip/styles.css">
+</head>
+<body>
+  <div class="wrap">
+    <p class="crumb"><a href="/starorskip/">Star or Skip</a> · Proof</p>
+    <header>
+      <div class="mark"><svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <path fill="#FFD400" d="M32 4l7.4 21.2H62L43.3 38.4 50.8 60 32 47.6 13.2 60l7.5-21.6L2 25.2h22.6z"/>
+</svg></div>
+      <p class="wordmark"><a href="/starorskip/">Star or Skip</a></p>
+      <p class="tag">The receipts for this review.</p>
+    </header>
+    <div class="hero-top">
+      <span class="badge star">STAR IT</span>
+      <span class="meta">Episode 28</span>
+    </div>
+    <h1 class="repo">whisper</h1>
+    <p class="slug"><a href="https://github.com/openai/whisper" rel="noopener noreferrer">openai/whisper</a></p>
+    <p class="statline">113,732 stars at test time (GitHub API, 2026-11-29 about 11:19 AM CT) · MIT · Python</p>
+    <p class="reason">114 of 117 words matched the Wikisource transcript on our dry run. The remaining misses were a contraction, a dropped “which”, and lowercase “rice”.</p>
+    <div class="links"><a class="btn" href="https://github.com/openai/whisper" rel="noopener noreferrer">GitHub</a><span class="btn" style="opacity:.5;cursor:default">YouTube Short: Not recorded</span><span class="btn" style="opacity:.5;cursor:default">Instagram Reel: Not recorded</span><a class="btn" href="/starorskip/">All reviews</a></div>
+
+    <section>
+      <h2>What it claims</h2>
+      <div class="card"><p class="missing">Not recorded.</p></div>
+    </section>
+
+    <section>
+      <h2>What we tested and how</h2>
+      <div class="card"><p>We ran Whisper on a recording of “We choose to go to the moon” and compared the transcript to the Wikisource text. Incumbent pricing was fetched from otter.ai/pricing the same morning.</p>
+<p><strong>Commands</strong></p><pre># See deliverables/ep28/run-facts.txt (dry-run stdout and timing)</pre>
+<p><strong>Inputs</strong></p><ul><li>openai/whisper. The clip is the “We choose to go to the moon” passage (Rice University).</li></ul></div>
+    </section>
+
+    <section>
+      <h2>Raw results</h2>
+      <div class="card"><p><strong>Accuracy vs the Wikisource transcript</strong></p><div class="table-wrap"><table><caption>otter.ai/pricing fetched 2026-11-29 ~11:25 AM CT: Basic (free) “3 lifetime audio/video file imports”, “300 monthly transcription minutes”; Pro $16.99/user/month monthly ($8.33 annual), “10 monthly audio/video file imports”; SRT export listed from Pro up.</caption><thead><tr><th>Measurement</th><th>Result</th></tr></thead><tbody><tr><td>Word match (case/punct-insensitive)</td><td>114 of 117 words</td></tr><tr><td>Misses</td><td>“we are” → “we&#39;re” (counts as 2), “which” dropped</td></tr><tr><td>Also wrote</td><td>“rice” lowercase (Rice University)</td></tr><tr><td>Wall / user / sys</td><td>real 7m21.226s, user 28m33.780s, sys 0m12.688s</td></tr></tbody></table></div>
+<p><strong>Terminal output</strong></p><pre>[00:00.000 --&gt; 00:07.000]  may never come again. But why some say the moon? Why choose this as our goal? And they
+[00:08.280 --&gt; 00:15.280]  may well ask, why climb the highest mountain? Why, 35 years ago, fly the Atlantic? Why does
+[00:16.920 --&gt; 00:23.920]  rice play Texas? We choose to go to the moon. We choose to go to the moon. We choose to
+[00:30.360 --&gt; 00:36.360]  go to the moon in this decade and do the other things, not because they are easy, but because
+[00:36.360 --&gt; 00:43.360]  they are hard, because that goal will serve to organize and measure the best of our energies
+[00:43.960 --&gt; 00:50.480]  and skills, because that challenge is one that we&#39;re willing to accept, one we are unwilling
+[00:50.480 --&gt; 00:57.480]  to postpone, and one we intend to win, and the others too.
+[00:57.480 --&gt; 01:04.480]  It is for these reasons that I regard the decision last year.
+
+real	7m21.226s
+user	28m33.780s
+sys	0m12.688s</pre>
+<p><strong>Run facts (full record)</strong></p><pre># ep28 openai/whisper — run on the box 2026-11-29 (America/Chicago)
+Clip: Wikimedia Commons &#39;President Kennedy&#39;s Speech at Rice University.ogv&#39; (public domain, 640x480), cut 524 s + 64 s -&gt; moon.mp4 (&quot;...may never come again. But why, some say, the moon?&quot; ... &quot;and the others, too.&quot;)
+Tool: openai-whisper 20250625 (pip, venv with system torch 2.15.0+cpu), model small (461 MB download, first run).
+Command: time whisper moon.mp4 --model small --language en -f srt -o dry --fp16 False
+Result (dry run, 11:22-11:29 AM CT, box load ~20): real 7m21.226s, user 28m33.780s (8 cores). The 7m21s includes the ~5 s model download.
+On-camera run 11:31 AM CT (same command without --language, typed in xterm, x11grab): killed by the 600 s capture limit after 3 of ~9 windows (box busier); used for the typing/streaming shots only.
+Accuracy vs Wikisource transcript (&#39;We choose to go to the moon&#39;, But why ... the others, too.): 114 of 117 words match (case/punct-insensitive). Misses: &#39;we are&#39; -&gt; &quot;we&#39;re&quot; (counts 2), &#39;which&#39; dropped. Also wrote &#39;rice&#39; lowercase (Rice University).
+Incumbent: otter.ai/pricing fetched 2026-11-29 ~11:25 AM CT: Basic (free) &#39;3 lifetime audio/video file imports&#39;, &#39;300 monthly transcription minutes&#39;; Pro $16.99/user/month monthly ($8.33 annual), &#39;10 monthly audio/video file imports&#39;; SRT export listed from Pro up.
+Repo: openai/whisper 113,732 stars, MIT, Python (GitHub API 2026-11-29 ~11:19 AM CT).
+
+--- dry run stdout ---
+[00:00.000 --&gt; 00:07.000]  may never come again. But why some say the moon? Why choose this as our goal? And they
+[00:08.280 --&gt; 00:15.280]  may well ask, why climb the highest mountain? Why, 35 years ago, fly the Atlantic? Why does
+[00:16.920 --&gt; 00:23.920]  rice play Texas? We choose to go to the moon. We choose to go to the moon. We choose to
+[00:30.360 --&gt; 00:36.360]  go to the moon in this decade and do the other things, not because they are easy, but because
+[00:36.360 --&gt; 00:43.360]  they are hard, because that goal will serve to organize and measure the best of our energies
+[00:43.960 --&gt; 00:50.480]  and skills, because that challenge is one that we&#39;re willing to accept, one we are unwilling
+[00:50.480 --&gt; 00:57.480]  to postpone, and one we intend to win, and the others too.
+[00:57.480 --&gt; 01:04.480]  It is for these reasons that I regard the decision last year.
+
+real	7m21.226s
+user	28m33.780s
+sys	0m12.688s</pre><p><strong>Downloadable receipts</strong></p><div class="files"><a class="btn" href="data/run-facts.txt">run-facts.txt</a><a class="btn" href="data/run-log-2026-11-29.txt">run-log-2026-11-29.txt</a></div></div>
+    </section>
+
+    <section>
+      <h2>Screenshots</h2>
+      <div class="card"><p class="missing">Not recorded.</p></div>
+    </section>
+
+    <section>
+      <h2>Test date</h2>
+      <div class="card"><p>Nov 29, 2026 — Whisper dry run recorded in deliverables/ep28/run-facts.txt, about 11:19–11:25 AM CT (America/Chicago). Episode is ready but not posted yet.</p></div>
+    </section>
+
+    <footer>
+      <p>Star or Skip · honest verdicts on GitHub repos</p>
+      <p><a href="https://www.youtube.com/@starorskip" rel="noopener noreferrer">YouTube @starorskip</a>
+         · <a href="https://www.instagram.com/starorskip.repos/" rel="noopener noreferrer">Instagram @starorskip.repos</a></p>
+      <p>Updated Nov 29, 2026. No analytics or trackers.</p>
+    </footer>
+  </div>
+</body>
+</html>
