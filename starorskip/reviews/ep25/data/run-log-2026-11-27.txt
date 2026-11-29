@@ -1,0 +1,14 @@
+# ep25 headroomlabs-ai/headroom — run on the box 2026-11-27 ~11:10-11:25 PM CT (America/Chicago)
+Repo: https://github.com/headroomlabs-ai/headroom — 81,017 stars, Apache-2.0, Python, pushed 2026-11-27 (GitHub API). PyPI headroom-ai 0.45.0.
+Repo description: "20% fewer tokens for coding agents, 60-95% fewer tokens for JSON, same answers." README now says "21-57% fewer input tokens on four agent scenarios, 90%+ on repeated JSON arrays and log lines, little on prose".
+Install: python3 -m venv + pip install -q headroom-ai -> 19.7 s first / 22.1 s on camera (warm pip cache), venv 498 MB. [all] extras add onnxruntime + transformers (1.4 GB venv) — same results below.
+Sanity: their own seeded proof table (benchmarks/index_proof_table.py --seed 20260902) reproduced exactly on the box: 178,024 -> 104,261 (41%).
+Our test (public/demo/ep25/headroom-test): headroom.compress() default config, HEADROOM_OFFLINE=1, messages = system + user + one tool message (same shape as their benchmark), provider tokenizer for gpt-5.6.
+  GitHub issues API, honojs/hono, 30 items (compact JSON): 41,563 -> 41,563 (0%)
+  Real Remotion crash log from this box (ep18 trial render, 1,274 lines, "Error: Page crashed!", 2 FAIL lines), plain text: 16,767 -> 16,767 (0%) (router: protected:recent_code)
+  GitHub contributors API, 100 items: 29,721 -> 19,861 (33%), all 100 logins kept (table format)
+  GitHub commits API, 50 items: 91,126 -> 21,270 (77%), "<<ccr:… 35_rows_offloaded>>": 35 of 50 commits replaced by a retrieve marker
+  TOTAL 179,177 -> 99,461 (44%)
+Extra (not in video): the same log sent as a JSON array of lines: 18,034 -> 1,272 (93%), kept "Page crashed!" but dropped both "FAIL … rc=1" lines; as {"stdout": log}: whole log replaced by one ccr marker (22 tokens).
+Not tested: the proxy / `headroom wrap claude` path with a live model (no paid model calls made), and answer accuracy.
+Data: GitHub REST API responses fetched 2026-11-27 ~11:15 PM CT (public).

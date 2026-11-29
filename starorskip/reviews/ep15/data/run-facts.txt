@@ -1,0 +1,14 @@
+Star or Skip ep15 — rea-video proof run
+Date: 2026-11-24, America/Chicago
+Repo: JuneYaooo/rea-video (https://github.com/JuneYaooo/rea-video)
+Stars/license/language at run time: 12,922 stars, Apache-2.0, Python (GitHub API, 2026-11-24 morning CT)
+Homepage: https://www.reavideo.ai/
+Input: Prince Gupta "Reanimate" Instagram Reel, research/ref-DgDeUtvsTqo/v.mp4, 1080x1920 30fps, 57.9s (the reference Stephen sent for the new style)
+Command: /tmp/reavenv/bin/rea-video --lang en decompose v.mp4 -o public/demo/ep15/rea-run --no-vlm --lang en --no-asr --no-speakers --ocr-lang en
+Mode: tools-only (no VLM, no paid API). Stems + English OCR on. ASR not installed.
+Headline proof number: shot detection found 15 shots in 5 seconds (start 08:15:31 CT, "detected 15 shots" at 08:15:36 CT).
+Classification (tools-only pixel stats, no VLM): 13/15 shots labeled code_render, 2/15 labeled cg_3d.
+Summary mix from breakdown.json: code / template render 92% (53.1s) + 3D render 8% (4.8s). Confidence 0.728.
+Full pipeline (detect + stems + OCR/packaging + classify + report) finished 08:28:14 CT, about 12 minutes 43 seconds, and wrote VIDEO.md + report.html.
+The catch we state in the episode: without a vision model, two labels were a weaker call (cg_3d at 58% and 47%).
+Receipts: run-log.txt, rea-run/breakdown.json, rea-run/VIDEO.md, rea-run/report.html, rea-run/storyboard.jpg, rea-run/shots/.
