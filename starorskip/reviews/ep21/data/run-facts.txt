@@ -1,0 +1,21 @@
+# ep21 git clone: full vs --depth 1 vs --filter=blob:none — run on the box 2026-11-27 (git 2.47.3), repo https://github.com/git/git
+## first run 11:37 CT
+full 32.33s 341520528 B .git, commits 83155
+depth1 4.47s 14193411 B .git, commits 1
+blobless 16.72s 138732580 B .git, commits 83155
+## capture run (race.mp4, x11grab 11:43 CT; bash TIMEFORMAT=%Rs): full 21.614 s, --depth 1 9.091 s
+## alternating bench 11:44-11:46 CT
+run1 full 18.36s 341840652 B .git, commits 83155
+run1 depth1 4.67s 14188680 B .git, commits 1
+run1 blobless 11.33s 138821040 B .git, commits 83155
+run2 full 20.57s 341520528 B .git, commits 83155
+run2 depth1 4.25s 14188680 B .git, commits 1
+run2 blobless 12.50s 138821040 B .git, commits 83155
+run3 full 19.56s 341948629 B .git, commits 83155
+run3 depth1 4.57s 14188680 B .git, commits 1
+run3 blobless 13.74s 138825771 B .git, commits 83155
+## after.mp4 (11:45 CT): du -sb full/.git 341948629, fast/.git 14193411; rev-list --count HEAD: full 83155, fast 1
+## summary
+clone time, 5 runs each: full 32.33/21.61/18.36/20.57/19.56 -> median 20.57 s; --depth 1 4.47/9.09/4.67/4.25/4.57 -> median 4.57 s (4.5x faster); --filter=blob:none 16.72/11.33/12.50/13.74 -> median 13.12 s (4 runs)
+.git size: full 341.5-341.9 MB; --depth 1 14.19 MB (24.1x smaller); blob:none 138.7-138.8 MB with all 83,155 commits
+network-bound: times vary run to run (depth1 4.25-9.09 s); sizes are stable

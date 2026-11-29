@@ -1,0 +1,10 @@
+# ep23 jub0t/Concat — run on the box 2026-11-27 ~10:45-11:00 PM CT (America/Chicago)
+Repo: https://github.com/jub0t/Concat — 22,514 stars, AGPL-3.0, Rust, last push 2026-11-27 (GitHub API). Not a 404; official releases page; no install scripts beyond the AppImage.
+Install: curl -sLO <release AppImage URL> -> 1.606 s, Concat-0.2.13-x86_64.AppImage = 138 MB (ls -lh).
+Test (public/demo/ep23/concat-test, uses Concat's own `--mcp headless` server via mcp.py): project 1080x1920@30, import our ep21 Short (src.mp4), clip_add, export.
+  export 1080p 1080x1920 3.5 s; export 4K 2160x3840 17.5 s.
+  1080 vs source: 242 frames, avg diff 0.4/255, logo blocks 0. 4K vs source: 242 frames, avg diff 1.0/255, logo blocks 0. watermark: NONE.
+GUI: opened the project in the AppImage under Xvfb: editor loads straight to the project, no sign-in or account prompt (gui capture).
+CapCut Pro US monthly: $19.99 (web check 2026-11-27).
+Windows unsigned: README notes the SmartScreen warning. Version 0.2.13 = beta.
+Source clip is our own ep21 Short (no third-party footage).
