@@ -1,0 +1,24 @@
+# ep28 openai/whisper — run on the box 2026-11-29 (America/Chicago)
+Clip: Wikimedia Commons 'President Kennedy's Speech at Rice University.ogv' (public domain, 640x480), cut 524 s + 64 s -> moon.mp4 ("...may never come again. But why, some say, the moon?" ... "and the others, too.")
+Tool: openai-whisper 20250625 (pip, venv with system torch 2.15.0+cpu), model small (461 MB download, first run).
+Command: time whisper moon.mp4 --model small --language en -f srt -o dry --fp16 False
+Result (dry run, 11:22-11:29 AM CT, box load ~20): real 7m21.226s, user 28m33.780s (8 cores). The 7m21s includes the ~5 s model download.
+On-camera run 11:31 AM CT (same command without --language, typed in xterm, x11grab): killed by the 600 s capture limit after 3 of ~9 windows (box busier); used for the typing/streaming shots only.
+Accuracy vs Wikisource transcript ('We choose to go to the moon', But why ... the others, too.): 114 of 117 words match (case/punct-insensitive). Misses: 'we are' -> "we're" (counts 2), 'which' dropped. Also wrote 'rice' lowercase (Rice University).
+Incumbent: otter.ai/pricing fetched 2026-11-29 ~11:25 AM CT: Basic (free) '3 lifetime audio/video file imports', '300 monthly transcription minutes'; Pro $16.99/user/month monthly ($8.33 annual), '10 monthly audio/video file imports'; SRT export listed from Pro up.
+Repo: openai/whisper 113,732 stars, MIT, Python (GitHub API 2026-11-29 ~11:19 AM CT).
+
+--- dry run stdout ---
+[00:00.000 --> 00:07.000]  may never come again. But why some say the moon? Why choose this as our goal? And they
+[00:08.280 --> 00:15.280]  may well ask, why climb the highest mountain? Why, 35 years ago, fly the Atlantic? Why does
+[00:16.920 --> 00:23.920]  rice play Texas? We choose to go to the moon. We choose to go to the moon. We choose to
+[00:30.360 --> 00:36.360]  go to the moon in this decade and do the other things, not because they are easy, but because
+[00:36.360 --> 00:43.360]  they are hard, because that goal will serve to organize and measure the best of our energies
+[00:43.960 --> 00:50.480]  and skills, because that challenge is one that we're willing to accept, one we are unwilling
+[00:50.480 --> 00:57.480]  to postpone, and one we intend to win, and the others too.
+[00:57.480 --> 01:04.480]  It is for these reasons that I regard the decision last year.
+
+real	7m21.226s
+user	28m33.780s
+sys	0m12.688s
+

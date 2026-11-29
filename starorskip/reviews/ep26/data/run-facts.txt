@@ -1,0 +1,11 @@
+# ep26 danielgatis/rembg — run on the box 2026-11-28 ~11:25-11:36 AM CT (America/Chicago)
+Repo: https://github.com/danielgatis/rembg — 25,729 stars, MIT, Python, pushed 2026-11-24 (GitHub API 11:25 AM CT). PyPI rembg 2.0.88.
+Incumbent price: remove.bg/pricing (fetched 11:29 AM CT): Personal $9/mo for 40 credits (commercialUse true); pay-as-you-go 10 credits $9.
+Photos: CC0 Unsplash via Wikimedia Commons (1920x1280): "Grado Headphones SR80e (Unsplash).jpg" -> hp.jpg, "Ottawa dog (Unsplash).jpg" -> dog.jpg (+ portrait/sneakers in /tmp test only).
+Install: fresh venv, pip install "rembg[cpu,cli]": first install ~30 s (cold cache, 844 MB venv); on camera 24.418 s (warm pip cache) -> cap/install.mp4.
+Default model bria-rmbg (bria-rmbg-2.0.onnx 1,024,331,469 B): headphones 15.0 s warm; max RSS 9,133 MB (measured); on camera the same command was OOM-killed after 17.6 s (kernel log: global OOM, anon-rss 9.0 GB) -> cap/bria.mp4.
+README: bria-rmbg is the default; "RMBG-2.0 is released under a BRIA license that requires a paid agreement for commercial use"; HF briaai/RMBG-2.0 license: other (bria-rmbg-2.0).
+-m u2net (U-2-Net, Apache-2.0): dog 2.382 s on camera, max RSS 855 MB; result = head only, body cut away. headphones: hand removed.
+-m birefnet-general-lite (BiRefNet, MIT): dog 11.150 s on camera, max RSS 7,702 MB; whole dog kept. headphones 10.8 s, hand removed (hp-bn.png = hook/cover visual).
+-m isnet-general-use (DIS, Apache-2.0): headphones 5.0 s, dog 3.0 s; ghost halo around the dog (not used in video).
+Files: hp.jpg, dog.jpg, hp-bn.png, dog-u2.png, dog-bn.png, cap/*.mp4 (in /tmp/ep26/cap), frames built by make_frames.py from the real files only.

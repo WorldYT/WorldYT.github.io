@@ -1,0 +1,9 @@
+# ep27 ocrmypdf/OCRmyPDF — run on the box 2026-11-28 ~11:40-11:48 AM CT (America/Chicago)
+Repo: https://github.com/ocrmypdf/OCRmyPDF — 35,419 stars, MPL-2.0, Python (GitHub API 2026-11-28). PyPI ocrmypdf 17.14.2; Tesseract from system apt.
+Incumbent: Adobe Acrobat FAQ lists "Turn scanned documents into editable, searchable PDFs" under Acrobat Pro (fetched 2026-11-28; price page not retrievable, so no price is claimed).
+Scan: archive.org item shoeindustry00alle ("The Shoe Industry", 1916; LoC: no known restrictions), pages 30-39 rasterized with pdftoppm -r 300 and rebuilt with img2pdf -> scan.pdf (no text layer).
+Install: fresh venv, pip install ocrmypdf: 7.27 s on camera (8 s cold, 169 MB) -> cap install.
+Run (on camera): pdftotext scan.pdf - | wc -w -> 0; time ocrmypdf -q scan.pdf out.pdf -> 3.998 s; pdftotext out.pdf - | wc -w -> 1204; pdftotext out.pdf - | grep -ci shoe -> 23.
+Accuracy: 1,205 of 1,228 words (98.1%) match archive.org's own djvu OCR text of the same pages (word multiset overlap).
+Catch: running head "THE SHOE INDUSTRY" -> "Tue SHoE InpustRY"; "CHAPTER" -> "CuaptTer" (small caps); Tesseract must be installed separately.
+Files: public/demo/ep27 (page33.png, page34.png, bbox.html, scan/hits/catch/install/run frame dirs, make_frames.py built from real output only).

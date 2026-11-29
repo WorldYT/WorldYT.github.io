@@ -1,0 +1,43 @@
+# ep17 jaq vs jq — run on the box 2026-11-24 11:30:17 CST
+input: /tmp/ep17/repos.json 7802999 bytes, 60,000 objects (seeded random)
+jq-1.7 · jaq 3.2.0
+load: 26.81 41.49 43.54 24/1372 3843007
+filter: [.[] | select(.archived|not) | select(.stars > 100000)] | group_by(.lang) | map({lang: .[0].lang, n: length, top: (max_by(.stars).name)})
+run1 jq wall 0.958s cpu 0.405s | jaq wall 0.436s cpu 0.425s | same_output=True
+run2 jq wall 0.690s cpu 0.410s | jaq wall 0.598s cpu 0.473s | same_output=True
+run3 jq wall 0.473s cpu 0.402s | jaq wall 0.695s cpu 0.622s | same_output=True
+run4 jq wall 0.464s cpu 0.391s | jaq wall 0.537s cpu 0.431s | same_output=True
+run5 jq wall 0.584s cpu 0.436s | jaq wall 0.615s cpu 0.366s | same_output=True
+run6 jq wall 0.753s cpu 0.406s | jaq wall 1.146s cpu 0.454s | same_output=True
+run7 jq wall 0.412s cpu 0.379s | jaq wall 0.588s cpu 0.441s | same_output=True
+run8 jq wall 0.460s cpu 0.408s | jaq wall 0.578s cpu 0.408s | same_output=True
+run9 jq wall 0.584s cpu 0.406s | jaq wall 0.692s cpu 0.547s | same_output=True
+load: 25.62 40.75 43.28 15/1365 3843239
+MEDIAN CPU jq 0.406s  jaq 0.441s  ratio 0.9x
+MEDIAN wall jq 0.584s  jaq 0.598s  speedup 1.0x
+output md5 jq  a0b5cd2670ca28dc825afc8bbdb98317  jaq a0b5cd2670ca28dc825afc8bbdb98317
+peak RSS jq: 77 MB
+peak RSS jaq: 106 MB
+
+--- compatibility battery: 17 one-liners (15 everyday + 2 edge: input, $__loc__), same input, outputs compared byte-for-byte
+SAME  '.a'                         jq='1'                                      jaq='1'
+SAME  '.[] | .name'                jq='"x"\n"y"'                               jaq='"x"\n"y"'
+SAME  'keys'                       jq='["a","b"]'                              jaq='["a","b"]'
+SAME  'length'                     jq='5'                                      jaq='5'
+SAME  'map(.+1)'                   jq='[2,3,4]'                                jaq='[2,3,4]'
+SAME  'to_entries'                 jq='[{"key":"a","value":1}]'                jaq='[{"key":"a","value":1}]'
+SAME  '1/3'                        jq='0.3333333333333333'                     jaq='0.3333333333333333'
+SAME  '[.[]|tostring]'             jq='["1","1.0","1.5","100000000000000000000 jaq='["1","1.0","1.5","100000000000000000000"]'
+SAME  '.x // "default"'            jq='"default"'                              jaq='"default"'
+SAME  '@csv'                       jq='"1,\\"a,b\\""'                          jaq='"1,\\"a,b\\""'
+SAME  'limit(2; .[])'              jq='5\n6'                                   jaq='5\n6'
+SAME  '.[] | ltrimstr("v")'        jq='"1.2"\n"2.0"'                           jaq='"1.2"\n"2.0"'
+DIFF  'input'                      jq='ERR(exit 5): jq: error (at <unknown>):  jaq=''
+DIFF  '$__loc__'                   jq='{"file":"<top-level>","line":1}'        jaq='ERR(exit 3): Error: undefined variable'
+SAME  'getpath(["a","b"])'         jq='3'                                      jaq='3'
+SAME  'tojson'                     jq='"{\\"a\\":1.10}"'                       jaq='"{\\"a\\":1.10}"'
+SAME  '[.[] | round]'              jq='[2,3]'                                  jaq='[2,3]'
+compat: 15/17 identical, 2 differ
+# ep17 peak RSS — run on the box 2026-11-24 11:34:28 CST
+jq peak RSS MB runs [77, 77, 77, 77, 77] median 77
+jaq peak RSS MB runs [106, 106, 106, 106, 106] median 106
