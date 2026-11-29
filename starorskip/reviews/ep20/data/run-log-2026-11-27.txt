@@ -1,0 +1,16 @@
+# ep20 pngquant run on the box 2026-11-27 11:30:35 CST
+pngquant 2.18.0 (January 2023) (Debian package) · input: public/captures/docs-templates.png (real 2880x1800 web screenshot, copied as screenshot.png)
+load: 8.26 9.41 9.34 13/2271 2589005
+run 1: 1.000 s wall
+run 2: 0.674 s wall
+run 3: 0.817 s wall
+run 4: 0.777 s wall
+run 5: 0.809 s wall
+433023 screenshot-fs8.png
+1149566 screenshot.png
+ratio 2.65x smaller, saved 62.3%
+SSIM (ffmpeg ssim, 1.0 = identical): All:0.992794
+PSNR: average:44.206846
+modes RGB (2880, 1800) -> P (2880, 1800) colors in output: 256
+distinct colors in input: 132264
+--- catch (sky crop 112x187 px at x=2450,y=1400 of the photo inside the screenshot): original 1,531 colours -> pngquant 82; mean neighbour-pixel difference 0.42 -> 2.02 (~4.8x grainier)
