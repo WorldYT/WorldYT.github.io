@@ -1,0 +1,22 @@
+# ep19 oxlint vs ESLint — run on the box 2026-11-24 11:32:08 CST
+node v24.22.1 · eslint v10.12.0 · oxlint Version: 1.95.0 · nproc 8
+files: 644 .js from lodash-es (copied to code/)
+load: 17.77 33.55 40.42 19/1381 3846767
+run1 eslint wall 1.808s cpu 1.968s | oxlint wall 0.147s cpu 0.104s
+run2 oxlint wall 0.095s cpu 0.079s | eslint wall 2.539s cpu 2.118s
+run3 eslint wall 2.028s cpu 1.965s | oxlint wall 0.117s cpu 0.086s
+run4 oxlint wall 0.079s cpu 0.082s | eslint wall 2.329s cpu 1.998s
+run5 eslint wall 1.869s cpu 2.095s | oxlint wall 0.163s cpu 0.083s
+run6 oxlint wall 0.201s cpu 0.087s | eslint wall 1.804s cpu 2.079s
+run7 eslint wall 2.116s cpu 2.165s | oxlint wall 0.140s cpu 0.118s
+load: 19.42 33.13 40.18 19/1378 3847448
+MEDIAN eslint wall 2.028s  cpu 2.079s
+MEDIAN oxlint wall 0.140s  cpu 0.086s
+SPEEDUP wall eslint/oxlint = 14.5x   cpu = 24.2x
+
+--- findings
+eslint 24 {'no-empty': 9, 'no-unused-vars': 7, 'no-fallthrough': 2, 'no-useless-escape': 2, 'no-control-regex': 1, 'no-sparse-arrays': 1, 'no-useless-assignment': 1, 'no-misleading-character-class': 1}
+oxlint 25 {'no-unused-expressions': 13, 'no-unused-vars': 7, 'no-useless-escape': 2, 'no-sparse-arrays': 1, 'no-control-regex': 1, 'prefer-string-starts-ends-with': 1}  rules on: 96  threads: 8
+same file+line+rule in both: 9
+eslint-only: 13 [('no-empty', 9), ('no-fallthrough', 2), ('no-useless-assignment', 1), ('no-misleading-character-class', 1)]
+oxlint-only: 14 [('no-unused-expressions', 13), ('prefer-string-starts-ends-with', 1)]

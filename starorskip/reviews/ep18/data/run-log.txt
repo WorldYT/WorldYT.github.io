@@ -1,0 +1,21 @@
+# ep18 moment vs built-ins — run on the box 2026-11-24 11:31:23 CST
+node v24.22.1 · moment 2.31.0 · date-fns 4.4.0 · esbuild 0.28.1
+load: 18.78 36.31 41.61 17/1372 3845125
+--- README line 12:
+> ⚠️ Moment.js is a legacy project, now in **maintenance mode**. New features
+> are not being accepted. For more details, see the
+--- the trap (mutate.mjs):
+start   : 2026-12-01
+deadline: 2026-12-01
+same object? true
+Date+Intl start: 2026-11-24  deadline: 2026-12-01
+--- same task three ways (add 7 days, print 'Dec 1, 2026'):
+a-moment -> Dec 1, 2026
+b-datefns -> Dec 1, 2026
+c-intl -> Dec 1, 2026
+--- minified bundle size, esbuild --bundle --minify --platform=browser:
+a-moment  64011 B minified  20651 B gzipped
+b-datefns  19771 B minified  5739 B gzipped
+c-intl  165 B minified  169 B gzipped
+--- install footprint:
+moment: 4497001 B unpacked, 545 files, 139 locale files

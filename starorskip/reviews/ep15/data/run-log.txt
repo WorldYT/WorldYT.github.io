@@ -1,0 +1,21 @@
+08:15:31 INFO video v.mp4 1080x1920 30.00fps 57.90s
+08:15:36 INFO detected 15 shots
+08:15:39 INFO separating stems (vocals / music) in the background
+08:15:39 INFO packaging layer: subtitle timeline, 花字, stickers
+08:15:39 INFO downloading OCR model en_PP-OCRv4_rec_mobile.onnx -> /home/box/.cache/rea-video/models/en_PP-OCRv4_rec_mobile.onnx
+08:20:02 INFO shot_001 00:00.000-00:03.067 det=cg_3d(58%) dynamic
+08:20:06 INFO shot_002 00:03.067-00:04.900 det=code_render(62%) dynamic
+08:20:16 INFO shot_003 00:04.900-00:11.833 det=code_render(75%) dynamic
+08:20:20 INFO shot_004 00:11.833-00:15.033 det=code_render(55%) dynamic
+08:20:24 INFO shot_005 00:15.033-00:20.367 det=code_render(67%) dynamic
+08:20:28 INFO shot_006 00:20.367-00:23.200 det=code_render(64%) dynamic
+08:20:32 INFO shot_007 00:23.200-00:27.400 det=code_render(88%) dynamic
+08:20:38 INFO shot_008 00:27.400-00:31.100 det=code_render(90%) dynamic
+08:20:41 INFO shot_009 00:31.100-00:32.833 det=cg_3d(47%) dynamic
+08:20:44 INFO shot_010 00:32.833-00:38.333 det=code_render(75%) dynamic
+08:23:28 INFO shot_011 00:38.333-00:41.967 det=code_render(89%) dynamic
+08:23:34 INFO shot_012 00:41.967-00:46.067 det=code_render(82%) dynamic
+08:23:37 INFO shot_013 00:46.067-00:49.533 det=code_render(65%) dynamic
+08:23:39 INFO shot_014 00:49.533-00:51.700 det=code_render(49%) dynamic
+08:23:43 INFO shot_015 00:51.700-00:57.900 det=code_render(81%) dynamic
+08:23:43 INFO rendered shots: scenes, full-size frames and the drawn layer (frames/)
