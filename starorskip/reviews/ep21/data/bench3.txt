@@ -1,0 +1,11 @@
+run1 full 18.36s 341840652 B .git, commits 83155
+run1 depth1 4.67s 14188680 B .git, commits 1
+run1 blobless 11.33s 138821040 B .git, commits 83155
+run2 full 20.57s 341520528 B .git, commits 83155
+run2 depth1 4.25s 14188680 B .git, commits 1
+run2 blobless 12.50s 138821040 B .git, commits 83155
+run3 full 19.56s 341948629 B .git, commits 83155
+run3 depth1 4.57s 14188680 B .git, commits 1
+run3 blobless 13.74s 138825771 B .git, commits 83155
+git git version 2.47.3 · 2026-11-27 11:46:41 CST
+DONE

@@ -1,0 +1,33 @@
+# ep22 cheaper-inference/OmniRoute — run on the box 2026-11-27 ~10:08-10:31 PM CT (America/Chicago)
+GitHub API 2026-11-27 22:35 CT: 90,798 stars, 14,160 forks, MIT, TypeScript, last push 2026-11-28T04:33Z. npm omniroute 3.8.54 (unpacked 578,735,610 B).
+README (raw, HEAD) heading: "## Free Tokens a Month: ~11.3B as Others Count · ~90M Real" (capture readme.mp4).
+README note: "Bring your own provider accounts. These are third-party free tiers, not a token grant from OmniRoute."
+## install (node v24.22.1, npm 11.21.1, own prefix under /tmp, --allow-scripts list from the README)
+cold cache: added 1328 packages, wall 76.6 s; warm cache (capture install.mp4): "added 1328 packages in 54s"; du -sh node_modules = 3.0G
+## serve (fresh HOME, defaults): omniroute serve --daemon printed
+"⚠  SECURITY: listening on 0.0.0.0 with NO API-key requirement — the inference plane (/v1/*) is reachable by ANY device that can route to this host, and requests are billed to your configured providers. ... either set REQUIRE_API_KEY=true or bind loopback with OMNIROUTE_SERVER_HOST=127.0.0.1."
+ss: LISTEN 0.0.0.0:20128 (capture serve.mp4). Stopped right after; all tests ran bound to 127.0.0.1.
+Confirmed: POST /v1/chat/completions with no Authorization header was accepted by the gateway (it routed upstream).
+## free answers with no keys (fresh install, no provider keys)  — capture tests.mp4, try-log.txt
+model=auto: 5 fresh prompts -> 5x HTTP 502. attemptOrder: cloudflare-playground ("needs Playwright and its Chromium browser", 503), uncloseai ("public beta is closed ... key registration is closed", 401). 0/5.
+(earlier warm-up 22:12 CT: another 5 auto prompts, same 502s; total 0/10 for auto)
+model=pol/openai (Pollinations, catalog says keyless): 10 fresh prompts -> 10x HTTP 401 "A valid API key is required. Get one at https://enter.pollinations.ai/keys". 0/10.
+(earlier 22:11 CT: 10 more fresh prompts, all 401. One identical repeat prompt "Say hi in 3 words" did return 200 "Hi there friend", x-omniroute-response-cost 0 — upstream returned a cached reply; every new prompt failed.)
+Direct to Pollinations' public endpoint (text.pollinations.ai/openai, no key) a fresh prompt DID answer, so the anonymous upstream exists, but OmniRoute's Pollinations route hits the keyed endpoint.
+## not tested
+With real free-tier keys (Gemini, Groq...) — no accounts created (rule: no logins). README free list: Gemini (rate-limited), Groq (daily cap per model), Cerebras  one-time (card required), etc.
+22:30:01 auto #1 502 5.749383 {"error":{"message":"cfp/zai-org/glm-5.2: provider — [503]: Cloudflare Playground needs Playwright and its Chromium browser. Install the browser runtime (npm i playwright && npx playwright install chromium) or use an OmniRoute browser-ena
+22:30:04 auto #2 502 3.101862 {"error":{"message":"cfp/moonshotai/kimi-k2.7-code: provider — [503]: Cloudflare Playground needs Playwright and its Chromium browser. Install the browser runtime (npm i playwright && npx playwright install chromium) or use an OmniRoute b
+22:30:07 auto #3 502 3.027936 {"error":{"message":"cfp/moonshotai/kimi-k2.6: provider — [503]: Cloudflare Playground needs Playwright and its Chromium browser. Install the browser runtime (npm i playwright && npx playwright install chromium) or use an OmniRoute browse
+22:30:10 auto #4 502 2.850543 {"error":{"message":"cfp/deepseek-ai/deepseek-v4-pro-0813: provider — [503]: Cloudflare Playground needs Playwright and its Chromium browser. Install the browser runtime (npm i playwright && npx playwright install chromium) or use an Omni
+22:30:13 auto #5 502 2.705236 {"error":{"message":"cfp/deepseek-ai/deepseek-v4-flash-0731: provider — [503]: Cloudflare Playground needs Playwright and its Chromium browser. Install the browser runtime (npm i playwright && npx playwright install chromium) or use an Om
+22:30:18 pol/openai #1 401 3.394959 {"error":{"message":"[401]: A valid API key is required. Get one at https://enter.pollinations.ai/keys, or buy one with USDC (x402) at https://enter.pollinations.ai/api/x402/keys","type":"authentication_error","code":"invalid_api_key"}}
+22:30:21 pol/openai #2 401 3.353546 {"error":{"message":"[401]: A valid API key is required. Get one at https://enter.pollinations.ai/keys, or buy one with USDC (x402) at https://enter.pollinations.ai/api/x402/keys","type":"authentication_error","code":"invalid_api_key"}}
+22:30:24 pol/openai #3 401 3.394657 {"error":{"message":"[401]: A valid API key is required. Get one at https://enter.pollinations.ai/keys, or buy one with USDC (x402) at https://enter.pollinations.ai/api/x402/keys","type":"authentication_error","code":"invalid_api_key"}}
+22:30:28 pol/openai #4 401 3.356207 {"error":{"message":"[401]: A valid API key is required. Get one at https://enter.pollinations.ai/keys, or buy one with USDC (x402) at https://enter.pollinations.ai/api/x402/keys","type":"authentication_error","code":"invalid_api_key"}}
+22:30:31 pol/openai #5 401 3.406052 {"error":{"message":"[401]: A valid API key is required. Get one at https://enter.pollinations.ai/keys, or buy one with USDC (x402) at https://enter.pollinations.ai/api/x402/keys","type":"authentication_error","code":"invalid_api_key"}}
+22:30:32 pol/openai #6 401 0.388532 {"error":{"message":"[401]: A valid API key is required. Get one at https://enter.pollinations.ai/keys, or buy one with USDC (x402) at https://enter.pollinations.ai/api/x402/keys","type":"authentication_error","code":"invalid_api_key"}}
+22:30:32 pol/openai #7 401 0.335701 {"error":{"message":"[401]: A valid API key is required. Get one at https://enter.pollinations.ai/keys, or buy one with USDC (x402) at https://enter.pollinations.ai/api/x402/keys","type":"authentication_error","code":"invalid_api_key"}}
+22:30:33 pol/openai #8 401 0.525033 {"error":{"message":"[401]: A valid API key is required. Get one at https://enter.pollinations.ai/keys, or buy one with USDC (x402) at https://enter.pollinations.ai/api/x402/keys","type":"authentication_error","code":"invalid_api_key"}}
+22:30:33 pol/openai #9 401 0.329320 {"error":{"message":"[401]: A valid API key is required. Get one at https://enter.pollinations.ai/keys, or buy one with USDC (x402) at https://enter.pollinations.ai/api/x402/keys","type":"authentication_error","code":"invalid_api_key"}}
+22:30:33 pol/openai #10 401 0.368400 {"error":{"message":"[401]: A valid API key is required. Get one at https://enter.pollinations.ai/keys, or buy one with USDC (x402) at https://enter.pollinations.ai/api/x402/keys","type":"authentication_error","code":"invalid_api_key"}}
