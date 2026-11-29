@@ -1,0 +1,33 @@
+$ agent-browser open http://localhost:8765/
+[agent-browser] launched browser
+✓ Launchly: join the waitlist
+  http://localhost:8765/
+[exit 0]
+$ agent-browser set viewport 540 960
+✓ Done
+[exit 0]
+$ agent-browser snapshot -i
+- heading "Join the waitlist" [level=1, ref=e1]
+- textbox "Email" [required, ref=e3]
+- combobox "Role" [expanded=false, ref=e4]: Developer
+  - option "Developer" [selected, ref=e6]
+  - option "Designer" [ref=e7]
+  - option "Founder" [ref=e8]
+- button "Join waitlist" [ref=e5]
+- button "Accept" [ref=e2]
+[exit 0]
+$ agent-browser fill @e3 sterling@starorskip.dev
+✓ Done
+[exit 0]
+$ agent-browser fill @e1 hello
+✓ Done
+[exit 0]
+$ agent-browser get text @e1
+Join the waitlist
+[exit 0]
+$ agent-browser get value @e3
+sterling@starorskip.devhello
+[exit 0]
+$ agent-browser close
+✓ Browser closed
+[exit 0]

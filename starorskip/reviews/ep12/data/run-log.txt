@@ -1,0 +1,11 @@
+# ep12 biome vs prettier — run on the box 2026-11-22 11:19:00 CST
+prettier 3.10.1 · Version: 2.6.8 · node v24.22.1
+files: 644 .js from lodash-es
+prettier run 1: 2.89 s
+biome    run 1: 0.47 s
+prettier run 2: 3.51 s
+biome    run 2: 0.53 s
+prettier run 3: 2.64 s
+biome    run 3: 0.47 s
+files formatted differently: 3 / 644
+diff lines total: 20

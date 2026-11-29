@@ -1,0 +1,39 @@
+$ agent-browser open http://localhost:8765/
+[agent-browser] launched browser
+✓ Launchly: join the waitlist
+  http://localhost:8765/
+[exit 0 · 649ms]
+$ agent-browser snapshot -i
+- heading "Join the waitlist" [level=1, ref=e1]
+- textbox "Email" [required, ref=e3]
+- combobox "Role" [expanded=false, ref=e4]: Developer
+  - option "Developer" [selected, ref=e6]
+  - option "Designer" [ref=e7]
+  - option "Founder" [ref=e8]
+- button "Join waitlist" [ref=e5]
+- button "Accept" [ref=e2]
+[exit 0 · 9ms]
+$ agent-browser fill @e3 sterling@starorskip.dev
+✓ Done
+[exit 0 · 8ms]
+$ agent-browser click @e5
+✗ Element '@e5' is covered by <div#cookie> at its click point, so the input would land on that element instead. Dismiss or interact with the covering element first (it is often a dialog, banner, or sticky header).
+[exit 1 · 4ms]
+$ agent-browser fill @e1 hello
+✓ Done
+[exit 0 · 4ms]
+$ agent-browser get text @e1
+Join the waitlist
+[exit 0 · 3ms]
+$ agent-browser click @e2
+✓ Done
+[exit 0 · 13ms]
+$ agent-browser click @e5
+✓ Done
+[exit 0 · 12ms]
+$ agent-browser get title
+You are on the list
+[exit 0 · 3ms]
+$ agent-browser close
+✓ Browser closed
+[exit 0 · 106ms]

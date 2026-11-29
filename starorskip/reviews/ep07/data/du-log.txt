@@ -1,0 +1,6 @@
+$ du -b naive.gif
+10669328	naive.gif
+$ du -b naive.gif good2.gif clip.mp4
+10669328	naive.gif
+2605630	good2.gif
+2449560	clip.mp4
