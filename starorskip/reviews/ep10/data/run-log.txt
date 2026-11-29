@@ -1,0 +1,13 @@
+# ep10 lodash vs built-ins — run on the box 2026-11-21 11:31:51 CST
+$ npm i lodash@4.18.1
+added 1 package, and audited 2 packages in 885ms
+found 0 vulnerabilities
+node_modules/lodash: 1381 KB apparent, 1051 files
+$ node swap.mjs
+✓ cloneDeep → structuredClone
+✓ groupBy → Object.groupBy
+✓ sortBy → toSorted
+✓ uniq → new Set
+✓ get → ?.
+5/5 identical · node v24.22.1 · lodash 4.18.1
+✗ debounce: no built-in

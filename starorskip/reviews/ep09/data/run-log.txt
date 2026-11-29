@@ -1,0 +1,42 @@
+# ep09 HTTPie vs curl — run on the box 2026-11-21 11:18:00 CST
+httpie 3.2.4 in a venv; curl 8.14.1
+install: baseline venv 12312 KB, venv + httpie 41128 KB -> +28.8 MB, 13 dependencies incl. requests, rich, Pygments
+server: python3 -m http.server on 127.0.0.1:18931 serving repo.json
+load: 18.75 19.06 16.04 17/2204 1361572
+MEDIAN of 20 GETs  curl 23 ms   http 383 ms   ratio 16.5x
+piped stdin, no flag      -> POST /repo.json HTTP/1.1
+piped stdin, --ignore-stdin -> GET /repo.json HTTP/1.1
+
+--- curl output
+{"repo":"httpie/cli","stars":38724,"verdict":"?"}
+
+--- http output (colours stripped)
+HTTP/1.0 200 OK
+Server: SimpleHTTP/0.6 Python/3.13.5
+Date: Sat, 21 Nov 2026 17:18:11 GMT
+Content-type: application/json
+Content-Length: 50
+Last-Modified: Sat, 21 Nov 2026 17:17:35 GMT
+
+{"repo":"httpie/cli","stars":38724,"verdict":"?"}
+
+--- http --pretty=format output
+{
+    "repo": "httpie/cli",
+    "stars": 38724,
+    "verdict": "?"
+}
+# -v request lines as shown on screen (11:31:52 CST)
+$ echo '' | http -v :18931/repo.json
+POST /repo.json HTTP/1.1
+Accept-Encoding: gzip, deflate
+Connection: keep-alive
+Content-Length: 1
+User-Agent: HTTPie/3.2.4
+Accept: application/json, */*;q=0.5
+Content-Type: application/json
+Host: localhost:18931
+$ echo '' | http --ignore-stdin -v :18931/repo.json
+GET /repo.json HTTP/1.1
+Accept-Encoding: gzip, deflate
+Accept: */*

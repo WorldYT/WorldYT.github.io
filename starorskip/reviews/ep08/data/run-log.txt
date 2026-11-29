@@ -1,0 +1,62 @@
+# ep08 ripgrep vs grep — run on the box 2026-11-21 11:16:21 CST
+corpus: /workspace/starorskip/node_modules
+files: 23582  size: 465M
+ripgrep 14.1.1
+grep (GNU grep) 3.11
+load: 30.92 19.83 15.89 27/2343 1357668
+--: line 4: /usr/bin/time: No such file or directory
+--: line 4: /usr/bin/time: No such file or directory
+--: line 4: /usr/bin/time: No such file or directory
+--: line 4: /usr/bin/time: No such file or directory
+--: line 4: /usr/bin/time: No such file or directory
+--: line 4: /usr/bin/time: No such file or directory
+grep matches: 0  rg -uu matches: 0
+rg default (respects .gitignore, skips hidden): 230 matches
+run1 grep       1.247s  1444 matching lines
+run1 rg         0.358s  1444 matching lines
+run1 rg_default 0.142s  230 matching lines
+run2 grep       1.904s  1444 matching lines
+run2 rg         0.260s  1444 matching lines
+run2 rg_default 0.083s  230 matching lines
+run3 grep       1.460s  1444 matching lines
+run3 rg         0.156s  1444 matching lines
+run3 rg_default 0.109s  230 matching lines
+run4 grep       1.135s  1444 matching lines
+run4 rg         0.187s  1444 matching lines
+run4 rg_default 0.064s  230 matching lines
+run5 grep       0.968s  1444 matching lines
+run5 rg         0.193s  1444 matching lines
+run5 rg_default 0.080s  230 matching lines
+load: 27.77 20.00 16.05 19/2202 1358722
+MEDIAN grep       1.247s  matches=1444
+MEDIAN rg         0.193s  matches=1444
+MEDIAN rg_default 0.083s  matches=230
+SPEEDUP grep/rg(-uu) = 6.5x
+
+# short-form commands as shown on screen (cwd: /workspace/starorskip/node_modules), 2026-11-21 11:28:49 CST
+$ grep -rIn useEffect . | wc -l
+1444
+$ rg -uun useEffect | wc -l
+1444
+$ rg -n useEffect | wc -l
+230
+$ cat ../.gitignore
+node_modules
+dist
+.DS_Store
+.env
+
+# Ignore the output video from Git but not videos you import into src/.
+out
+.render
+
+# why: rg --debug (excerpt) — ignore rules came from /workspace/starorskip/.gitignore
+ignoring ./.bin: Ignore(IgnoreMatch(Hidden))
+ignoring ./.package-lock.json: Ignore(IgnoreMatch(Hidden))
+ignoring ./.cache: Ignore(IgnoreMatch(Hidden))
+ignoring ./minimatch/dist: Ignore(IgnoreMatch(Gitignore(Glob { from: Some("/workspace/starorskip/.gitignore"), original: "dist", actual: "**
+ignoring ./esprima/dist: Ignore(IgnoreMatch(Gitignore(Glob { from: Some("/workspace/starorskip/.gitignore"), original: "dist", actual: "**/d
+ignoring ./espree/dist: Ignore(IgnoreMatch(Gitignore(Glob { from: Some("/workspace/starorskip/.gitignore"), original: "dist", actual: "**/di
+ignoring ./@xtuc/long/dist: Ignore(IgnoreMatch(Gitignore(Glob { from: Some("/workspace/starorskip/.gitignore"), original: "dist", actual: "*
+ignoring ./@xtuc/ieee754/dist: Ignore(IgnoreMatch(Gitignore(Glob { from: Some("/workspace/starorskip/.gitignore"), original: "dist", actual:
+dirs ignored: 199 ( dist: 124 )
