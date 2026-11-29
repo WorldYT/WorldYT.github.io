@@ -1,0 +1,147 @@
+{
+ "recorded": "2026-11-29 15:39:48 EST",
+ "steps": [
+  {
+   "cmd": "python3 -m venv demo && demo/bin/pip install -q faster-whisper",
+   "t0": 0.0,
+   "t1": 10.93,
+   "rc": 0,
+   "lines": []
+  },
+  {
+   "cmd": "demo/bin/python transcribe.py moon.mp3",
+   "t0": 10.93,
+   "t1": 19.6,
+   "rc": 1,
+   "lines": [
+    [
+     11.74,
+     "Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads."
+    ],
+    [
+     19.32,
+     "Traceback (most recent call last):"
+    ],
+    [
+     19.32,
+     "  File \"/workspace/starorskip/longform/lf02-work/termcap/transcribe.py\", line 4, in <module>"
+    ],
+    [
+     19.32,
+     "    segments, info = model.transcribe(sys.argv[1], beam_size=5, language=\"en\")"
+    ],
+    [
+     19.32,
+     "                     ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^"
+    ],
+    [
+     19.32,
+     "  File \"/workspace/starorskip/longform/lf02-work/termcap/demo/lib/python3.13/site-packages/faster_whisper/transcribe.py\", line 876, in transcribe"
+    ],
+    [
+     19.32,
+     "    audio = decode_audio(audio, sampling_rate=sampling_rate)"
+    ],
+    [
+     19.32,
+     "  File \"/workspace/starorskip/longform/lf02-work/termcap/demo/lib/python3.13/site-packages/faster_whisper/audio.py\", line 46, in decode_audio"
+    ],
+    [
+     19.32,
+     "    with av.open(input_file, mode=\"r\", metadata_errors=\"ignore\") as container:"
+    ],
+    [
+     19.32,
+     "         ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^"
+    ],
+    [
+     19.32,
+     "  File \"av/container/core.py\", line 479, in av.container.core.open"
+    ],
+    [
+     19.32,
+     "    def open("
+    ],
+    [
+     19.32,
+     "TypeError: open() got an unexpected keyword argument 'metadata_errors'"
+    ]
+   ]
+  },
+  {
+   "cmd": "demo/bin/pip install -q 'av<19'",
+   "t0": 19.6,
+   "t1": 21.05,
+   "rc": 0,
+   "lines": []
+  },
+  {
+   "cmd": "demo/bin/python transcribe.py moon.mp3",
+   "t0": 21.05,
+   "t1": 77.2,
+   "rc": 0,
+   "lines": [
+    [
+     44.85,
+     "[   0.0s ->    7.0s] No strife, no prejudice, no national conflict in outer space as yet."
+    ],
+    [
+     44.85,
+     "[   7.0s ->    9.9s] It's hazard to hostile to us all."
+    ],
+    [
+     44.85,
+     "[   9.9s ->   17.0s] Its conquest deserves the best of all mankind, and its opportunity for peaceful cooperation"
+    ],
+    [
+     44.85,
+     "[  17.0s ->   19.5s] may never come again."
+    ],
+    [
+     44.85,
+     "[  19.5s ->   22.2s] But why some say the moon?"
+    ],
+    [
+     44.85,
+     "[  22.2s ->   25.1s] Why choose this as our goal?"
+    ],
+    [
+     44.85,
+     "[  25.1s ->   29.5s] And they may well ask, why climb the highest mountain?"
+    ],
+    [
+     60.74,
+     "[  29.5s ->   33.4s] Why 35 years ago, fly the Atlantic?"
+    ],
+    [
+     60.74,
+     "[  33.4s ->   35.6s] Why does rice play Texas?"
+    ],
+    [
+     60.74,
+     "[  35.6s ->   38.3s] We choose to go to the moon."
+    ],
+    [
+     60.74,
+     "[  38.3s ->   46.2s] We choose to go to the moon."
+    ],
+    [
+     60.74,
+     "[  46.2s ->   51.4s] We choose to go to the moon in this decay and do the other things, not because they"
+    ],
+    [
+     60.74,
+     "[  51.4s ->   58.6s] are easy, but because they are hard, because that goal will serve to organize and measure"
+    ],
+    [
+     77.0,
+     "[  58.6s ->   64.4s] the best of our energies and skills, because that challenge is one that we're willing"
+    ],
+    [
+     77.0,
+     "[  64.4s ->   71.4s] to accept, one we are unwilling to postpone, and one we intend to win, and the other still."
+    ]
+   ]
+  }
+ ]
+}

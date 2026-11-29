@@ -1,0 +1,13 @@
+{
+  "_note": "Benchmark values from the hands-on runs on the Grok Bot box, 2026-11-29. The raw per-run benchmark JSONs were lost when the box was reset (~15:14 CT); these values were transcribed from the run logs recorded in the working session before the reset. The install-crash session (session.json) and all page captures were re-recorded after the reset.",
+  "setup": {"audio": "JFK 'We Choose to Go to the Moon', Rice University 1962-09-12, archive.org item 8dd02d01-91b4-489b-9411-d66e0d227454, 17.8 min (17:48)", "model": "small", "device": "cpu", "precision": "fp32", "beam_size": 5, "threads": 4, "faster_whisper_repo_stars": 27113, "box": "shared Linux box, load average 10-46 during runs (timings noisy)"},
+  "full_speech_wall_time": {"openai_whisper_min": 39.6, "faster_whisper_min": 3.0, "faster_whisper_batched_s": 73, "caveat": "box was much busier during the OpenAI run; not a fair comparison"},
+  "race_3min_clip": {"rounds": 3, "faster_whisper_won": 2, "middle_result_openai_s": 67, "middle_result_faster_whisper_s": 34, "speedup": "~2x", "caveat": "OpenAI round 3 log incomplete"},
+  "accuracy_wer_pct_vs_official_transcript": {"openai_whisper": 3.9, "faster_whisper": 4.0, "normalizer": "whisper EnglishTextNormalizer", "shared_errors": ["Pitzer -> Hitler", "decade -> decay"]},
+  "spanish_fleurs_es_419_20_utts_wer_pct": 11.3,
+  "peak_ram_mb": {"openai_whisper": 1905, "faster_whisper": 2472},
+  "model_download": {"faster_whisper_small": "~430 MB", "openai_small": "~2.2 GB (per VO; as measured in session)"},
+  "int8_cpu": {"words_dropped_vs_fp32": 856, "note": "on this CPU only; no upstream issue claimed"},
+  "install": {"fresh_pip_install_crash": "TypeError: open() got an unexpected keyword argument 'metadata_errors' (PyAV 19)", "fix": "pip install 'av<19'", "upstream": "https://github.com/SYSTRAN/faster-whisper/issues/1738"},
+  "prices": {"rev_human_transcription_per_min_usd": 1.99, "jfk_speech_cost_usd": 35.42, "per_hour_usd": 119.40, "otter_pro_monthly_usd": 16.99, "otter_pro_file_imports_per_month": 10}
+}
