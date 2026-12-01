@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-01T15:19:11.360442-06:00",
-  "generated_at_ct": "Dec 1, 2026, 3:19 PM CT",
+  "generated_at": "2026-12-01T16:16:37.659245-06:00",
+  "generated_at_ct": "Dec 1, 2026, 4:16 PM CT",
   "timezone": "America/Chicago",
   "brand": {
     "name": "Why It Trades",
@@ -15,8 +15,8 @@
   },
   "headlines": [
     {
-      "time": "2026-12-01T15:19:11.360442-06:00",
-      "time_ct": "Dec 1, 2026, 3:19 PM CT",
+      "time": "2026-12-01T16:16:37.659245-06:00",
+      "time_ct": "Dec 1, 2026, 4:16 PM CT",
       "title": "Kalshi prices a 94% chance of a 25 bp hike at the Dec 9 FOMC meeting",
       "source": "Kalshi public trade API",
       "url": "https://kalshi.com/markets/kxfeddecision",
@@ -48,8 +48,8 @@
       ]
     },
     {
-      "time": "2026-12-01T15:19:11.360442-06:00",
-      "time_ct": "Dec 1, 2026, 3:19 PM CT",
+      "time": "2026-12-01T16:16:37.659245-06:00",
+      "time_ct": "Dec 1, 2026, 4:16 PM CT",
       "title": "The Fed’s next FOMC meeting is December 8–9, 2026, with a Summary of Economic Projections",
       "source": "Board of Governors of the Federal Reserve System, FOMC meeting calendars",
       "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
@@ -219,7 +219,7 @@
     {
       "time": "2026-12-01",
       "time_ct": "2026-12-01",
-      "title": "Global crypto market cap was $2.10 trillion (-0.64% over 24h); BTC dominance 57.8%",
+      "title": "Global crypto market cap was $2.09 trillion (-0.06% over 24h); BTC dominance 57.7%",
       "source": "CoinGecko global market data, via the intel lab",
       "url": "https://www.coingecko.com/en/global-charts",
       "tickers": [
@@ -1306,7 +1306,7 @@
       "category": "NFP",
       "source": "Forex Factory calendar, via the market-intelligence lab econ feed",
       "source_url": "https://www.forexfactory.com/calendar",
-      "as_of": "2026-12-01T12:28:00-0600"
+      "as_of": "2026-12-01T15:28:49-0600"
     },
     {
       "time_ct": "2026-12-03 09:00 CT",
@@ -1323,14 +1323,14 @@
       "time_ct": "Thu, Dec 3, 7:30 AM CT",
       "time_iso": "2026-12-03T07:30:00-06:00",
       "event": "USD Unemployment Claims",
-      "forecast": "190K",
+      "forecast": "192K",
       "prior": "189K",
       "impact": "Low",
       "country": "USD",
       "category": null,
       "source": "Forex Factory calendar, via the market-intelligence lab econ feed",
       "source_url": "https://www.forexfactory.com/calendar",
-      "as_of": "2026-12-01T12:28:00-0600"
+      "as_of": "2026-12-01T15:28:49-0600"
     },
     {
       "time_ct": "2026-12-04 07:30 CT",
@@ -1398,7 +1398,7 @@
       "category": "FOMC",
       "source": "Board of Governors of the Federal Reserve System, FOMC meeting calendars",
       "source_url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
-      "as_of": "2026-12-01T15:19:11.360442-06:00",
+      "as_of": "2026-12-01T16:16:37.659245-06:00",
       "note": "Meeting associated with a Summary of Economic Projections, per the official calendar footnote."
     }
   ],
@@ -1412,8 +1412,8 @@
     "source_url": "https://api.elections.kalshi.com/trade-api/v2/events/KXFEDDECISION-26DEC?with_nested_markets=true",
     "url": "https://kalshi.com/markets/kxfeddecision",
     "event_ticker": "KXFEDDECISION-26DEC",
-    "fetched_at": "2026-12-01T15:19:11.360442-06:00",
-    "fetched_at_ct": "Dec 1, 2026, 3:19 PM CT",
+    "fetched_at": "2026-12-01T16:16:37.659245-06:00",
+    "fetched_at_ct": "Dec 1, 2026, 4:16 PM CT",
     "exchange_last_updated": "2026-11-30T23:35:44.232758Z",
     "note": "Market-implied probabilities from last/bid/ask on Kalshi, fetched at the timestamp above. These are not a forecast and not a trade recommendation. Outcomes are mutually exclusive. Kalshi contract metadata can lag even when the bid/ask in the same response is current.",
     "outcomes": [
@@ -1424,7 +1424,7 @@
         "bid": 0.93,
         "ask": 0.94,
         "mid": 0.935,
-        "volume": "6466926.52",
+        "volume": "6473379.56",
         "updated_time": "2026-11-30T23:35:44.253767Z"
       },
       {
@@ -1434,7 +1434,7 @@
         "bid": 0.05,
         "ask": 0.06,
         "mid": 0.055,
-        "volume": "10862312.13",
+        "volume": "10885557.97",
         "updated_time": "2026-11-30T23:35:44.253767Z"
       },
       {
@@ -1444,7 +1444,7 @@
         "bid": 0.01,
         "ask": 0.02,
         "mid": 0.015,
-        "volume": "13992012.40",
+        "volume": "14007541.53",
         "updated_time": "2026-11-30T23:35:44.253767Z"
       },
       {
@@ -1454,7 +1454,7 @@
         "bid": 0.0,
         "ask": 0.01,
         "mid": 0.005,
-        "volume": "1042217.39",
+        "volume": "1044555.36",
         "updated_time": "2026-11-30T23:35:44.253767Z"
       },
       {
@@ -1478,8 +1478,8 @@
     "sep_note": "Meeting associated with a Summary of Economic Projections, per the official calendar footnote.",
     "source": "Board of Governors of the Federal Reserve System, FOMC meeting calendars",
     "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
-    "fetched_at": "2026-12-01T15:19:11.360442-06:00",
-    "fetched_at_ct": "Dec 1, 2026, 3:19 PM CT"
+    "fetched_at": "2026-12-01T16:16:37.659245-06:00",
+    "fetched_at_ct": "Dec 1, 2026, 4:16 PM CT"
   },
   "levels": [
     {
@@ -1788,9 +1788,9 @@
     }
   ],
   "crypto": {
-    "market_cap_usd": 2101200950967.541,
-    "change_24h_pct": -0.6392487750120993,
-    "btc_dominance": 57.81646872470407,
+    "market_cap_usd": 2094848528915.6594,
+    "change_24h_pct": -0.06496162300983971,
+    "btc_dominance": 57.72715206898413,
     "as_of": "2026-12-01",
     "source": "CoinGecko global market data, via the intel lab",
     "url": "https://www.coingecko.com/en/global-charts"
