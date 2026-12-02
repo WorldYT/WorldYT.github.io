@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-02T08:19:26.857569-06:00",
-  "generated_at_ct": "Dec 2, 2026, 8:19 AM CT",
+  "generated_at": "2026-12-02T08:35:01.680998-06:00",
+  "generated_at_ct": "Dec 2, 2026, 8:35 AM CT",
   "timezone": "America/Chicago",
   "brand": {
     "name": "Why It Trades",
@@ -15,9 +15,9 @@
   },
   "headlines": [
     {
-      "time": "2026-12-02T08:19:26.857569-06:00",
-      "time_ct": "Dec 2, 2026, 8:19 AM CT",
-      "title": "Kalshi prices a 94% chance of a 25 bp hike at the Dec 9 FOMC meeting",
+      "time": "2026-12-02T08:35:01.680998-06:00",
+      "time_ct": "Dec 2, 2026, 8:35 AM CT",
+      "title": "Kalshi prices a 93% chance of a 25 bp hike at the Dec 9 FOMC meeting",
       "source": "Kalshi public trade API",
       "url": "https://kalshi.com/markets/kxfeddecision",
       "tickers": [
@@ -28,7 +28,7 @@
         "DXY"
       ],
       "possible_direction": "mixed",
-      "why": "Market-implied odds (last 94¢, bid/ask 93–94¢), not a forecast. A path that is already heavily priced may matter more if it is confirmed or denied than as a fresh surprise.",
+      "why": "Market-implied odds (last 93¢, bid/ask 93–94¢), not a forecast. A path that is already heavily priced may matter more if it is confirmed or denied than as a fresh surprise.",
       "could_move": [
         {
           "ticker": "TLT",
@@ -48,8 +48,8 @@
       ]
     },
     {
-      "time": "2026-12-02T08:19:26.857569-06:00",
-      "time_ct": "Dec 2, 2026, 8:19 AM CT",
+      "time": "2026-12-02T08:35:01.680998-06:00",
+      "time_ct": "Dec 2, 2026, 8:35 AM CT",
       "title": "The Fed’s next FOMC meeting is December 8–9, 2026, with a Summary of Economic Projections",
       "source": "Board of Governors of the Federal Reserve System, FOMC meeting calendars",
       "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
@@ -1378,7 +1378,7 @@
       "category": "FOMC",
       "source": "Board of Governors of the Federal Reserve System, FOMC meeting calendars",
       "source_url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
-      "as_of": "2026-12-02T08:19:26.857569-06:00",
+      "as_of": "2026-12-02T08:35:01.680998-06:00",
       "note": "Meeting associated with a Summary of Economic Projections, per the official calendar footnote."
     }
   ],
@@ -1392,29 +1392,29 @@
     "source_url": "https://api.elections.kalshi.com/trade-api/v2/events/KXFEDDECISION-26DEC?with_nested_markets=true",
     "url": "https://kalshi.com/markets/kxfeddecision",
     "event_ticker": "KXFEDDECISION-26DEC",
-    "fetched_at": "2026-12-02T08:19:26.857569-06:00",
-    "fetched_at_ct": "Dec 2, 2026, 8:19 AM CT",
+    "fetched_at": "2026-12-02T08:35:01.680998-06:00",
+    "fetched_at_ct": "Dec 2, 2026, 8:35 AM CT",
     "exchange_last_updated": "2026-11-30T23:35:44.232758Z",
     "note": "Market-implied probabilities from last/bid/ask on Kalshi, fetched at the timestamp above. These are not a forecast and not a trade recommendation. Outcomes are mutually exclusive. Kalshi contract metadata can lag even when the bid/ask in the same response is current.",
     "outcomes": [
       {
         "label": "Hike 25bps",
         "ticker": "KXFEDDECISION-26DEC-H25",
-        "last": 0.94,
+        "last": 0.93,
         "bid": 0.93,
         "ask": 0.94,
         "mid": 0.935,
-        "volume": "6567157.98",
+        "volume": "6567544.43",
         "updated_time": "2026-11-30T23:35:44.253767Z"
       },
       {
         "label": "Hike >25bps",
         "ticker": "KXFEDDECISION-26DEC-H26",
-        "last": 0.05,
+        "last": 0.04,
         "bid": 0.04,
         "ask": 0.05,
         "mid": 0.045,
-        "volume": "11177870.78",
+        "volume": "11179751.55",
         "updated_time": "2026-11-30T23:35:44.253767Z"
       },
       {
@@ -1424,7 +1424,7 @@
         "bid": 0.01,
         "ask": 0.02,
         "mid": 0.015,
-        "volume": "14301324.94",
+        "volume": "14305337.98",
         "updated_time": "2026-11-30T23:35:44.253767Z"
       },
       {
@@ -1444,7 +1444,7 @@
         "bid": 0.0,
         "ask": 0.01,
         "mid": 0.005,
-        "volume": "1798167.06",
+        "volume": "1798213.81",
         "updated_time": "2026-11-30T23:35:44.253767Z"
       }
     ]
@@ -1458,8 +1458,8 @@
     "sep_note": "Meeting associated with a Summary of Economic Projections, per the official calendar footnote.",
     "source": "Board of Governors of the Federal Reserve System, FOMC meeting calendars",
     "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
-    "fetched_at": "2026-12-02T08:19:26.857569-06:00",
-    "fetched_at_ct": "Dec 2, 2026, 8:19 AM CT"
+    "fetched_at": "2026-12-02T08:35:01.680998-06:00",
+    "fetched_at_ct": "Dec 2, 2026, 8:35 AM CT"
   },
   "levels": [
     {
@@ -2254,6 +2254,13 @@
     }
   ],
   "posts": [
+    {
+      "title": "Warren Buffett dies at 96: what it could mean for BRK.B",
+      "url": "https://www.instagram.com/reel/Dgcxd64O090/",
+      "date": "Dec 2, 2026",
+      "type": "reel",
+      "caption": "Berkshire announced Buffett died Dec 1 at 96. Abel is already CEO and Howard Buffett is chairman. BRK.B was $571.38 pre-market, down 0.4%. Possibilities, not calls."
+    },
     {
       "title": "Stocks shrug off oil, Nasdaq +1.3%",
       "url": "https://www.instagram.com/reel/DgbBylChhxh/",
