@@ -1,53 +1,60 @@
 {
- "posts": [
-  {
-   "title": "Warren Buffett dies at 96: what it could mean for BRK.B",
-   "url": "https://www.instagram.com/reel/Dgcxd64O090/",
-   "date": "Dec 2, 2026",
-   "type": "reel",
-   "caption": "Berkshire announced Buffett died Dec 1 at 96. Abel is already CEO and Howard Buffett is chairman. BRK.B was $571.38 pre-market, down 0.4%. Possibilities, not calls."
-  },
-  {
-   "title": "Stocks shrug off oil, Nasdaq +1.3%",
-   "url": "https://www.instagram.com/reel/DgbBylChhxh/",
-   "date": "Dec 1, 2026",
-   "type": "reel",
-   "caption": "Oil jumped and the 10-year topped 5%, but stocks still rallied 📈 Everything that moved markets in the last 24 hours:"
-  },
-  {
-   "title": "Tanker mines spike oil +4.4%",
-   "url": "https://www.instagram.com/reel/Dga7SHoh6RB/",
-   "date": "Dec 1, 2026",
-   "type": "reel",
-   "caption": "Here's why oil just jumped 4.4% today and what it could hit in your trades 🛢️"
-  },
-  {
-   "title": "Why Cyber Monday could hit your trades",
-   "url": "https://www.instagram.com/whyittrades/reel/DgXg-fEBTvp/",
-   "date": "Nov 30, 2026",
-   "type": "reel",
-   "caption": "Last 24 hours in markets: best Thanksgiving week since 2008, crypto down 3.2%, BOJ hike talk, dollar near a 20-month high, oil's monthly drop and 94% Fed hike odds. Possibilities, not calls."
-  },
-  {
-   "title": "The week that could move your trades: jobs Friday, Fed hike odds at 94%",
-   "url": "https://www.instagram.com/p/DgU6aTvkTr6/",
-   "date": "Nov 29, 2026",
-   "type": "carousel",
-   "caption": "ISM, JOLTS, ISM services, wages and the Nov jobs report (Fri Dec 4), plus Kalshi Fed odds, and what each could move. Possibilities, not calls."
-  },
-  {
-   "title": "Why a $5.9 billion bank failure could move Monday",
-   "url": "https://www.instagram.com/whyittrades/reel/DgUdV0xhXo9/",
-   "date": "Nov 29, 2026",
-   "type": "reel",
-   "caption": "United Fidelity Bank's failure and what it could mean for regional banks ($KRE)."
-  },
-  {
-   "title": "Why the Fed may still hike",
-   "url": "https://www.instagram.com/whyittrades/reel/DgUbfGfSOuT/",
-   "date": "",
-   "type": "reel",
-   "caption": ""
-  }
- ]
+  "posts": [
+    {
+      "title": "Quantum scare hits Bitcoin: BTC -12.7% pre-market",
+      "url": "https://www.instagram.com/reel/DgfVPM6BkTx/",
+      "date": "Dec 3, 2026",
+      "type": "reel",
+      "caption": "Bitcoin dropped 12.7% after a federal encryption warning 🔐 Everything that moved markets in the last 24 hours:"
+    },
+    {
+      "title": "Warren Buffett dies at 96: what it could mean for BRK.B",
+      "url": "https://www.instagram.com/reel/Dgcxd64O090/",
+      "date": "Dec 2, 2026",
+      "type": "reel",
+      "caption": "Berkshire announced Buffett died Dec 1 at 96. Abel is already CEO and Howard Buffett is chairman. BRK.B was $571.38 pre-market, down 0.4%. Possibilities, not calls."
+    },
+    {
+      "title": "Stocks shrug off oil, Nasdaq +1.3%",
+      "url": "https://www.instagram.com/reel/DgbBylChhxh/",
+      "date": "Dec 1, 2026",
+      "type": "reel",
+      "caption": "Oil jumped and the 10-year topped 5%, but stocks still rallied 📈 Everything that moved markets in the last 24 hours:"
+    },
+    {
+      "title": "Tanker mines spike oil +4.4%",
+      "url": "https://www.instagram.com/reel/Dga7SHoh6RB/",
+      "date": "Dec 1, 2026",
+      "type": "reel",
+      "caption": "Here's why oil just jumped 4.4% today and what it could hit in your trades 🛢️"
+    },
+    {
+      "title": "Why Cyber Monday could hit your trades",
+      "url": "https://www.instagram.com/whyittrades/reel/DgXg-fEBTvp/",
+      "date": "Nov 30, 2026",
+      "type": "reel",
+      "caption": "Last 24 hours in markets: best Thanksgiving week since 2008, crypto down 3.2%, BOJ hike talk, dollar near a 20-month high, oil's monthly drop and 94% Fed hike odds. Possibilities, not calls."
+    },
+    {
+      "title": "The week that could move your trades: jobs Friday, Fed hike odds at 94%",
+      "url": "https://www.instagram.com/p/DgU6aTvkTr6/",
+      "date": "Nov 29, 2026",
+      "type": "carousel",
+      "caption": "ISM, JOLTS, ISM services, wages and the Nov jobs report (Fri Dec 4), plus Kalshi Fed odds, and what each could move. Possibilities, not calls."
+    },
+    {
+      "title": "Why a $5.9 billion bank failure could move Monday",
+      "url": "https://www.instagram.com/whyittrades/reel/DgUdV0xhXo9/",
+      "date": "Nov 29, 2026",
+      "type": "reel",
+      "caption": "United Fidelity Bank's failure and what it could mean for regional banks ($KRE)."
+    },
+    {
+      "title": "Why the Fed may still hike",
+      "url": "https://www.instagram.com/whyittrades/reel/DgUbfGfSOuT/",
+      "date": "",
+      "type": "reel",
+      "caption": ""
+    }
+  ]
 }
