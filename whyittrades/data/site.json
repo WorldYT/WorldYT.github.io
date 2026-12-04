@@ -1,4 +1,1095 @@
-[... earlier output omitted: 1092 lines, 38824 characters dropped from the start ...]
+{
+  "generated_at": "2026-12-04T11:57:08.815118-06:00",
+  "generated_at_ct": "Dec 4, 2026, 11:57 AM CT",
+  "timezone": "America/Chicago",
+  "brand": {
+    "name": "Why It Trades",
+    "handle": "@whyittrades",
+    "instagram": "https://www.instagram.com/whyittrades/",
+    "tagline": "News, then the trade."
+  },
+  "disclaimer": "Not financial advice. This is market information, not a recommendation to buy or sell anything. Directions on this page are labelled possibilities, not trade calls. Markets can move for reasons this page does not cover. Do your own work.",
+  "export": {
+    "source": "trading-bot daily export",
+    "generated_at": "2026-12-04T06:30:21-06:00"
+  },
+  "headlines": [
+    {
+      "time": "2026-12-04T11:57:08.815118-06:00",
+      "time_ct": "Dec 4, 2026, 11:57 AM CT",
+      "title": "Kalshi prices a 96% chance of a 25 bp hike at the Dec 9 FOMC meeting",
+      "source": "Kalshi public trade API",
+      "url": "https://kalshi.com/markets/kxfeddecision",
+      "tickers": [
+        "SPY",
+        "QQQ",
+        "IWM",
+        "TLT",
+        "DXY"
+      ],
+      "possible_direction": "mixed",
+      "why": "Market-implied odds (last 96¢, bid/ask 96–97¢), not a forecast. A path that is already heavily priced may matter more if it is confirmed or denied than as a fresh surprise.",
+      "could_move": [
+        {
+          "ticker": "TLT",
+          "direction": "watch",
+          "note": "Rates path; possibility only."
+        },
+        {
+          "ticker": "IWM",
+          "direction": "watch",
+          "note": "Small caps are often sensitive to the policy rate; possibility only."
+        },
+        {
+          "ticker": "DXY",
+          "direction": "watch",
+          "note": "Dollar often reacts to the funds-rate path; possibility only."
+        }
+      ]
+    },
+    {
+      "time": "2026-12-04T11:57:08.815118-06:00",
+      "time_ct": "Dec 4, 2026, 11:57 AM CT",
+      "title": "The Fed’s next FOMC meeting is December 8–9, 2026, with a Summary of Economic Projections",
+      "source": "Board of Governors of the Federal Reserve System, FOMC meeting calendars",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "tickers": [
+        "SPY",
+        "QQQ",
+        "TLT",
+        "DXY"
+      ],
+      "possible_direction": "watch",
+      "why": "Official meeting dates from the Federal Reserve calendar. Policy, the statement, and SEP dots can possibly move rates, the dollar, and index futures. This is not a call.",
+      "could_move": [
+        {
+          "ticker": "TLT",
+          "direction": "watch",
+          "note": "Possibility only."
+        },
+        {
+          "ticker": "SPY",
+          "direction": "watch",
+          "note": "Possibility only."
+        },
+        {
+          "ticker": "DXY",
+          "direction": "watch",
+          "note": "Possibility only."
+        }
+      ]
+    },
+    {
+      "time": "2026-12-04T07:30:00-0600",
+      "time_ct": "Fri, Dec 4, 7:30 AM CT",
+      "title": "U.S. nonfarm payrolls are due Friday, Dec 4 at 7:30 AM CT (forecast 92K, previous 165K)",
+      "source": "Forex Factory calendar, via the market-intelligence lab econ feed",
+      "url": "https://www.forexfactory.com/calendar",
+      "tickers": [
+        "SPY",
+        "QQQ",
+        "TLT",
+        "DXY",
+        "IWM"
+      ],
+      "possible_direction": "watch",
+      "why": "A jobs print that is stronger or weaker than the forecast can possibly move rate-path odds, the dollar, and index futures into the Dec 9 FOMC meeting. This is a calendar alert, not a call.",
+      "could_move": [
+        {
+          "ticker": "TLT",
+          "direction": "watch",
+          "note": "Rate-path sensitivity. Possibility only."
+        },
+        {
+          "ticker": "DXY",
+          "direction": "watch",
+          "note": "Dollar often reacts to labor data. Possibility only."
+        },
+        {
+          "ticker": "SPY",
+          "direction": "watch",
+          "note": "Index futures often reprice around the print. Possibility only."
+        }
+      ]
+    },
+    {
+      "time": "2026-12-03T00:00:00-06:00",
+      "title": "US BTC spot ETF flows: net -295.2 US$m on 2026-12-03",
+      "source": "Farside",
+      "url": "https://farside.co.uk/btc/",
+      "tickers": [
+        "BTC",
+        "IBIT"
+      ],
+      "possible_direction": "bearish",
+      "why": "Latest published US BTC spot ETF day was a net outflow of -295.2 US$m (Farside public table). Direction follows the flow sign, not a price forecast.",
+      "as_of": "2026-12-03T00:00:00-06:00",
+      "direction_is_soft": true,
+      "could_move": [
+        {
+          "ticker": "BTC",
+          "direction": "bearish",
+          "note": "Possibility only, not a trade call."
+        },
+        {
+          "ticker": "IBIT",
+          "direction": "bearish",
+          "note": "Possibility only, not a trade call."
+        }
+      ]
+    },
+    {
+      "time": "2026-12-03T00:00:00-06:00",
+      "title": "US ETH spot ETF flows: net -54.1 US$m on 2026-12-03",
+      "source": "Farside",
+      "url": "https://farside.co.uk/eth/",
+      "tickers": [
+        "ETH",
+        "ETHA"
+      ],
+      "possible_direction": "bearish",
+      "why": "Latest published US ETH spot ETF day was a net outflow of -54.1 US$m (Farside public table). Direction follows the flow sign, not a price forecast.",
+      "as_of": "2026-12-03T00:00:00-06:00",
+      "direction_is_soft": true,
+      "could_move": [
+        {
+          "ticker": "ETH",
+          "direction": "bearish",
+          "note": "Possibility only, not a trade call."
+        },
+        {
+          "ticker": "ETHA",
+          "direction": "bearish",
+          "note": "Possibility only, not a trade call."
+        }
+      ]
+    },
+    {
+      "time": "2026-12-03",
+      "time_ct": "2026-12-03",
+      "title": "The 10-year Treasury yield was 5.08% on 2026-12-03",
+      "source": "U.S. Treasury daily yield curve",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates",
+      "tickers": [
+        "TLT",
+        "SPY",
+        "IWM",
+        "XHB"
+      ],
+      "possible_direction": "watch",
+      "why": "Higher long-term yields can possibly weigh on duration-sensitive trades and housing-related names, and support the dollar; lower yields can possibly do the reverse. This is context, not a call.",
+      "could_move": [
+        {
+          "ticker": "TLT",
+          "direction": "watch",
+          "note": "Long duration. Possibility only."
+        },
+        {
+          "ticker": "XHB",
+          "direction": "watch",
+          "note": "Housing is often rate-sensitive. Possibility only."
+        },
+        {
+          "ticker": "IWM",
+          "direction": "watch",
+          "note": "Small caps often react to the rate path. Possibility only."
+        }
+      ]
+    },
+    {
+      "time": "2026-12-04",
+      "time_ct": "2026-12-04",
+      "title": "Global crypto market cap was $1.86 trillion (-7.21% over 24h); BTC dominance 55.2%",
+      "source": "CoinGecko global market data, via the intel lab",
+      "url": "https://www.coingecko.com/en/global-charts",
+      "tickers": [
+        "BTC",
+        "ETH",
+        "IBIT",
+        "COIN",
+        "MSTR"
+      ],
+      "possible_direction": "bearish",
+      "why": "24-hour CoinGecko snapshot. A broad market-cap move can possibly spill into BTC, ETH, and related equity names; this is not a call.",
+      "could_move": [
+        {
+          "ticker": "BTC",
+          "direction": "bearish",
+          "note": "Possibility only, not a trade call."
+        },
+        {
+          "ticker": "ETH",
+          "direction": "bearish",
+          "note": "Possibility only, not a trade call."
+        },
+        {
+          "ticker": "IBIT",
+          "direction": "bearish",
+          "note": "Possibility only, not a trade call."
+        },
+        {
+          "ticker": "COIN",
+          "direction": "bearish",
+          "note": "Possibility only, not a trade call."
+        },
+        {
+          "ticker": "MSTR",
+          "direction": "bearish",
+          "note": "Possibility only, not a trade call."
+        }
+      ]
+    },
+    {
+      "time": "2026-12-04T06:26:18-06:00",
+      "title": "NBIS +12.2% (last 114.85)",
+      "source": "Yahoo Finance (intel datacenter watch)",
+      "url": null,
+      "tickers": [
+        "NBIS"
+      ],
+      "possible_direction": "bullish",
+      "why": "Observed daily move of +12.2% on the Yahoo quote (a printed move, not a forecast).",
+      "as_of": "2026-12-04T06:26:18-06:00",
+      "direction_is_soft": true,
+      "could_move": [
+        {
+          "ticker": "NBIS",
+          "direction": "bullish",
+          "note": "Possibility only, not a trade call."
+        }
+      ]
+    },
+    {
+      "time": "2026-12-04T06:03:08-05:00",
+      "title": "JPM: 424B2 - JPMORGAN CHASE & CO (0000019617) (Filer)",
+      "source": "SEC EDGAR (watchlist filter)",
+      "url": "https://www.sec.gov/Archives/edgar/data/19617/000121390026126625/0001213900-26-126625-index.htm",
+      "tickers": [
+        "JPM"
+      ],
+      "possible_direction": "watch",
+      "why": "No clear directional wording was matched, so direction is unclear.",
+      "as_of": "2026-12-04T06:03:08-05:00",
+      "direction_is_soft": false,
+      "could_move": [
+        {
+          "ticker": "JPM",
+          "direction": "watch",
+          "note": "Possibility only, not a trade call."
+        }
+      ]
+    },
+    {
+      "time": "2026-12-04T05:10:00-06:00",
+      "title": "VRT: Can Modexus Deliver on Its Ambitious Fiscal 2029 Targets?",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/modexus-deliver-ambitious-fiscal-2029-111000586.html?.tsrc=rss",
+      "tickers": [
+        "VRT"
+      ],
+      "possible_direction": "watch",
+      "why": "No clear directional wording was matched, so direction is unclear. Collector tag: data-center mention.",
+      "as_of": "2026-12-04T05:10:00-06:00",
+      "direction_is_soft": false,
+      "could_move": [
+        {
+          "ticker": "VRT",
+          "direction": "watch",
+          "note": "Possibility only, not a trade call."
+        }
+      ]
+    },
+    {
+      "time": "2026-12-04T03:13:42-06:00",
+      "title": "CRWV: Nvidia Export Rules Could Lift Dell Stock And Other AI Data Center Picks",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-export-rules-could-lift-091342724.html?.tsrc=rss",
+      "tickers": [
+        "CRWV"
+      ],
+      "possible_direction": "watch",
+      "why": "No clear directional wording was matched, so direction is unclear. Collector tag: data-center mention.",
+      "as_of": "2026-12-04T03:13:42-06:00",
+      "direction_is_soft": false,
+      "could_move": [
+        {
+          "ticker": "CRWV",
+          "direction": "watch",
+          "note": "Possibility only, not a trade call."
+        }
+      ]
+    },
+    {
+      "time": "2026-12-04T01:38:00-06:00",
+      "title": "CEG: The Zacks Analyst Blog Highlights Constellation Energy, Cummins and Eaton",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/energy/articles/zacks-analyst-blog-highlights-constellation-073800340.html?.tsrc=rss",
+      "tickers": [
+        "CEG"
+      ],
+      "possible_direction": "watch",
+      "why": "No clear directional wording was matched, so direction is unclear. Collector tag: data-center mention.",
+      "as_of": "2026-12-04T01:38:00-06:00",
+      "direction_is_soft": false,
+      "could_move": [
+        {
+          "ticker": "CEG",
+          "direction": "watch",
+          "note": "Possibility only, not a trade call."
+        }
+      ]
+    },
+    {
+      "time": "2026-12-03T23:21:18-06:00",
+      "title": "APLD: Applied Digital (APLD) Sees North Dakota Data Center Demand Rise After State Restrictions",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/applied-digital-apld-sees-north-052118298.html?.tsrc=rss",
+      "tickers": [
+        "APLD"
+      ],
+      "possible_direction": "watch",
+      "why": "No clear directional wording was matched, so direction is unclear. Collector tag: data-center mention.",
+      "as_of": "2026-12-03T23:21:18-06:00",
+      "direction_is_soft": false,
+      "could_move": [
+        {
+          "ticker": "APLD",
+          "direction": "watch",
+          "note": "Possibility only, not a trade call."
+        }
+      ]
+    },
+    {
+      "time": "2026-12-03T21:49:56-05:00",
+      "title": "JPM: 424B2 - JPMORGAN CHASE & CO (0000019617) (Filer)",
+      "source": "SEC EDGAR (watchlist filter)",
+      "url": "https://www.sec.gov/Archives/edgar/data/19617/000121390026126622/0001213900-26-126622-index.htm",
+      "tickers": [
+        "JPM"
+      ],
+      "possible_direction": "watch",
+      "why": "No clear directional wording was matched, so direction is unclear.",
+      "as_of": "2026-12-03T21:49:56-05:00",
+      "direction_is_soft": false,
+      "could_move": [
+        {
+          "ticker": "JPM",
+          "direction": "watch",
+          "note": "Possibility only, not a trade call."
+        }
+      ]
+    },
+    {
+      "time": "2026-12-03T21:36:52-05:00",
+      "title": "TSLA: 8-K - Tesla, Inc. (0001318605) (Filer)",
+      "source": "SEC EDGAR (watchlist filter)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026077324/0001628280-26-077324-index.htm",
+      "tickers": [
+        "TSLA"
+      ],
+      "possible_direction": "watch",
+      "why": "No clear directional wording was matched, so direction is unclear.",
+      "as_of": "2026-12-03T21:36:52-05:00",
+      "direction_is_soft": false,
+      "could_move": [
+        {
+          "ticker": "TSLA",
+          "direction": "watch",
+          "note": "Possibility only, not a trade call."
+        }
+      ]
+    },
+    {
+      "time": "2026-12-03T18:35:15-05:00",
+      "title": "AAPL: 4 - Apple Inc. (0000320193) (Issuer)",
+      "source": "SEC EDGAR (watchlist filter)",
+      "url": "https://www.sec.gov/Archives/edgar/data/320193/000114036126046868/0001140361-26-046868-index.htm",
+      "tickers": [
+        "AAPL"
+      ],
+      "possible_direction": "watch",
+      "why": "No clear directional wording was matched, so direction is unclear.",
+      "as_of": "2026-12-03T18:35:15-05:00",
+      "direction_is_soft": false,
+      "could_move": [
+        {
+          "ticker": "AAPL",
+          "direction": "watch",
+          "note": "Possibility only, not a trade call."
+        }
+      ]
+    },
+    {
+      "time": "2026-12-03T17:29:23-05:00",
+      "title": "JPM: 424B2 - JPMORGAN CHASE & CO (0000019617) (Filer)",
+      "source": "SEC EDGAR (watchlist filter)",
+      "url": "https://www.sec.gov/Archives/edgar/data/19617/000191870426038391/0001918704-26-038391-index.htm",
+      "tickers": [
+        "JPM"
+      ],
+      "possible_direction": "watch",
+      "why": "No clear directional wording was matched, so direction is unclear.",
+      "as_of": "2026-12-03T17:29:23-05:00",
+      "direction_is_soft": false,
+      "could_move": [
+        {
+          "ticker": "JPM",
+          "direction": "watch",
+          "note": "Possibility only, not a trade call."
+        }
+      ]
+    },
+    {
+      "time": "2026-12-03T16:41:14-05:00",
+      "title": "JPM: 424B2 - JPMORGAN CHASE & CO (0000019617) (Filer)",
+      "source": "SEC EDGAR (watchlist filter)",
+      "url": "https://www.sec.gov/Archives/edgar/data/19617/000191870426038378/0001918704-26-038378-index.htm",
+      "tickers": [
+        "JPM"
+      ],
+      "possible_direction": "watch",
+      "why": "No clear directional wording was matched, so direction is unclear.",
+      "as_of": "2026-12-03T16:41:14-05:00",
+      "direction_is_soft": false,
+      "could_move": [
+        {
+          "ticker": "JPM",
+          "direction": "watch",
+          "note": "Possibility only, not a trade call."
+        }
+      ]
+    },
+    {
+      "time": "2026-12-03T16:39:54-05:00",
+      "title": "JPM: 424B2 - JPMORGAN CHASE & CO (0000019617) (Filer)",
+      "source": "SEC EDGAR (watchlist filter)",
+      "url": "https://www.sec.gov/Archives/edgar/data/19617/000191870426038377/0001918704-26-038377-index.htm",
+      "tickers": [
+        "JPM"
+      ],
+      "possible_direction": "watch",
+      "why": "No clear directional wording was matched, so direction is unclear.",
+      "as_of": "2026-12-03T16:39:54-05:00",
+      "direction_is_soft": false,
+      "could_move": [
+        {
+          "ticker": "JPM",
+          "direction": "watch",
+          "note": "Possibility only, not a trade call."
+        }
+      ]
+    },
+    {
+      "time": "2026-12-03T16:39:48-05:00",
+      "title": "HOOD: 4 - Robinhood Markets, Inc. (0001783879) (Issuer)",
+      "source": "SEC EDGAR (watchlist filter)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1783879/000187052926000015/0001870529-26-000015-index.htm",
+      "tickers": [
+        "HOOD"
+      ],
+      "possible_direction": "watch",
+      "why": "No clear directional wording was matched, so direction is unclear.",
+      "as_of": "2026-12-03T16:39:48-05:00",
+      "direction_is_soft": false,
+      "could_move": [
+        {
+          "ticker": "HOOD",
+          "direction": "watch",
+          "note": "Possibility only, not a trade call."
+        }
+      ]
+    },
+    {
+      "time": "2026-12-03T16:38:55-05:00",
+      "title": "HOOD: 4 - Robinhood Markets, Inc. (0001783879) (Issuer)",
+      "source": "SEC EDGAR (watchlist filter)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1783879/000170711226000010/0001707112-26-000010-index.htm",
+      "tickers": [
+        "HOOD"
+      ],
+      "possible_direction": "watch",
+      "why": "No clear directional wording was matched, so direction is unclear.",
+      "as_of": "2026-12-03T16:38:55-05:00",
+      "direction_is_soft": false,
+      "could_move": [
+        {
+          "ticker": "HOOD",
+          "direction": "watch",
+          "note": "Possibility only, not a trade call."
+        }
+      ]
+    },
+    {
+      "time": "2026-12-03T16:37:28-05:00",
+      "title": "HOOD: 4 - Robinhood Markets, Inc. (0001783879) (Issuer)",
+      "source": "SEC EDGAR (watchlist filter)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1783879/000210858926000027/0002108589-26-000027-index.htm",
+      "tickers": [
+        "HOOD"
+      ],
+      "possible_direction": "watch",
+      "why": "No clear directional wording was matched, so direction is unclear.",
+      "as_of": "2026-12-03T16:37:28-05:00",
+      "direction_is_soft": false,
+      "could_move": [
+        {
+          "ticker": "HOOD",
+          "direction": "watch",
+          "note": "Possibility only, not a trade call."
+        }
+      ]
+    },
+    {
+      "time": "2026-12-03T16:36:11-05:00",
+      "title": "HOOD: 4 - Robinhood Markets, Inc. (0001783879) (Issuer)",
+      "source": "SEC EDGAR (watchlist filter)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1783879/000165921126000020/0001659211-26-000020-index.htm",
+      "tickers": [
+        "HOOD"
+      ],
+      "possible_direction": "watch",
+      "why": "No clear directional wording was matched, so direction is unclear.",
+      "as_of": "2026-12-03T16:36:11-05:00",
+      "direction_is_soft": false,
+      "could_move": [
+        {
+          "ticker": "HOOD",
+          "direction": "watch",
+          "note": "Possibility only, not a trade call."
+        }
+      ]
+    },
+    {
+      "time": "2026-12-03T16:35:32-05:00",
+      "title": "JPM: 424B2 - JPMORGAN CHASE & CO (0000019617) (Filer)",
+      "source": "SEC EDGAR (watchlist filter)",
+      "url": "https://www.sec.gov/Archives/edgar/data/19617/000121390026126492/0001213900-26-126492-index.htm",
+      "tickers": [
+        "JPM"
+      ],
+      "possible_direction": "watch",
+      "why": "No clear directional wording was matched, so direction is unclear.",
+      "as_of": "2026-12-03T16:35:32-05:00",
+      "direction_is_soft": false,
+      "could_move": [
+        {
+          "ticker": "JPM",
+          "direction": "watch",
+          "note": "Possibility only, not a trade call."
+        }
+      ]
+    },
+    {
+      "time": "2026-12-03T16:34:56-05:00",
+      "title": "HOOD: 4 - Robinhood Markets, Inc. (0001783879) (Issuer)",
+      "source": "SEC EDGAR (watchlist filter)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1783879/000170556026000029/0001705560-26-000029-index.htm",
+      "tickers": [
+        "HOOD"
+      ],
+      "possible_direction": "watch",
+      "why": "No clear directional wording was matched, so direction is unclear.",
+      "as_of": "2026-12-03T16:34:56-05:00",
+      "direction_is_soft": false,
+      "could_move": [
+        {
+          "ticker": "HOOD",
+          "direction": "watch",
+          "note": "Possibility only, not a trade call."
+        }
+      ]
+    },
+    {
+      "time": "2026-12-03T16:23:35-05:00",
+      "title": "AMZN: 4 - AMAZON COM INC (0001018724) (Issuer)",
+      "source": "SEC EDGAR (watchlist filter)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000060/0001018724-26-000060-index.htm",
+      "tickers": [
+        "AMZN"
+      ],
+      "possible_direction": "watch",
+      "why": "No clear directional wording was matched, so direction is unclear.",
+      "as_of": "2026-12-03T16:23:35-05:00",
+      "direction_is_soft": false,
+      "could_move": [
+        {
+          "ticker": "AMZN",
+          "direction": "watch",
+          "note": "Possibility only, not a trade call."
+        }
+      ]
+    },
+    {
+      "time": "2026-12-03T16:21:05-05:00",
+      "title": "JPM: 424B2 - JPMORGAN CHASE & CO (0000019617) (Filer)",
+      "source": "SEC EDGAR (watchlist filter)",
+      "url": "https://www.sec.gov/Archives/edgar/data/19617/000121390026126479/0001213900-26-126479-index.htm",
+      "tickers": [
+        "JPM"
+      ],
+      "possible_direction": "watch",
+      "why": "No clear directional wording was matched, so direction is unclear.",
+      "as_of": "2026-12-03T16:21:05-05:00",
+      "direction_is_soft": false,
+      "could_move": [
+        {
+          "ticker": "JPM",
+          "direction": "watch",
+          "note": "Possibility only, not a trade call."
+        }
+      ]
+    },
+    {
+      "time": "2026-12-03T16:18:22-06:00",
+      "title": "IREN: Trump Signs Data Center Energy Bill: Why It Matters",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/m/64279bb8-1510-3f2e-a37a-2967a390ec4d/trump-signs-data-center.html?.tsrc=rss",
+      "tickers": [
+        "IREN"
+      ],
+      "possible_direction": "watch",
+      "why": "No clear directional wording was matched, so direction is unclear. Collector tag: data-center mention.",
+      "as_of": "2026-12-03T16:18:22-06:00",
+      "direction_is_soft": false,
+      "could_move": [
+        {
+          "ticker": "IREN",
+          "direction": "watch",
+          "note": "Possibility only, not a trade call."
+        }
+      ]
+    },
+    {
+      "time": "2026-12-03T16:17:46-05:00",
+      "title": "JPM: 424B2 - JPMORGAN CHASE & CO (0000019617) (Filer)",
+      "source": "SEC EDGAR (watchlist filter)",
+      "url": "https://www.sec.gov/Archives/edgar/data/19617/000121390026126473/0001213900-26-126473-index.htm",
+      "tickers": [
+        "JPM"
+      ],
+      "possible_direction": "watch",
+      "why": "No clear directional wording was matched, so direction is unclear.",
+      "as_of": "2026-12-03T16:17:46-05:00",
+      "direction_is_soft": false,
+      "could_move": [
+        {
+          "ticker": "JPM",
+          "direction": "watch",
+          "note": "Possibility only, not a trade call."
+        }
+      ]
+    },
+    {
+      "time": "2026-12-03T16:06:56-06:00",
+      "title": "VST: ERock Will Supply Generators for 486-MW Texas Data Center Campus",
+      "source": "Yahoo Finance",
+      "url": "https://www.powermag.com/erock-will-supply-generators-for-486-mw-texas-data-center-campus/?.tsrc=rss",
+      "tickers": [
+        "VST"
+      ],
+      "possible_direction": "watch",
+      "why": "No clear directional wording was matched, so direction is unclear. Collector tag: data-center mention.",
+      "as_of": "2026-12-03T16:06:56-06:00",
+      "direction_is_soft": false,
+      "could_move": [
+        {
+          "ticker": "VST",
+          "direction": "watch",
+          "note": "Possibility only, not a trade call."
+        }
+      ]
+    },
+    {
+      "time": "2026-12-03T15:40:22-05:00",
+      "title": "JPM: 424B2 - JPMORGAN CHASE & CO (0000019617) (Filer)",
+      "source": "SEC EDGAR (watchlist filter)",
+      "url": "https://www.sec.gov/Archives/edgar/data/19617/000121390026126403/0001213900-26-126403-index.htm",
+      "tickers": [
+        "JPM"
+      ],
+      "possible_direction": "watch",
+      "why": "No clear directional wording was matched, so direction is unclear.",
+      "as_of": "2026-12-03T15:40:22-05:00",
+      "direction_is_soft": false,
+      "could_move": [
+        {
+          "ticker": "JPM",
+          "direction": "watch",
+          "note": "Possibility only, not a trade call."
+        }
+      ]
+    },
+    {
+      "time": "2026-12-03T14:51:48-06:00",
+      "title": "CRWV +5.3% (last 54.865)",
+      "source": "Yahoo Finance (intel datacenter watch)",
+      "url": null,
+      "tickers": [
+        "CRWV"
+      ],
+      "possible_direction": "bullish",
+      "why": "Observed daily move of +5.3% on the Yahoo quote (a printed move, not a forecast).",
+      "as_of": "2026-12-03T14:51:48-06:00",
+      "direction_is_soft": true,
+      "could_move": [
+        {
+          "ticker": "CRWV",
+          "direction": "bullish",
+          "note": "Possibility only, not a trade call."
+        }
+      ]
+    },
+    {
+      "time": "2026-12-03T14:41:00-05:00",
+      "title": "JPM: 424B2 - JPMORGAN CHASE & CO (0000019617) (Filer)",
+      "source": "SEC EDGAR (watchlist filter)",
+      "url": "https://www.sec.gov/Archives/edgar/data/19617/000121390026126384/0001213900-26-126384-index.htm",
+      "tickers": [
+        "JPM"
+      ],
+      "possible_direction": "watch",
+      "why": "No clear directional wording was matched, so direction is unclear.",
+      "as_of": "2026-12-03T14:41:00-05:00",
+      "direction_is_soft": false,
+      "could_move": [
+        {
+          "ticker": "JPM",
+          "direction": "watch",
+          "note": "Possibility only, not a trade call."
+        }
+      ]
+    },
+    {
+      "time": "2026-12-03T14:16:57-05:00",
+      "title": "JPM: 424B2 - JPMORGAN CHASE & CO (0000019617) (Filer)",
+      "source": "SEC EDGAR (watchlist filter)",
+      "url": "https://www.sec.gov/Archives/edgar/data/19617/000191870426038360/0001918704-26-038360-index.htm",
+      "tickers": [
+        "JPM"
+      ],
+      "possible_direction": "watch",
+      "why": "No clear directional wording was matched, so direction is unclear.",
+      "as_of": "2026-12-03T14:16:57-05:00",
+      "direction_is_soft": false,
+      "could_move": [
+        {
+          "ticker": "JPM",
+          "direction": "watch",
+          "note": "Possibility only, not a trade call."
+        }
+      ]
+    },
+    {
+      "time": "2026-12-03T14:16:12-05:00",
+      "title": "JPM: 424B2 - JPMORGAN CHASE & CO (0000019617) (Filer)",
+      "source": "SEC EDGAR (watchlist filter)",
+      "url": "https://www.sec.gov/Archives/edgar/data/19617/000191870426038359/0001918704-26-038359-index.htm",
+      "tickers": [
+        "JPM"
+      ],
+      "possible_direction": "watch",
+      "why": "No clear directional wording was matched, so direction is unclear.",
+      "as_of": "2026-12-03T14:16:12-05:00",
+      "direction_is_soft": false,
+      "could_move": [
+        {
+          "ticker": "JPM",
+          "direction": "watch",
+          "note": "Possibility only, not a trade call."
+        }
+      ]
+    },
+    {
+      "time": "2026-12-03T13:13:00-06:00",
+      "title": "Digital Realty (NYSE:DLR) Strengthens Its Data Center Expansion Strategy - Kalkine Media",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOeElDYnctUXZESHRYSXB4NFNZWjhBZlBrTTdnRzhTRGFQOTA2dC1XSjJ6ek5fWnZxdVVaNlNwdlh5eTYzTmZpZ0htcExhYnFqTUxvcjNsY2FaUWxWNDd0bVRmcTdxQmVJTTY4RTVhcDh1dnpHdUduSHlNNEw1V1hKczNGcFNmOE9sMEx0VklWakV2b1BnVExrOUhMTm54czJwU1FlS181TDVhbF90UW0zRHZudWdWcmJ6dXBLNUtBNkQ4YXEyT08xc2NQTi0wN1ph?oc=5",
+      "tickers": [
+        "DLR"
+      ],
+      "possible_direction": "watch",
+      "why": "No clear directional wording was matched, so direction is unclear. Collector tag: data-center mention.",
+      "as_of": "2026-12-03T13:13:00-06:00",
+      "direction_is_soft": false,
+      "could_move": [
+        {
+          "ticker": "DLR",
+          "direction": "watch",
+          "note": "Possibility only, not a trade call."
+        }
+      ]
+    },
+    {
+      "time": "2026-12-03T11:53:53-06:00",
+      "title": "APLD +6.1% (last 16.65)",
+      "source": "Yahoo Finance (intel datacenter watch)",
+      "url": null,
+      "tickers": [
+        "APLD"
+      ],
+      "possible_direction": "bullish",
+      "why": "Observed daily move of +6.1% on the Yahoo quote (a printed move, not a forecast).",
+      "as_of": "2026-12-03T11:53:53-06:00",
+      "direction_is_soft": true,
+      "could_move": [
+        {
+          "ticker": "APLD",
+          "direction": "bullish",
+          "note": "Possibility only, not a trade call."
+        }
+      ]
+    },
+    {
+      "time": "2026-12-03T11:53:52-06:00",
+      "title": "GEV +5.5% (last 864.645)",
+      "source": "Yahoo Finance (intel datacenter watch)",
+      "url": null,
+      "tickers": [
+        "GEV"
+      ],
+      "possible_direction": "bullish",
+      "why": "Observed daily move of +5.5% on the Yahoo quote (a printed move, not a forecast).",
+      "as_of": "2026-12-03T11:53:52-06:00",
+      "direction_is_soft": true,
+      "could_move": [
+        {
+          "ticker": "GEV",
+          "direction": "bullish",
+          "note": "Possibility only, not a trade call."
+        }
+      ]
+    },
+    {
+      "time": "2026-12-03T11:15:00-06:00",
+      "title": "VST: Vistra & Diamondback Partner on $2.3B Texas AI Power Project",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/energy/articles/vistra-diamondback-partner-2-3b-171500913.html?.tsrc=rss",
+      "tickers": [
+        "VST"
+      ],
+      "possible_direction": "watch",
+      "why": "No clear directional wording was matched, so direction is unclear. Collector tag: data-center mention.",
+      "as_of": "2026-12-03T11:15:00-06:00",
+      "direction_is_soft": false,
+      "could_move": [
+        {
+          "ticker": "VST",
+          "direction": "watch",
+          "note": "Possibility only, not a trade call."
+        }
+      ]
+    },
+    {
+      "time": "2026-12-03T11:13:00-06:00",
+      "title": "IREN: Can IREN's Vertical Integration Aid AI Cloud Growth and Margin Gains?",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/irens-vertical-integration-aid-ai-171300061.html?.tsrc=rss",
+      "tickers": [
+        "IREN"
+      ],
+      "possible_direction": "watch",
+      "why": "Up-leaning wording matched: surged. Collector tag: data-center mention.",
+      "as_of": "2026-12-03T11:13:00-06:00",
+      "direction_is_soft": false,
+      "could_move": [
+        {
+          "ticker": "IREN",
+          "direction": "watch",
+          "note": "Possibility only, not a trade call."
+        }
+      ]
+    },
+    {
+      "time": "2026-12-03T10:21:52-06:00",
+      "title": "DLR: Every AI Chatbot Answer Starts in These Buildings: $90,000 Across These 3 Data Center Stocks Pays More Than $2,500 a Year",
+      "source": "Yahoo Finance",
+      "url": "https://247wallst.com/investing/2026/12/03/every-ai-chatbot-answer-starts-in-these-buildings-90000-across-these-3-data-center-stocks-pays-more-than-2500-a-year/?.tsrc=rss",
+      "tickers": [
+        "DLR"
+      ],
+      "possible_direction": "watch",
+      "why": "No clear directional wording was matched, so direction is unclear. Collector tag: data-center mention.",
+      "as_of": "2026-12-03T10:21:52-06:00",
+      "direction_is_soft": false,
+      "could_move": [
+        {
+          "ticker": "DLR",
+          "direction": "watch",
+          "note": "Possibility only, not a trade call."
+        }
+      ]
+    },
+    {
+      "time": "2026-12-03T09:48:50-06:00",
+      "title": "APLD: What Changed For Cipher Digital Stock, And What Did Not?",
+      "source": "Yahoo Finance",
+      "url": "https://www.trefis.com/stock/cifr/articles/630943/what-changed-for-cipher-digital-stock-and-what-did-not-2/2026-12-03?.tsrc=rss",
+      "tickers": [
+        "APLD"
+      ],
+      "possible_direction": "watch",
+      "why": "No clear directional wording was matched, so direction is unclear. Collector tag: data-center mention.",
+      "as_of": "2026-12-03T09:48:50-06:00",
+      "direction_is_soft": false,
+      "could_move": [
+        {
+          "ticker": "APLD",
+          "direction": "watch",
+          "note": "Possibility only, not a trade call."
+        }
+      ]
+    },
+    {
+      "time": "2026-12-03T09:09:43-06:00",
+      "title": "CEG: Why Is Constellation Energy (CEG) Back In Focus For AI Power Demand?",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/energy/articles/why-constellation-energy-ceg-back-150943481.html?.tsrc=rss",
+      "tickers": [
+        "CEG"
+      ],
+      "possible_direction": "watch",
+      "why": "No clear directional wording was matched, so direction is unclear. Collector tag: data-center mention.",
+      "as_of": "2026-12-03T09:09:43-06:00",
+      "direction_is_soft": false,
+      "could_move": [
+        {
+          "ticker": "CEG",
+          "direction": "watch",
+          "note": "Possibility only, not a trade call."
+        }
+      ]
+    },
+    {
+      "time": "2026-12-03T08:09:00-06:00",
+      "title": "EQIX: Mexico Data Center Colocation Market Report 2026-2031: Utilized Area to Reach 3.27 Million Sq Ft and Racks 83.74 Thousand by 2031, Profiling KIO Networks, Equinix, Scala, Ascenty & Other Key Players",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/articles/mexico-data-center-colocation-market-140900918.html?.tsrc=rss",
+      "tickers": [
+        "EQIX"
+      ],
+      "possible_direction": "watch",
+      "why": "No clear directional wording was matched, so direction is unclear. Collector tag: data-center mention.",
+      "as_of": "2026-12-03T08:09:00-06:00",
+      "direction_is_soft": false,
+      "could_move": [
+        {
+          "ticker": "EQIX",
+          "direction": "watch",
+          "note": "Possibility only, not a trade call."
+        }
+      ]
+    },
+    {
+      "time": "2026-12-03T08:00:31-06:00",
+      "title": "VRT: Is Vertiv Stock Still A Buy After Its Slide?",
+      "source": "Yahoo Finance",
+      "url": "https://www.trefis.com/stock/vrt/articles/630899/is-vertiv-stock-still-a-buy-after-its-slide/2026-12-03?.tsrc=rss",
+      "tickers": [
+        "VRT"
+      ],
+      "possible_direction": "watch",
+      "why": "No clear directional wording was matched, so direction is unclear. Collector tag: data-center mention.",
+      "as_of": "2026-12-03T08:00:31-06:00",
+      "direction_is_soft": false,
+      "could_move": [
+        {
+          "ticker": "VRT",
+          "direction": "watch",
+          "note": "Possibility only, not a trade call."
+        }
+      ]
+    },
+    {
+      "time": "2026-12-03T07:57:51-06:00",
+      "title": "CORZ: Is Core Scientific Spending Too Much?",
+      "source": "Yahoo Finance",
+      "url": "https://www.trefis.com/stock/corz/articles/631118/is-core-scientific-spending-too-much/2026-12-03?.tsrc=rss",
+      "tickers": [
+        "CORZ"
+      ],
+      "possible_direction": "watch",
+      "why": "No clear directional wording was matched, so direction is unclear. Collector tag: data-center mention.",
+      "as_of": "2026-12-03T07:57:51-06:00",
+      "direction_is_soft": false,
+      "could_move": [
+        {
+          "ticker": "CORZ",
+          "direction": "watch",
+          "note": "Possibility only, not a trade call."
+        }
+      ]
+    },
+    {
+      "time": "2026-12-03T07:00:00-06:00",
+      "title": "VST: ERock Announces 486 MW Agreement to Supply Onsite Power for West Texas AI Data Center Campus",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/energy/articles/erock-announces-486-mw-agreement-130000564.html?.tsrc=rss",
+      "tickers": [
+        "VST"
+      ],
+      "possible_direction": "watch",
+      "why": "No clear directional wording was matched, so direction is unclear. Collector tag: data-center mention.",
+      "as_of": "2026-12-03T07:00:00-06:00",
+      "direction_is_soft": false,
+      "could_move": [
+        {
+          "ticker": "VST",
+          "direction": "watch",
+          "note": "Possibility only, not a trade call."
+        }
+      ]
+    },
+    {
+      "time": "2026-12-03T07:00:00-06:00",
+      "title": "DLR: Berkshire Partners Announces Sale of Remaining Stake in Teraco to Digital Realty",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/articles/berkshire-partners-announces-sale-remaining-130000735.html?.tsrc=rss",
+      "tickers": [
+        "DLR"
+      ],
+      "possible_direction": "watch",
+      "why": "No clear directional wording was matched, so direction is unclear. Collector tag: data-center mention.",
+      "as_of": "2026-12-03T07:00:00-06:00",
+      "direction_is_soft": false,
+      "could_move": [
+        {
+          "ticker": "DLR",
+          "direction": "watch",
+          "note": "Possibility only, not a trade call."
+        }
+      ]
+    },
+    {
+      "time": "2026-12-03T06:38:01-06:00",
+      "title": "APLD: What Put Applied Digital Ahead Of Its Industry?",
+      "source": "Yahoo Finance",
+      "url": "https://www.trefis.com/stock/apld/articles/631013/what-put-applied-digital-ahead-of-its-industry/2026-12-03?.tsrc=rss",
+      "tickers": [
+        "APLD"
+      ],
+      "possible_direction": "watch",
+      "why": "No clear directional wording was matched, so direction is unclear. Collector tag: data-center mention.",
+      "as_of": "2026-12-03T06:38:01-06:00",
+      "direction_is_soft": false,
+      "could_move": [
+        {
+          "ticker": "APLD",
+          "direction": "watch",
+          "note": "Possibility only, not a trade call."
+        }
+      ]
+    },
+    {
+      "time": "2026-12-03T05:13:13-06:00",
+      "title": "CRWV: CoreWeave Owners Carry A Rate Risk Oracle's Mostly Don't",
+      "source": "Yahoo Finance",
+      "url": "https://www.trefis.com/stock/crwv/articles/630827/coreweave-owners-carry-a-rate-risk-oracle-s-mostly-don-t/2026-12-03?.tsrc=rss",
+      "tickers": [
+        "CRWV"
+      ],
+      "possible_direction": "watch",
+      "why": "No clear directional wording was matched, so direction is unclear. Collector tag: data-center mention.",
+      "as_of": "2026-12-03T05:13:13-06:00",
       "direction_is_soft": false,
       "could_move": [
         {
