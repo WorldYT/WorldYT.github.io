@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-04T12:03:12.489269-06:00",
-  "generated_at_ct": "Dec 4, 2026, 12:03 PM CT",
+  "generated_at": "2026-12-04T16:03:47.770855-06:00",
+  "generated_at_ct": "Dec 4, 2026, 4:03 PM CT",
   "timezone": "America/Chicago",
   "brand": {
     "name": "Why It Trades",
@@ -15,8 +15,8 @@
   },
   "headlines": [
     {
-      "time": "2026-12-04T12:03:12.489269-06:00",
-      "time_ct": "Dec 4, 2026, 12:03 PM CT",
+      "time": "2026-12-04T16:03:47.770855-06:00",
+      "time_ct": "Dec 4, 2026, 4:03 PM CT",
       "title": "Kalshi prices a 96% chance of a 25 bp hike at the Dec 9 FOMC meeting",
       "source": "Kalshi public trade API",
       "url": "https://kalshi.com/markets/kxfeddecision",
@@ -28,7 +28,7 @@
         "DXY"
       ],
       "possible_direction": "mixed",
-      "why": "Market-implied odds (last 96¢, bid/ask 96–97¢), not a forecast. A path that is already heavily priced may matter more if it is confirmed or denied than as a fresh surprise.",
+      "why": "Market-implied odds (last 96¢, bid/ask 95–96¢), not a forecast. A path that is already heavily priced may matter more if it is confirmed or denied than as a fresh surprise.",
       "could_move": [
         {
           "ticker": "TLT",
@@ -48,8 +48,8 @@
       ]
     },
     {
-      "time": "2026-12-04T12:03:12.489269-06:00",
-      "time_ct": "Dec 4, 2026, 12:03 PM CT",
+      "time": "2026-12-04T16:03:47.770855-06:00",
+      "time_ct": "Dec 4, 2026, 4:03 PM CT",
       "title": "The Fed’s next FOMC meeting is December 8–9, 2026, with a Summary of Economic Projections",
       "source": "Board of Governors of the Federal Reserve System, FOMC meeting calendars",
       "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
@@ -199,7 +199,7 @@
     {
       "time": "2026-12-04",
       "time_ct": "2026-12-04",
-      "title": "Global crypto market cap was $1.86 trillion (-7.21% over 24h); BTC dominance 55.2%",
+      "title": "Global crypto market cap was $1.83 trillion (-6.06% over 24h); BTC dominance 54.5%",
       "source": "CoinGecko global market data, via the intel lab",
       "url": "https://www.coingecko.com/en/global-charts",
       "tickers": [
@@ -1320,7 +1320,7 @@
       "category": "FOMC",
       "source": "Board of Governors of the Federal Reserve System, FOMC meeting calendars",
       "source_url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
-      "as_of": "2026-12-04T12:03:12.489269-06:00",
+      "as_of": "2026-12-04T16:03:47.770855-06:00",
       "note": "Meeting associated with a Summary of Economic Projections, per the official calendar footnote."
     }
   ],
@@ -1334,8 +1334,8 @@
     "source_url": "https://api.elections.kalshi.com/trade-api/v2/events/KXFEDDECISION-26DEC?with_nested_markets=true",
     "url": "https://kalshi.com/markets/kxfeddecision",
     "event_ticker": "KXFEDDECISION-26DEC",
-    "fetched_at": "2026-12-04T12:03:12.489269-06:00",
-    "fetched_at_ct": "Dec 4, 2026, 12:03 PM CT",
+    "fetched_at": "2026-12-04T16:03:47.770855-06:00",
+    "fetched_at_ct": "Dec 4, 2026, 4:03 PM CT",
     "exchange_last_updated": "2026-11-30T23:35:44.232758Z",
     "note": "Market-implied probabilities from last/bid/ask on Kalshi, fetched at the timestamp above. These are not a forecast and not a trade recommendation. Outcomes are mutually exclusive. Kalshi contract metadata can lag even when the bid/ask in the same response is current.",
     "outcomes": [
@@ -1343,10 +1343,10 @@
         "label": "Hike 25bps",
         "ticker": "KXFEDDECISION-26DEC-H25",
         "last": 0.96,
-        "bid": 0.96,
-        "ask": 0.97,
-        "mid": 0.965,
-        "volume": "7949821.35",
+        "bid": 0.95,
+        "ask": 0.96,
+        "mid": 0.955,
+        "volume": "8281961.07",
         "updated_time": "2026-11-30T23:35:44.253767Z"
       },
       {
@@ -1356,17 +1356,17 @@
         "bid": 0.02,
         "ask": 0.03,
         "mid": 0.025,
-        "volume": "17161887.24",
+        "volume": "17866707.90",
         "updated_time": "2026-11-30T23:35:44.253767Z"
       },
       {
         "label": "Hike >25bps",
         "ticker": "KXFEDDECISION-26DEC-H26",
         "last": 0.02,
-        "bid": 0.01,
-        "ask": 0.02,
-        "mid": 0.015,
-        "volume": "13336343.36",
+        "bid": 0.02,
+        "ask": 0.03,
+        "mid": 0.025,
+        "volume": "14399305.06",
         "updated_time": "2026-11-30T23:35:44.253767Z"
       },
       {
@@ -1376,7 +1376,7 @@
         "bid": 0.0,
         "ask": 0.01,
         "mid": 0.005,
-        "volume": "1079842.14",
+        "volume": "1083208.81",
         "updated_time": "2026-11-30T23:35:44.253767Z"
       },
       {
@@ -1386,7 +1386,7 @@
         "bid": 0.0,
         "ask": 0.01,
         "mid": 0.005,
-        "volume": "1931526.28",
+        "volume": "1944998.77",
         "updated_time": "2026-11-30T23:35:44.253767Z"
       }
     ]
@@ -1400,8 +1400,8 @@
     "sep_note": "Meeting associated with a Summary of Economic Projections, per the official calendar footnote.",
     "source": "Board of Governors of the Federal Reserve System, FOMC meeting calendars",
     "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
-    "fetched_at": "2026-12-04T12:03:12.489269-06:00",
-    "fetched_at_ct": "Dec 4, 2026, 12:03 PM CT"
+    "fetched_at": "2026-12-04T16:03:47.770855-06:00",
+    "fetched_at_ct": "Dec 4, 2026, 4:03 PM CT"
   },
   "levels": [
     {
@@ -1665,9 +1665,9 @@
     }
   ],
   "crypto": {
-    "market_cap_usd": 1862607338117.634,
-    "change_24h_pct": -7.2116576844345195,
-    "btc_dominance": 55.21566742447187,
+    "market_cap_usd": 1825125816487.735,
+    "change_24h_pct": -6.059633882870283,
+    "btc_dominance": 54.53633850250622,
     "as_of": "2026-12-04",
     "source": "CoinGecko global market data, via the intel lab",
     "url": "https://www.coingecko.com/en/global-charts"
@@ -2016,6 +2016,13 @@
   },
   "setups": [],
   "posts": [
+    {
+      "title": "Last 24 hours in markets: Nasdaq -2.4% as the AI trade cracks",
+      "url": "https://www.instagram.com/reel/Dgiuq9mBxgu/",
+      "date": "Dec 4, 2026",
+      "type": "reel",
+      "caption": "The Nasdaq fell 2.4% as the AI trade cracked, and the Fed meets in five days. Everything that moved markets in the last 24 hours:"
+    },
     {
       "title": "Nvidia's filing delay: NVDA -8.0% intraday",
       "url": "https://www.instagram.com/reel/DgiSWIuyLpI/",
