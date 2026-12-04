@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-04T11:57:08.815118-06:00",
-  "generated_at_ct": "Dec 4, 2026, 11:57 AM CT",
+  "generated_at": "2026-12-04T12:03:12.489269-06:00",
+  "generated_at_ct": "Dec 4, 2026, 12:03 PM CT",
   "timezone": "America/Chicago",
   "brand": {
     "name": "Why It Trades",
@@ -15,8 +15,8 @@
   },
   "headlines": [
     {
-      "time": "2026-12-04T11:57:08.815118-06:00",
-      "time_ct": "Dec 4, 2026, 11:57 AM CT",
+      "time": "2026-12-04T12:03:12.489269-06:00",
+      "time_ct": "Dec 4, 2026, 12:03 PM CT",
       "title": "Kalshi prices a 96% chance of a 25 bp hike at the Dec 9 FOMC meeting",
       "source": "Kalshi public trade API",
       "url": "https://kalshi.com/markets/kxfeddecision",
@@ -48,8 +48,8 @@
       ]
     },
     {
-      "time": "2026-12-04T11:57:08.815118-06:00",
-      "time_ct": "Dec 4, 2026, 11:57 AM CT",
+      "time": "2026-12-04T12:03:12.489269-06:00",
+      "time_ct": "Dec 4, 2026, 12:03 PM CT",
       "title": "The Fed’s next FOMC meeting is December 8–9, 2026, with a Summary of Economic Projections",
       "source": "Board of Governors of the Federal Reserve System, FOMC meeting calendars",
       "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
@@ -1320,7 +1320,7 @@
       "category": "FOMC",
       "source": "Board of Governors of the Federal Reserve System, FOMC meeting calendars",
       "source_url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
-      "as_of": "2026-12-04T11:57:08.815118-06:00",
+      "as_of": "2026-12-04T12:03:12.489269-06:00",
       "note": "Meeting associated with a Summary of Economic Projections, per the official calendar footnote."
     }
   ],
@@ -1334,8 +1334,8 @@
     "source_url": "https://api.elections.kalshi.com/trade-api/v2/events/KXFEDDECISION-26DEC?with_nested_markets=true",
     "url": "https://kalshi.com/markets/kxfeddecision",
     "event_ticker": "KXFEDDECISION-26DEC",
-    "fetched_at": "2026-12-04T11:57:08.815118-06:00",
-    "fetched_at_ct": "Dec 4, 2026, 11:57 AM CT",
+    "fetched_at": "2026-12-04T12:03:12.489269-06:00",
+    "fetched_at_ct": "Dec 4, 2026, 12:03 PM CT",
     "exchange_last_updated": "2026-11-30T23:35:44.232758Z",
     "note": "Market-implied probabilities from last/bid/ask on Kalshi, fetched at the timestamp above. These are not a forecast and not a trade recommendation. Outcomes are mutually exclusive. Kalshi contract metadata can lag even when the bid/ask in the same response is current.",
     "outcomes": [
@@ -1346,7 +1346,7 @@
         "bid": 0.96,
         "ask": 0.97,
         "mid": 0.965,
-        "volume": "7949118.58",
+        "volume": "7949821.35",
         "updated_time": "2026-11-30T23:35:44.253767Z"
       },
       {
@@ -1356,7 +1356,7 @@
         "bid": 0.02,
         "ask": 0.03,
         "mid": 0.025,
-        "volume": "17156546.24",
+        "volume": "17161887.24",
         "updated_time": "2026-11-30T23:35:44.253767Z"
       },
       {
@@ -1366,7 +1366,7 @@
         "bid": 0.01,
         "ask": 0.02,
         "mid": 0.015,
-        "volume": "13312701.48",
+        "volume": "13336343.36",
         "updated_time": "2026-11-30T23:35:44.253767Z"
       },
       {
@@ -1400,8 +1400,8 @@
     "sep_note": "Meeting associated with a Summary of Economic Projections, per the official calendar footnote.",
     "source": "Board of Governors of the Federal Reserve System, FOMC meeting calendars",
     "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
-    "fetched_at": "2026-12-04T11:57:08.815118-06:00",
-    "fetched_at_ct": "Dec 4, 2026, 11:57 AM CT"
+    "fetched_at": "2026-12-04T12:03:12.489269-06:00",
+    "fetched_at_ct": "Dec 4, 2026, 12:03 PM CT"
   },
   "levels": [
     {
@@ -2016,6 +2016,13 @@
   },
   "setups": [],
   "posts": [
+    {
+      "title": "Nvidia's filing delay: NVDA -8.0% intraday",
+      "url": "https://www.instagram.com/reel/DgiSWIuyLpI/",
+      "date": "Dec 4, 2026",
+      "type": "reel",
+      "caption": "Nvidia is down 8% on a report it will miss its SEC filing deadline U0001F4C9 Here's what it could hit in your trades:"
+    },
     {
       "title": "Quantum scare hits Bitcoin: BTC -12.7% pre-market",
       "url": "https://www.instagram.com/reel/DgfVPM6BkTx/",
