@@ -1,0 +1,11 @@
+ep32 ImageMagick/ImageMagick — facts (every on-screen number from public/demo/ep32/run-log-2026-12-02.txt)
+- Repo: github.com/ImageMagick/ImageMagick, 17,993 stars (API 2026-12-02; page shows 18.0k). Free image editing/converting suite (imagemagick.org).
+- Input: 12 CC0 photos (Pexels via Wikimedia Commons), 59.7 MB total, 2.9-6.8 MB each, up to 7087x4728.
+- Gmail personal-account attachment limit: 25 MB (Gmail Help 6584, Dec 2 2026).
+- One command: magick mogrify -quiet -path small -resize 2048 -quality 82 *.jpg -> real 6.982 s -> 12 photos 6.5 MB (6,471,142 B), 2048 px wide. 89% smaller.
+- Side by side: IMG_2405 5.5 MB -> 0.3 MB. SSIM vs original scaled to 2048 px: mean 0.960 (0.927-0.988).
+- Catch: without -path, mogrify overwrites the originals (docs: "the original image file is overwritten"); on camera a copy folder went 59.7 MB -> 10.2 MB, 7087x4728 -> 2048x1366. No undo.
+- Fix: -path <new folder>.
+- Measured pair (STYLE-V3 §12): "59.7 MB → 6.5 MB".
+- Verdict: STAR IT.
+VO: Speko Inworld inworld-tts-2 voice Alex, one take (synthesis 72394c42-5ec3-4b93-bd04-45c509d3348c; raw public/demo/ep32/vo-raw-speko-inworld-alex.wav), no splices. Word timings: Speko audio.transcribe.

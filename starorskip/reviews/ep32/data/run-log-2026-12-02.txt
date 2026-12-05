@@ -1,0 +1,33 @@
+ep32 ImageMagick (ImageMagick/ImageMagick) — run log. Box: Debian 13, 8 vCPU, CPU only, shared (load ~40-55). ImageMagick 7.1.1-43 Q16 (apt imagemagick 8:7.1.1.43+dfsg1-1+deb13u14).
+Wed Dec 2 2026, ET (America/New_York).
+Test photos: 12 CC0 photos (Pexels uploads on Wikimedia Commons), downloaded ~11:05 PM ET, renamed IMG_2401..IMG_2412 (receipts/photo-sources.json):
+  IMG_2401.jpg  2,922,291 B  7087x4728  CC0  https://commons.wikimedia.org/wiki/File:Beach-blue-sky-chapala-545892.jpg
+  IMG_2402.jpg  4,069,599 B  5257x3179  CC0  https://commons.wikimedia.org/wiki/File:Black_Rock_Formation_in_Shoreline.jpg
+  IMG_2403.jpg  4,866,813 B  3840x2563  CC0  https://commons.wikimedia.org/wiki/File:Bright_orange_sunset_at_the_beach.jpg
+  IMG_2404.jpg  2,939,829 B  4608x3456  CC0  https://commons.wikimedia.org/wiki/File:Serene_Tropical_Beach_with_Lush_Greenery.jpg
+  IMG_2405.jpg  5,475,544 B  5184x3456  CC0  https://commons.wikimedia.org/wiki/File:Adventure-Clouds-Conifers-Daylight-350418.jpg
+  IMG_2406.jpg  4,788,195 B  5266x3403  CC0  https://commons.wikimedia.org/wiki/File:Pexels-eberhard-grossgasteiger-443446.jpg
+  IMG_2407.jpg  6,777,016 B  6000x2747  CC0  https://commons.wikimedia.org/wiki/File:Blueberriessss.jpg
+  IMG_2408.jpg  6,731,163 B  4928x2709  CC0  https://commons.wikimedia.org/wiki/File:Hamburger_tasty.jpg
+  IMG_2409.jpg  3,728,060 B  5472x3648  CC0  https://commons.wikimedia.org/wiki/File:Cityscape_view_with_sunset.jpeg
+  IMG_2410.jpg  4,649,724 B  6000x4000  CC0  https://commons.wikimedia.org/wiki/File:Stockholm_Sunset.jpg
+  IMG_2411.jpg  5,946,780 B  6000x4000  CC0  https://commons.wikimedia.org/wiki/File:Forest_path_surrounded_by_green_trees.jpg
+  IMG_2412.jpg  6,805,155 B  5472x3648  CC0  https://commons.wikimedia.org/wiki/File:Autumn-backlit-dawn-589810.jpg
+  Total 59,700,169 bytes (59.7 MB).
+Context: Gmail Help (support.google.com/mail/answer/6584, captured Dec 2 2026 for ep31): "For personal Gmail accounts, the limit is 25 MB." (receipts/gmail-help-6584-2026-12-02.png)
+Dry run ~11:06 PM ET (copy): magick mogrify -path small -resize '2048x2048>' -quality 82 *.jpg -> 6,471,142 B, real 23.7 s (box load ~40).
+On camera ~11:08 PM ET (receipts/run-capture.mp4, run-last.png), in vacation/:
+  $ sizes .            -> 12 photos  59.7 MB   IMG_2401.jpg 7087x4728
+  $ mkdir small
+  $ time magick mogrify -quiet -path small -resize 2048 -quality 82 *.jpg   -> real 6.982s
+  $ sizes small        -> 12 photos  6.5 MB    IMG_2401.jpg 2048x1366
+  Size: 59.7 MB -> 6.5 MB = 89.2% smaller (6,471,142 B); fits under Gmail's 25 MB.
+  Example IMG_2405: 5,475,544 B -> 296,034 B (5.5 MB -> 0.3 MB).
+Quality: SSIM (ffmpeg, All) of each 2048-px output vs its original scaled to the same size (lanczos): 0.927-0.988, mean 0.960 (receipts/ssim.txt).
+Catch on camera ~11:09 PM ET (receipts/catch-capture.mp4, catch-last.png), in a COPY folder (copy/ = the same 12 originals):
+  $ sizes copy         -> 12 photos  59.7 MB   IMG_2401.jpg 7087x4728
+  $ magick mogrify -quiet -resize 2048 copy/*.jpg     (no -path)
+  $ sizes copy         -> 12 photos  10.2 MB   IMG_2401.jpg 2048x1366   = the full-size originals in copy/ were overwritten in place, no undo.
+Docs: imagemagick.org/script/mogrify.php (captured Dec 2 2026): "This tool is similar to magick except that the original image file is overwritten (unless you change the file suffix with the -format option)". (receipts/imagemagick-mogrify-docs-2026-12-02.png)
+GitHub API 2026-12-02 ~11:04 PM ET: 17,993 stars (page shows 18.0k), license field NOASSERTION (ImageMagick License).
+Not tested: Windows/Mac installers, the -format route, animated GIFs, HEIC from iPhones.
