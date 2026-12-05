@@ -1,0 +1,10 @@
+ep33 qarmin/czkawka — facts (every on-screen number from public/demo/ep33/run-log-2026-12-03.txt)
+- Repo: github.com/qarmin/czkawka, 35,769 stars (API 2026-12-03; page shows 35.8k). "Czkawka" = "hiccup" in Polish (README). Free, open source, Linux/Windows/macOS (README).
+- Tested: czkawka_cli 8.0.0 (Debian package) on the box, Dec 3 2026 ~11:10 PM ET.
+- Test folder: 20 photos, 86.1 MB = 12 CC0 originals + 4 exact copies (cp) + 4 WhatsApp-style re-saves (1600 px, q75) that I made.
+- dup: found the 4 exact copies (24.01 MiB) in real 0.089 s. Deleted with -D AEO -> 16 photos, 60.9 MB. Freed 25.2 MB.
+- image (similar photos), default preset High: 0 of 4 WhatsApp copies. -s Minimal (loosest): 3 of 4, no wrong pairs; missed the copy of IMG_2411.
+- Context: iCloud+ US 50 GB $0.99/month (support.apple.com/en-us/108047, Dec 3 2026).
+- Measured pair (STYLE-V3 §12): "86.1 MB → 60.9 MB".
+- Verdict: STAR IT (exact copies: instant and correct; look-alikes need the loosest setting and a manual check).
+VO: Speko Inworld inworld-tts-2 voice Alex, one take (synthesis a07d7676-a6b7-429d-b013-a531673643a6; raw public/demo/ep33/vo-raw-speko-inworld-alex.wav), no splices. Word timings: faster-whisper small.en (scripts/v2/vo_words.py) -> vo_pace.py --reveal 87,106,111,124 -> vo_finish.py.

@@ -1,0 +1,29 @@
+ep33 qarmin/czkawka — real run log (box, Dec 3 2026, ~11:05-11:12 PM ET / 10:05-10:12 PM CT)
+Tool: czkawka_cli 8.0.0 (Debian trixie package czkawka-cli 8.0.0-2). Upstream current release is 12.0 (README: Czkawka GTK GUI superseded by Krokiet; CLI still shipped).
+GitHub API 2026-12-03 ~11:00 PM ET: stargazers_count 35,769 (page shows 35.8k), license field NOASSERTION (README: CLI + GTK GUI MIT, Krokiet GPL-3.0-only), created 2020-09-01.
+README: "Czkawka (tch•kav•ka, 'hiccup' in Polish)"; "Free, Open Source without any ads"; "Multiplatform - runs on Linux, Windows, macOS, FreeBSD ... and even Android".
+
+Test folder /tmp/Photos (built by /var/tmp/sos/e33/mkroll.sh, copied below):
+- 12 originals: CC0 Pexels photos via Wikimedia Commons (same set as ep32; sources public/demo/ep32/receipts/photo-sources.json), mtime 2026-11-28 10:00
+- 4 exact copies made with cp: "IMG_2403 (1).jpg", "IMG_2407 (1).jpg", "IMG_2408 copy.jpg", "IMG_2412 (1).jpg" (mtime 2026-12-01 14:00)
+- 4 WhatsApp-style re-saves made with ImageMagick (-resize 1600x1600 -strip -quality 75): from IMG_2405 -> "WhatsApp Image 2026-12-01 at 14.01.11.jpg" (136,510 B),
+  IMG_2411 -> 14.02.11 (533,716 B), IMG_2402 -> 14.03.11 (160,653 B), IMG_2406 -> 14.04.11 (411,161 B)
+Total: 20 files, 86,122,356 B = 86.1 MB.
+
+On camera (receipts/dup-capture.mp4, img-capture.mp4, del-capture.mp4; frames in dup/ img/ del/):
+$ folder /tmp/Photos                              -> 20 photos  86.1 MB
+$ time czkawka_cli dup -d /tmp/Photos 2>/dev/null | grep -E "Found|jpg"
+  Found 4 duplicated files which in 4 groups which takes 24.01 MiB.   (the 4 exact copies + their originals listed)
+  real 0.089s
+$ czkawka_cli image -d /tmp/Photos 2>/dev/null | grep -c WhatsApp          -> 0   (default similarity preset: High)
+$ czkawka_cli image -d /tmp/Photos -s Minimal 2>/dev/null | grep -o 'WhatsApp[^"]*'
+  WhatsApp Image 2026-12-01 at 14.01.11.jpg / 14.04.11.jpg / 14.03.11.jpg   (3 of 4; 14.02.11 from IMG_2411 missed)
+  Full -s Minimal output (dry run, same folder): 7 groups = the 4 exact pairs + 3 WhatsApp/original pairs (14.03->IMG_2402, 14.04->IMG_2406, 14.01->IMG_2405); no wrong pairs.
+  Repeated 6x with cache cleared: always the same 3.
+$ czkawka_cli dup -d /tmp/Photos -D AEO >/dev/null 2>&1   (AEO = delete all except oldest; originals kept)
+$ folder /tmp/Photos                              -> 16 photos  60.9 MB   (60,942,209 B)
+Freed: 86,122,356 - 60,942,209 = 25,180,147 B = 25.2 MB (= 24.01 MiB as czkawka prints).
+
+Earlier dry run note: the first on-camera take was discarded because czkawka's stderr progress bar overwrote a stdout line (only 2 WhatsApp names visible); re-shot with 2>/dev/null.
+Context page: Apple "iCloud+ plans and pricing" support.apple.com/en-us/108047, captured Dec 3 2026: United States (USD) 50 GB $0.99, 200 GB $2.99, 2 TB $9.99, 6 TB $29.99 (receipts/icloud-pricing-2026-12-03.png).
+Not tested: the Krokiet / GTK GUIs, video/music similarity, Windows/macOS builds, czkawka 12.0.

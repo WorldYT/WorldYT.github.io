@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Real-ESRGAN — WATCH IT · Star or Skip</title>
+  <meta name="description" content="Proof page for Real-ESRGAN on Star or Skip — WATCH IT.">
+  <meta name="theme-color" content="#07070B">
+  <meta name="referrer" content="no-referrer">
+  <meta property="og:title" content="Real-ESRGAN — WATCH IT · Star or Skip">
+  <meta property="og:description" content="Proof page for Real-ESRGAN on Star or Skip — WATCH IT.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://worldyt.github.io/starorskip/reviews/ep30/">
+  <link rel="canonical" href="https://worldyt.github.io/starorskip/reviews/ep30/">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%2307070B'/%3E%3Cpath fill='%23FFD400' d='M32 8l6.5 18.5H58l-15.5 11.4 6 18.6L32 45.2 15.5 56.5l6-18.6L6 26.5h19.5z'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="/starorskip/styles.css">
+</head>
+<body>
+  <div class="wrap">
+    <p class="crumb"><a href="/starorskip/">Star or Skip</a> · Proof</p>
+    <header>
+      <div class="mark"><svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <path fill="#FFD400" d="M32 4l7.4 21.2H62L43.3 38.4 50.8 60 32 47.6 13.2 60l7.5-21.6L2 25.2h22.6z"/>
+</svg></div>
+      <p class="wordmark"><a href="/starorskip/">Star or Skip</a></p>
+      <p class="tag">The receipts for this review.</p>
+    </header>
+    <div class="hero-top">
+      <span class="badge watch">WATCH IT</span>
+      <span class="meta">Episode 30</span>
+    </div>
+    <h1 class="repo">Real-ESRGAN</h1>
+    <p class="slug"><a href="https://github.com/xinntao/Real-ESRGAN" rel="noopener noreferrer">xinntao/Real-ESRGAN</a></p>
+    <p class="statline">Stars at test time: Not recorded</p>
+    <p class="reason missing">Not recorded.</p>
+    <div class="links"><a class="btn" href="https://github.com/xinntao/Real-ESRGAN" rel="noopener noreferrer">GitHub</a><a class="btn" href="https://youtube.com/shorts/lFrwUgBIpjw" rel="noopener noreferrer">YouTube Short</a><span class="btn" style="opacity:.5;cursor:default">Instagram Reel: Not recorded</span><a class="btn" href="/starorskip/">All reviews</a></div>
+
+    <section>
+      <h2>What it claims</h2>
+      <div class="card"><p class="missing">Not recorded.</p></div>
+    </section>
+
+    <section>
+      <h2>What we tested and how</h2>
+      <div class="card"><p class="missing">Not recorded.</p></div>
+    </section>
+
+    <section>
+      <h2>Raw results</h2>
+      <div class="card"><p><strong>Run facts (full record)</strong></p><pre>ep30 xinntao/Real-ESRGAN — facts (every on-screen number comes from public/demo/ep30/run-log-2026-12-01.txt)
+- Repo: github.com/xinntao/Real-ESRGAN, 37,851 stars (API 2026-12-02), BSD-3-Clause, last push Aug 6 2024.
+- Input: Migrant Mother (1936, Dorothea Lange, public domain), 1280x1600 real photo shrunk to 320x400.
+- Output: 320 x 400 px -&gt; 1280 x 1600 px (4x) in 4.4 s on a CPU-only box.
+- pip install realesrgan fails on Python 3.13.5 (KeyError &#39;__version__&#39;); the ready-made ncnn app works after installing mesa-vulkan-drivers.
+- SSIM vs the real full-size photo: plain resize 0.79, Real-ESRGAN (x4plus photo model) 0.74 (default model 0.76) -&gt; lower than plain resize.
+- Topaz Gigapixel: $127/yr (sale; list $149/yr), topazlabs.com pricing, captured Dec 1 2026. Real-ESRGAN: $0.
+- Measured pair (STYLE-V3 §12): &quot;320 px → 1,280 px&quot; + &quot;$127/yr → $0&quot;.
+- Verdict: WATCH IT (great for making small pictures look crisp, not for keeping them true).</pre><p><strong>run-log-2026-12-01.txt</strong></p><pre>ep30 Real-ESRGAN (xinntao/Real-ESRGAN) — run log. Box: Debian 13, 8 vCPU, no GPU (Vulkan via mesa llvmpipe CPU driver).
+Built Tue Dec 1 2026 ~11:44-12:03 PM CT (captures in receipts/), re-verified Wed Dec 2 2026 ~11:20-11:40 AM CT.
+Test input: Dorothea Lange, &quot;Migrant Mother&quot; (1936), Library of Congress / Wikimedia Commons, public domain.
+  photo-orig.png 1280 x 1600 px (the real reference) -&gt; shrunk to photo-small.png 320 x 400 px (Lanczos).
+1) pip route (on camera, receipts/install-capture.mp4 + install-last4.png): Python 3.13.5, `pip install realesrgan` -&gt;
+   metadata-generation-failed, KeyError: &#39;__version__&#39; (receipts/pip-install-attempt*.log). Broken on Python 3.13.
+2) Ready-made app: realesrgan-ncnn-vulkan (release zip). Needed `apt-get install mesa-vulkan-drivers` (receipts/apt-mesa-vulkan.log).
+   On camera: `time ./realesrgan-ncnn-vulkan -i photo-small.png -o photo-4x.png` -&gt; real 4.415s, output 1280 x 1600 px (receipts/run-last.png).
+   That on-camera run used the app&#39;s default model (realesr-animevideov3).
+3) Photo model: `-n realesrgan-x4plus` on the same 320x400 file -&gt; 1280 x 1600 (receipts/photo-esrgan.png; re-run Dec 2: identical md5 6b7707bd...).
+4) Plain resize: bicubic 320 -&gt; 1280 (receipts/photo-bicubic.png).
+5) Truth test, SSIM vs the real 1280x1600 photo (receipts/ssim.txt, skimage, grayscale; 1.0 = identical):
+   plain bicubic 0.7904 | Real-ESRGAN x4plus 0.7405 | Real-ESRGAN default model 0.7595.  -&gt; both AI outputs score LOWER than plain resize.
+   Visually (crops eyes/mouth, public/v4/ep30/*): ESRGAN is much sharper than bicubic but smooths skin texture/wrinkles (invented detail).
+Price context: topazlabs.com pricing page captured Dec 1 2026: Topaz Gigapixel $127/yr (sale, list $149/yr) (receipts/topaz-pricing-2026-12-01.png).
+GitHub API 2026-12-02 11:2x AM CT: 37,851 stars, BSD-3-Clause, last push 2024-08-06.</pre><p><strong>Downloadable receipts</strong></p><div class="files"><a class="btn" href="data/run-facts.txt">run-facts.txt</a><a class="btn" href="data/run-log-2026-12-01.txt">run-log-2026-12-01.txt</a></div></div>
+    </section>
+
+    <section>
+      <h2>Screenshots</h2>
+      <div class="card"><p class="missing">Not recorded.</p></div>
+    </section>
+
+    <section>
+      <h2>Test date</h2>
+      <div class="card"><p>Not recorded</p></div>
+    </section>
+
+    <footer>
+      <p>Star or Skip · honest verdicts on GitHub repos</p>
+      <p><a href="https://www.youtube.com/@starorskip" rel="noopener noreferrer">YouTube @starorskip</a>
+         · <a href="https://www.instagram.com/starorskip.repos/" rel="noopener noreferrer">Instagram @starorskip.repos</a></p>
+      <p>Updated Dec 4, 2026. No analytics or trackers.</p>
+    </footer>
+  </div>
+</body>
+</html>
