@@ -1,0 +1,10 @@
+ep34 Stirling-Tools/Stirling-PDF — facts (every on-screen number from the on-camera terminal captures /var/tmp/sos/e34/cap/run.mp4 + max.mp4, copies in public/demo/ep34/receipts/)
+- Repo: github.com/Stirling-Tools/Stirling-PDF, 98,144 stars (GitHub API 2026-12-04 ~10 PM CT; page capture Dec 3 shows 98.1k; VO says "98,000"). Created 2023-01-27. License field: NOASSERTION (core is open source; the README also lists paid Server/Enterprise plans). Homepage stirling.com. README: "50+ PDF tools" (merge, split, sign, redact, convert, OCR, compress), runs as desktop app / browser / self-hosted, "without sending documents to external services".
+- Tested: Stirling-PDF.jar running locally on the box (port 8391), REST API /api/v1/misc/compress-pdf, Dec 3 2026 ~10:40 PM CT.
+- Input: scan.pdf = U.S. Constitution pages 2-4 (National Archives scans, public domain), 3 pages, 11.26 MB (11,264,581 B).
+- Default compress: real 1.988 s -> small.pdf 3 pages 1.35 MB (1,351,050 B) = 88.0% smaller. Side-by-side: handwriting still readable.
+- Max level (optimizeLevel=9): tiny.pdf 0.13 MB (129,912 B), text visibly turns to mush in the side-by-side.
+- Context: Adobe Acrobat Pro US$19.99/mo (annual plan, billed monthly; adobe.com pricing page captured Dec 3 2026).
+- Measured pair (STYLE-V3 §12): "11.26 MB → 1.35 MB".
+- Verdict: STAR IT (default setting; avoid max level for documents you need to read).
+VO: Speko Inworld inworld-tts-2 voice Alex, one take (raw public/demo/ep34/vo-raw-speko-inworld-alex.wav), no splices. Word timings src/sv3/ep34r/words.json (trial: words-trial.json).

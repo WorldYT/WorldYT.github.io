@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>HandBrake — STAR IT · Star or Skip</title>
+  <meta name="description" content="Proof page for HandBrake on Star or Skip — STAR IT.">
+  <meta name="theme-color" content="#07070B">
+  <meta name="referrer" content="no-referrer">
+  <meta property="og:title" content="HandBrake — STAR IT · Star or Skip">
+  <meta property="og:description" content="Proof page for HandBrake on Star or Skip — STAR IT.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://worldyt.github.io/starorskip/reviews/ep31/">
+  <link rel="canonical" href="https://worldyt.github.io/starorskip/reviews/ep31/">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%2307070B'/%3E%3Cpath fill='%23FFD400' d='M32 8l6.5 18.5H58l-15.5 11.4 6 18.6L32 45.2 15.5 56.5l6-18.6L6 26.5h19.5z'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="/starorskip/styles.css">
+</head>
+<body>
+  <div class="wrap">
+    <p class="crumb"><a href="/starorskip/">Star or Skip</a> · Proof</p>
+    <header>
+      <div class="mark"><svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <path fill="#FFD400" d="M32 4l7.4 21.2H62L43.3 38.4 50.8 60 32 47.6 13.2 60l7.5-21.6L2 25.2h22.6z"/>
+</svg></div>
+      <p class="wordmark"><a href="/starorskip/">Star or Skip</a></p>
+      <p class="tag">The receipts for this review.</p>
+    </header>
+    <div class="hero-top">
+      <span class="badge star">STAR IT</span>
+      <span class="meta">Episode 31</span>
+    </div>
+    <h1 class="repo">HandBrake</h1>
+    <p class="slug"><a href="https://github.com/HandBrake/HandBrake" rel="noopener noreferrer">HandBrake/HandBrake</a></p>
+    <p class="statline">Stars at test time: Not recorded</p>
+    <p class="reason missing">Not recorded.</p>
+    <div class="links"><a class="btn" href="https://github.com/HandBrake/HandBrake" rel="noopener noreferrer">GitHub</a><a class="btn" href="https://youtube.com/shorts/_WBqDKcqYk8" rel="noopener noreferrer">YouTube Short</a><span class="btn" style="opacity:.5;cursor:default">Instagram Reel: Not recorded</span><a class="btn" href="/starorskip/">All reviews</a></div>
+
+    <section>
+      <h2>What it claims</h2>
+      <div class="card"><p class="missing">Not recorded.</p></div>
+    </section>
+
+    <section>
+      <h2>What we tested and how</h2>
+      <div class="card"><p class="missing">Not recorded.</p></div>
+    </section>
+
+    <section>
+      <h2>Raw results</h2>
+      <div class="card"><p><strong>Run facts (full record)</strong></p><pre>ep31 HandBrake/HandBrake — facts (every on-screen number from public/demo/ep31/run-log-2026-12-02.txt)
+- Repo: github.com/HandBrake/HandBrake, 25,216 stars (API 2026-12-02; page shows 25.2k). Free video converter (handbrake.fr).
+- Input: Pexels #1409899 4K drone clip, 21.1 s, 3840x2160, 56.8 MB.
+- Gmail personal-account attachment limit: 25 MB (Gmail Help 6584, Dec 2 2026).
+- One command, built-in preset &quot;Social 25 MB 30 Seconds 1080p60&quot;: real 39.123 s -&gt; 15.8 MB, 1920x1080. 72% smaller.
+- Catch: picture shrinks 4K -&gt; 1080p; longer presets: 1 min 720p, 2 min 540p, 5 min 360p (preset list on camera).
+- Measured pair (STYLE-V3 §12): &quot;56.8 MB → 15.8 MB&quot;.
+- Verdict: STAR IT.</pre><p><strong>run-log-2026-12-02.txt</strong></p><pre>ep31 HandBrake (HandBrake/HandBrake) — run log. Box: Debian 13, 8 vCPU, CPU only, shared (load ~30). HandBrakeCLI 1.9.2 (apt handbrake-cli 1.9.2+ds1-1).
+Wed Dec 2 2026, CT.
+Test clip: Pexels video #1409899 (ocean waves from a drone, Pexels free license), downloaded 11:2x AM CT as drone-4k.mp4:
+  56,807,332 bytes (56.8 MB), H.264 3840x2160 25 fps, 21.12 s, md5 84464cabd24fdc3eba9e23440cd1ea4a.
+Context: Gmail Help (support.google.com/mail/answer/6584, captured 11:3x AM CT): &quot;For personal Gmail accounts, the limit is 25 MB.&quot; (receipts/gmail-help-6584-2026-12-02.png)
+Dry run 11:28 AM CT: preset &quot;Social 25 MB 30 Seconds 1080p60&quot; -&gt; 15,765,064 B, 1920x1080, 37 s wall (2-pass, 6000 kbps) (receipts/handbrake-dryrun.log).
+On camera ~11:30 AM CT (receipts/run-capture.mp4, run-last.png):
+  $ mb drone-4k.mp4            -&gt; drone-4k.mp4  56.8 MB  3840x2160  21.1 s
+  $ time HandBrakeCLI -i drone-4k.mp4 -o drone-email.mp4 -Z &quot;Social 25 MB 30 Seconds 1080p60&quot; 2&gt;/dev/null   -&gt; real 39.123s
+  $ mb drone-email.mp4         -&gt; drone-email.mp4  15.8 MB  1920x1080  21.1 s   (15,765,588 B, md5 0c848f11...)
+  Size: 56.8 MB -&gt; 15.8 MB = 72.2% smaller; fits under Gmail&#39;s 25 MB.
+Preset list (on camera, receipts/presets-capture.mp4): Social 25 MB 30 Seconds 1080p60 / 1 Minute 720p60 / 2 Minutes 540p60 / 5 Minutes 360p60.
+Quality: SSIM vs the original scaled to 1080p (ffmpeg ssim): on-camera output Y 0.9619, All 0.9708 (receipts/ssim-oncamera.txt).
+GitHub API 2026-12-02: 25,216 stars.</pre><p><strong>Downloadable receipts</strong></p><div class="files"><a class="btn" href="data/run-facts.txt">run-facts.txt</a><a class="btn" href="data/run-log-2026-12-02.txt">run-log-2026-12-02.txt</a></div></div>
+    </section>
+
+    <section>
+      <h2>Screenshots</h2>
+      <div class="card"><p class="missing">Not recorded.</p></div>
+    </section>
+
+    <section>
+      <h2>Test date</h2>
+      <div class="card"><p>Not recorded</p></div>
+    </section>
+
+    <footer>
+      <p>Star or Skip · honest verdicts on GitHub repos</p>
+      <p><a href="https://www.youtube.com/@starorskip" rel="noopener noreferrer">YouTube @starorskip</a>
+         · <a href="https://www.instagram.com/starorskip.repos/" rel="noopener noreferrer">Instagram @starorskip.repos</a></p>
+      <p>Updated Dec 4, 2026. No analytics or trackers.</p>
+    </footer>
+  </div>
+</body>
+</html>
