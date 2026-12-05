@@ -1,0 +1,8 @@
+ep31 HandBrake/HandBrake — facts (every on-screen number from public/demo/ep31/run-log-2026-12-02.txt)
+- Repo: github.com/HandBrake/HandBrake, 25,216 stars (API 2026-12-02; page shows 25.2k). Free video converter (handbrake.fr).
+- Input: Pexels #1409899 4K drone clip, 21.1 s, 3840x2160, 56.8 MB.
+- Gmail personal-account attachment limit: 25 MB (Gmail Help 6584, Dec 2 2026).
+- One command, built-in preset "Social 25 MB 30 Seconds 1080p60": real 39.123 s -> 15.8 MB, 1920x1080. 72% smaller.
+- Catch: picture shrinks 4K -> 1080p; longer presets: 1 min 720p, 2 min 540p, 5 min 360p (preset list on camera).
+- Measured pair (STYLE-V3 §12): "56.8 MB → 15.8 MB".
+- Verdict: STAR IT.

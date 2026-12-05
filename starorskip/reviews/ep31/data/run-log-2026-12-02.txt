@@ -1,0 +1,14 @@
+ep31 HandBrake (HandBrake/HandBrake) — run log. Box: Debian 13, 8 vCPU, CPU only, shared (load ~30). HandBrakeCLI 1.9.2 (apt handbrake-cli 1.9.2+ds1-1).
+Wed Dec 2 2026, CT.
+Test clip: Pexels video #1409899 (ocean waves from a drone, Pexels free license), downloaded 11:2x AM CT as drone-4k.mp4:
+  56,807,332 bytes (56.8 MB), H.264 3840x2160 25 fps, 21.12 s, md5 84464cabd24fdc3eba9e23440cd1ea4a.
+Context: Gmail Help (support.google.com/mail/answer/6584, captured 11:3x AM CT): "For personal Gmail accounts, the limit is 25 MB." (receipts/gmail-help-6584-2026-12-02.png)
+Dry run 11:28 AM CT: preset "Social 25 MB 30 Seconds 1080p60" -> 15,765,064 B, 1920x1080, 37 s wall (2-pass, 6000 kbps) (receipts/handbrake-dryrun.log).
+On camera ~11:30 AM CT (receipts/run-capture.mp4, run-last.png):
+  $ mb drone-4k.mp4            -> drone-4k.mp4  56.8 MB  3840x2160  21.1 s
+  $ time HandBrakeCLI -i drone-4k.mp4 -o drone-email.mp4 -Z "Social 25 MB 30 Seconds 1080p60" 2>/dev/null   -> real 39.123s
+  $ mb drone-email.mp4         -> drone-email.mp4  15.8 MB  1920x1080  21.1 s   (15,765,588 B, md5 0c848f11...)
+  Size: 56.8 MB -> 15.8 MB = 72.2% smaller; fits under Gmail's 25 MB.
+Preset list (on camera, receipts/presets-capture.mp4): Social 25 MB 30 Seconds 1080p60 / 1 Minute 720p60 / 2 Minutes 540p60 / 5 Minutes 360p60.
+Quality: SSIM vs the original scaled to 1080p (ffmpeg ssim): on-camera output Y 0.9619, All 0.9708 (receipts/ssim-oncamera.txt).
+GitHub API 2026-12-02: 25,216 stars.
