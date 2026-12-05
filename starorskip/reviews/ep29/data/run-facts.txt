@@ -1,0 +1,10 @@
+# ep29 WyattBlue/auto-editor — run on the box 2026-11-30 ~11:35-11:49 AM CT (America/Chicago). Full log: public/demo/ep29/run-log-2026-11-30.txt
+Repo: https://github.com/WyattBlue/auto-editor — 6,254 stars, Unlicense (GitHub API re-checked 2026-12-01 11:17 AM CT; was 6,237 on 2026-11-30). auto-editor 31.11.0 from PyPI (venv /var/tmp/sos/ae/venv).
+Test input: Wikimedia Commons "Prof Walter Lewin Angular Momentum.ogv" (CC BY 3.0, 400x300, 8:18). auto-editor's bundled decoder has no Theora, so it was converted first: ffmpeg -i lewin.ogv -c:v libx264 -crf 18 -c:a aac lecture.mp4 -> 8:21.7 (501.7 s).
+Run (on camera 11:49 AM CT): time auto-editor lecture.mp4 -> "Finished. took 37.07 seconds", real 37.103 s. lecture.mp4 8:21.7 -> lecture_ALTERED.mp4 6:21.2 (381.2 s).
+Cut: 2:00.5 of 8:21.7 (24.0%); 152 kept clips (median 1.74 s, avg 2.51 s) per --stats. Default margin 0.2 s.
+Fix/tip run: auto-editor lecture.mp4 --margin 0.5s -> 7:30.2 (450.2 s), 74 clips.
+Catch (frame-grabbed cut spans): the longest cuts (84.0-87.2 s, 431.1-433.6 s, 377.0-379.3 s, 118.1-120.3 s) are moments where Lewin silently writes on the blackboard, so the board jumps ahead. It edits by loudness only.
+Timeline graphic (src/sv3/ep29r/tl.json): real peak amplitude of lecture.mp4 60-120 s per 0.25 s + auto-editor's own cut spans in that minute (26 spans, 21.2 s cut).
+Incumbent: descript.com/pricing captured 2026-11-30 ~11:44 AM CT (Monthly toggle): Hobbyist $24 per person/month; card lists "AI tools including Studio Sound, Remove Filler Words, Create Clips". VO says "Descript's paid plan with AI cleanup tools is $24 a month". We do not claim which plan includes silence removal.
+VO: Speko Inworld inworld-tts-2 voice Alex, one take (public/v4/ep29/vo.wav, raw /var/tmp/sos/vo29/raw.bin), no splices.

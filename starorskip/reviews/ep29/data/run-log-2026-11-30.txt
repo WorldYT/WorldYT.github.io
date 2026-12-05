@@ -1,0 +1,61 @@
+# ep29 WyattBlue/auto-editor — dry run on the box 2026-11-30 11:35 CST
+Clip: Wikimedia Commons 'Prof Walter Lewin Angular Momentum.ogv' (CC BY 3.0, 400x300, 8:18), downloaded 2026-11-30
+31.11.0
+codec_name=theora|width=400|height=300
+codec_name=vorbis
+duration=498.265374|size=34507451
+$ time auto-editor lewin.ogv
+
+real	0m1.044s
+user	0m0.211s
+sys	0m0.016s
+lewin_ALTERED.mp4: No such file or directory
+$ auto-editor lewin.ogv --margin 0.5s (tip)
+
+real	0m0.021s
+user	0m0.006s
+sys	0m0.000s
+lewin_m05.mp4: No such file or directory
+length:
+ - input:     0:08:18.53  (7478) 100.0% 
+ - output:    0:07:42.00  (6930) 92.67% 
+ - diff:     -0:00:36.53  (-548) -7.33% 
+clips:
+ - amount:    54
+ - smallest:  0:00:01.47  (22)  
+
+## 11:41 CST auto-editor's bundled decoder has no Theora ('Decoder not found: theora'), so the .ogv was first converted to a normal MP4: ffmpeg -i lewin.ogv -c:v libx264 -crf 18 -c:a aac lecture.mp4
+duration=501.713991|size=36244290
+$ time auto-editor lecture.mp4
+
+real	0m36.866s
+user	0m36.413s
+sys	0m0.528s
+duration=381.208054|size=17263527
+length:
+ - input:     0:08:21.74  (7476) 100.0% 
+ - output:    0:06:21.21  (5680) 75.98% 
+ - diff:     -0:02:00.54  (-1796) -24.02%
+clips:
+ - amount:    152
+ - smallest:  0:00:00.47  (7)   
+ - largest:   0:00:09.60  (143) 
+ - median:    0:00:01.74  (26.00)
+ - average:   0:00:02.51  (37.37)
+cuts:
+$ time auto-editor lecture.mp4 --margin 0.5s
+
+real	0m39.960s
+user	0m41.448s
+sys	0m0.384s
+duration=450.201342
+
+## ON CAMERA 11:49 CST (xterm on Xvfb, x11grab 900x750@30, capture public/demo/ep29/capture.sh; frames run/, done/, term-final.png)
+$ time auto-editor lecture.mp4 -> "Finished. took 37.07 seconds (0:00:37)", real 37.103s
+$ dur lecture.mp4 lecture_ALTERED.mp4 -> lecture.mp4 8:21.7 ; lecture_ALTERED.mp4 6:21.2
+Cut: 2:00.5 of 8:21.7 (24.0%), 152 kept clips (median 1.74 s, avg 2.51 s) per --stats. Default margin 0.2s.
+Tip run: --margin 0.5s -> 7:30.2 output (450.2 s), 74 clips (fewer, smoother cuts; keeps more).
+Catch, checked by frame-grabbing the cut spans (auto-editor -ex v1 timeline, 153 cut spans totalling ~117 s at 14.9 fps timebase): the longest cuts (84.0-87.2 s, 431.1-433.6 s, 377.0-379.3 s, 118.1-120.3 s) are moments where Lewin is silently writing on the blackboard, so the board jumps ahead (it edits by loudness only; it can't tell a dead pause from a silent moment that matters).
+Also: auto-editor's bundled decoder has no Theora, so .ogv input needs converting first.
+Incumbent: descript.com/pricing captured 2026-11-30 ~11:44 AM CT (Monthly toggle): Hobbyist $24 per person/month, card lists 'AI tools including Studio Sound, Remove Filler Words, Create Clips'. Feature table lists 'Shorten Word Gaps: Shrink or cut silences & lapses in conversation' (plan availability not readable in our capture, so not claimed).
+Repo: WyattBlue/auto-editor 6,237 stars, Unlicense (GitHub API 2026-11-30 ~11:33 AM CT); auto-editor 31.11.0 from PyPI (wheel, venv).

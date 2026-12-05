@@ -1,0 +1,9 @@
+ep30 xinntao/Real-ESRGAN — facts (every on-screen number comes from public/demo/ep30/run-log-2026-12-01.txt)
+- Repo: github.com/xinntao/Real-ESRGAN, 37,851 stars (API 2026-12-02), BSD-3-Clause, last push Aug 6 2024.
+- Input: Migrant Mother (1936, Dorothea Lange, public domain), 1280x1600 real photo shrunk to 320x400.
+- Output: 320 x 400 px -> 1280 x 1600 px (4x) in 4.4 s on a CPU-only box.
+- pip install realesrgan fails on Python 3.13.5 (KeyError '__version__'); the ready-made ncnn app works after installing mesa-vulkan-drivers.
+- SSIM vs the real full-size photo: plain resize 0.79, Real-ESRGAN (x4plus photo model) 0.74 (default model 0.76) -> lower than plain resize.
+- Topaz Gigapixel: $127/yr (sale; list $149/yr), topazlabs.com pricing, captured Dec 1 2026. Real-ESRGAN: $0.
+- Measured pair (STYLE-V3 §12): "320 px → 1,280 px" + "$127/yr → $0".
+- Verdict: WATCH IT (great for making small pictures look crisp, not for keeping them true).
