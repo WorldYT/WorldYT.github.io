@@ -1,0 +1,7 @@
+== hash check on the on-camera files (Dec 5 2026)
+dog-park: before 7e5369dcfe0d4b0da9601047a8e1f98e after 7e5369dcfe0d4b0da9601047a8e1f98e
+coffee: before 0c10a29f43b781f52773d6130d2c4e70 after 0c10a29f43b781f52773d6130d2c4e70
+backyard: before 6fc86bc6b2ddbe7c5a85096b3399f283 after 6fc86bc6b2ddbe7c5a85096b3399f283
+backup GPS: 30.91221 N, 83.25206 W
+sizes: dog-park.jpg_original 6008357 dog-park.jpg 6004979 
+decoded pixel differences: 0
