@@ -1,0 +1,2 @@
+time=2026-12-05T23:36:54.799-05:00 level=INFO source=routes.go:2574 msg="Listening on 127.0.0.1:11536 (version 0.40.21)"
+time=2026-12-05T23:36:54.897-05:00 level=INFO source=types.go:50 msg="inference compute" id=cpu library=cpu compute="" name=cpu description=cpu libdirs=ollama driver="" pci_id="" type="" total="15.6 GiB" available="5.3 GiB"
