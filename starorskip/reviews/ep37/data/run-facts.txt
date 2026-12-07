@@ -1,0 +1,12 @@
+ep37 ImageOptim/gifski — facts (every on-screen number from the on-camera terminal capture /var/tmp/sos/e37/cap/run.mp4; last frame + sizes copied to deliverables/ep37/receipts/)
+- Repo: github.com/ImageOptim/gifski, 5,729 stars (GitHub API 2026-12-05 ~10:40 PM CT; VO says "5,700"). License: API reports NOASSERTION; the LICENSE file is AGPL-3.0 with commercial/alternative licensing offered. Created 2017-11-01, last push 2026-06-16 (CT). Description: "GIF encoder based on libimagequant (pngquant). Squeezes maximum possible quality from the awful GIF format." (VO quotes this.)
+- Tested: gifski 1.34.0 (official release binary, /var/tmp/sos/bin/gifski; it has no video input, so frames go in as PNGs) + ffmpeg on the box, Dec 5 2026 ~10:12 PM CT, terminal 900x750 recorded with x11grab.
+- Input: 5 s clip cut from Big Buck Bunny 720p (Wikimedia Commons, © Blender Foundation, CC BY 3.0), clip.mp4 3,275,015 B. All outputs 480 px wide, 15 fps, 75 frames.
+- Normal GIF: `ffmpeg -i clip.mp4 -vf fps=15,scale=480:-1 plain.gif` -> 1,410,858 B (1.41 MB).
+- gifski: `time gifski --fps 15 -o gifski.gif f/*.png` -> real 1.594 s, 2,669,777 B (2.67 MB) = 1.89× the normal GIF ("almost double").
+- Plain MP4: `ffmpeg -i clip.mp4 -vf fps=15,scale=480:-2 -crf 23 small.mp4` -> 214,014 B (0.21 MB); 2,669,777 / 214,014 = 12.47× smaller ("12 times").
+- "Even sharper": SSIM vs the 15 fps source PNG frames (ffmpeg ssim, yuv444, re-measured 10:43 PM CT): normal GIF 0.533, gifski 0.948, MP4 0.970.
+- Display note: the clips shown playing in the video are 30 fps re-encodes of the same settings (/var/tmp/sos/e37/play30) because 15 fps playback read as stutter in the edit; all quoted sizes are from the 15 fps files above.
+- Measured pair (STYLE-V3 §12): "2.67 MB GIF → 0.21 MB MP4".
+- Verdict: SKIP IT (unless a site only accepts GIFs, then gifski is the best GIF maker).
+VO: Speko Inworld inworld-tts-2 voice Alex, one take, paced with scripts/v2/vo_pace.py, finished with scripts/v3/vo_finish.py. Word timings src/sv3/ep37r/words.json. No music; SFX cues scripts/v3/ep37r_cues.py.
