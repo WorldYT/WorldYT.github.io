@@ -1,0 +1,4 @@
+finance.html  312,293 bytes  92,289 tokens (tiktoken o200k_base)
+finance.md  101,205 bytes  25,491 tokens (tiktoken o200k_base)
+fw4.md  26,764 bytes  8,483 tokens (tiktoken o200k_base)
+fw4.pdf  208,845 bytes; fw4.md lines that are just '.': 481
