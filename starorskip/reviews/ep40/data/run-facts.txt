@@ -1,0 +1,13 @@
+ep40 restic/restic — facts (every on-screen number from the on-camera terminal captures /var/tmp/sos/e40/cap/run.mp4 + two.mp4; last frames + re-listed sizes in deliverables/ep40/receipts/)
+- Repo: github.com/restic/restic, 37,791 stars (GitHub API 2026-12-07 ~10:25 PM CT; VO says "37,800", screen "37.8K"). License BSD-2-Clause. Created 2014-04-27. Latest release v0.20.0 (2026-11-19). Description: "Fast, secure, efficient backup program".
+- Tested: restic 0.20.0 official linux/amd64 release binary on this box, Dec 7 2026 ~10:30 PM CT, terminal 900x750 recorded with x11grab. mb = du -sb printed in decimal MB.
+- Folder my-files: 15 real files, 24,865,489 B = 24.9 MB: 3 Wikimedia Commons photos (backyard, coffee, dog-park; reused from ep36), 5 s Big Buck Bunny clip (© Blender Foundation, CC BY 3.0), 8 browser screenshots (from ep38), IRS Form W-4 2026 PDF + Wikipedia "Personal finance" HTML (from ep39), notes.txt.
+- `restic init` printed: "Please note that knowledge of your password is required to access the repository. Losing your password means that your data is irrecoverably lost."
+- `for d in 1..7; do date >> my-files/notes.txt; restic backup -q my-files; done` -> `restic snapshots` = 7 snapshots (22:30:02–22:30:07 CST).
+- Backup repo: 24,472,982 B = 24.5 MB (smaller than the 24.9 MB folder: dedup + zstd compression; restic stats raw-data: 23.734 MiB uncompressed -> 23.329 MiB).
+- 7 plain copies (`cp -r my-files copies/day$d`): 174,058,423 B = 174.1 MB = 7.1x the restic repo.
+- `restic restore latest --target restored` -> "Restored 19 files/dirs (23.714 MiB)"; `diff -r my-files restored/.../my-files` -> no output, exit 0 (identical).
+- `RESTIC_PASSWORD=oops restic snapshots` -> "Fatal: wrong password or no key found".
+- Measured pair (STYLE-V3 §12): "174.1 MB → 24.5 MB".
+- Verdict: STAR IT (free, encrypted, 7 backups for the price of 1; catch = no password recovery).
+VO: Speko Inworld inworld-tts-2 voice Alex, one take, paced with scripts/v2/vo_pace.py, finished with scripts/v3/vo_finish.py. whisper transcribed the verdict as "Start it"; word list corrected to "STAR IT" — the spoken verdict should be checked by ear in videoReview. Word timings src/sv3/ep40r/words.json. No music; SFX cues scripts/v3/ep40r_cues.py.

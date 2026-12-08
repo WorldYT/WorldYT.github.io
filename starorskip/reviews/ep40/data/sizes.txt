@@ -1,0 +1,47 @@
+# ep40 restic receipts (re-listed 2026-12-07 22:45 CST)
+restic 0.20.0 compiled with go1.27.4 on linux/amd64
+
+## my-files
+total 16
+drwxr-xr-x 2 box box 4096 Dec  7 22:29 docs
+-rw-r--r-- 1 box box  212 Dec  7 22:30 notes.txt
+drwxr-xr-x 2 box box 4096 Dec  7 22:29 photos
+drwxr-xr-x 2 box box 4096 Dec  7 22:29 screenshots
+24865489	my-files
+
+## du -sh / -sb
+24M	my-files
+25M	backup
+167M	copies
+24472982	backup
+174058423	copies
+
+## snapshots
+ID        Time                 Host                   Tags        Paths                          Size
+-----------------------------------------------------------------------------------------------------------
+e735e416  2026-12-07 22:30:02  grok-bot-vm-481105778              /var/tmp/sos/e40/run/my-files  23.713 MiB
+a152be92  2026-12-07 22:30:03  grok-bot-vm-481105778              /var/tmp/sos/e40/run/my-files  23.713 MiB
+5ee5540f  2026-12-07 22:30:04  grok-bot-vm-481105778              /var/tmp/sos/e40/run/my-files  23.713 MiB
+54eb3f4e  2026-12-07 22:30:04  grok-bot-vm-481105778              /var/tmp/sos/e40/run/my-files  23.713 MiB
+76604d6c  2026-12-07 22:30:05  grok-bot-vm-481105778              /var/tmp/sos/e40/run/my-files  23.714 MiB
+2b286389  2026-12-07 22:30:06  grok-bot-vm-481105778              /var/tmp/sos/e40/run/my-files  23.714 MiB
+46bb708e  2026-12-07 22:30:07  grok-bot-vm-481105778              /var/tmp/sos/e40/run/my-files  23.714 MiB
+-----------------------------------------------------------------------------------------------------------
+Timestamps shown in local time
+7 snapshots
+
+## stats raw-data
+scanning...
+[0:00] 100.00%  7 / 7 snapshots, 51 blobs, 23.329 MiB
+Stats in raw-data mode:
+     Snapshots processed:  7
+        Total Blob Count:  51
+ Total Uncompressed Size:  23.734 MiB
+              Total Size:  23.329 MiB
+    Compression Progress:  100.00%
+       Compression Ratio:  1.02x
+Compression Space Saving:  1.70%
+
+## diff -r my-files restored (restored latest)
+my-files
+IDENTICAL (diff exit 0)
