@@ -1,0 +1,12 @@
+ep38 oxipng/oxipng — facts (every on-screen number from the on-camera terminal capture /var/tmp/sos/e38/cap/run.mp4; last frame + sizes copied to deliverables/ep38/receipts/)
+- Repo: github.com/oxipng/oxipng (moved from shssoichiro/oxipng), 4,361 stars (GitHub API 2026-12-07 ~10:05 PM CT; VO says "4,400", GitHub shows "4.4k"). License MIT. Created 2016-01-11, last push 2026-12-04 (CT). Description: "Multithreaded PNG optimizer written in Rust". README: "Oxipng is a multithreaded lossless PNG/APNG compression optimizer."
+- Tested: oxipng 10.2.1 (official release binary oxipng-10.2.1-x86_64-unknown-linux-musl, /var/tmp/sos/bin/oxipng) on this box, Dec 7 2026 ~10:04 PM CT, terminal 900x750 recorded with x11grab. Default level (-o 2), --strip safe.
+- Input: 8 real website screenshots taken with headless Chrome at 1440x900, device scale 2 (2880x1800 PNG), Dec 7 2026 ~10:02 PM CT: Wikipedia "Portable Network Graphics", github.com/shssoichiro/oxipng, Wikipedia "Lossless compression", python.org, MDN "Image file type and format guide", ffmpeg.org, news.ycombinator.com, debian.org.
+- tot helper (python os.path.getsize, MB = 1e6 B): before 8 PNGs 5.19 MB (5,190,060 B); after 4.34 MB (4,342,404 B). oxipng summary: Total saved 828 KiB (16.33%). `time` real 2.569 s.
+- Pixel check: pixdiff = ImageMagick `compare -metric AE` on every original/optimized pair, summed: "pixels changed: 0".
+- Per file (receipts/sizes.txt): shot-1 Wikipedia PNG 804,237 -> 652,000 (-18.9%); shot-2 GitHub 266,103 -> 209,286 (-21.4%); shot-3 Wikipedia Lossless 624,877 -> 438,087 (-29.9%, VO "up to 30%"); shot-4 python.org 367,172 -> 298,385 (-18.7%); shot-5 MDN 393,062 -> 306,048 (-22.1%); shot-6 ffmpeg.org 177,168 -> 139,535 (-21.2%); shot-7 Hacker News 529,336 -> 388,769 (-26.6%); shot-8 debian.org (photos) 2,028,105 -> 1,910,294 (-5.8%, VO "6%").
+- pngquant reference (ep20 run-facts): one 2880x1800 screenshot 1,149,566 -> 433,023 B (-62%), lossy (256 colours).
+- Display note: the "One command" shot plays the terminal capture at 2x speed (labelled on screen); the 2.6 s figure is from `time`.
+- Measured pair (STYLE-V3 §12): "5.19 MB → 4.34 MB" (+ "0 pixels changed").
+- Verdict: STAR IT (free, lossless, one command; catch: photo-heavy PNGs barely shrink, lossy pngquant cuts far more).
+VO: Speko Inworld inworld-tts-2 voice Alex, one take, paced with scripts/v2/vo_pace.py, finished with scripts/v3/vo_finish.py. Word timings src/sv3/ep38r/words.json. No music; SFX cues scripts/v3/ep38r_cues.py.
