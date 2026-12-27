@@ -1,0 +1,62 @@
+{
+  "test_date": "2026-12-27 America/Chicago",
+  "repo": {
+    "repo": "excalidraw/excalidraw",
+    "stars": 138197,
+    "license": "MIT",
+    "language": "TypeScript",
+    "archived": false,
+    "description": "Virtual whiteboard for sketching hand-drawn like diagrams",
+    "homepage": "https://excalidraw.com",
+    "pushed": "2026-12-27T17:06:33Z",
+    "fetched": "2026-12-27T14:44:10.439922-06:00"
+  },
+  "version": "@excalidraw/excalidraw 0.18.1",
+  "method": "Served the official Excalidraw npm package locally and recorded drawing, moving, undoing and exporting a diagram in Chrome.",
+  "results": {
+    "external": [],
+    "exported": true,
+    "elements": [
+      {
+        "type": "text",
+        "text": "My video workflow"
+      },
+      {
+        "type": "rectangle",
+        "text": null
+      },
+      {
+        "type": "text",
+        "text": "1. Idea"
+      },
+      {
+        "type": "arrow",
+        "text": null
+      },
+      {
+        "type": "rectangle",
+        "text": null
+      },
+      {
+        "type": "text",
+        "text": "2. Record"
+      },
+      {
+        "type": "arrow",
+        "text": null
+      },
+      {
+        "type": "rectangle",
+        "text": null
+      },
+      {
+        "type": "text",
+        "text": "3. Publish"
+      }
+    ]
+  },
+  "not_tested": [
+    "Real-time collaboration",
+    "Hosted Excalidraw+ plans"
+  ]
+}

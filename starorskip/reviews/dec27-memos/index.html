@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Memos — Star or Skip proof</title>
+<style>body{font-family:system-ui,sans-serif;max-width:850px;margin:40px auto;padding:0 20px;line-height:1.6;color:#202020;background:#faf8f1}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#eeeae0;padding:18px;border-radius:8px}a{color:#174e78}</style></head>
+<body><p><a href="../../">← Star or Skip repo list</a></p><h1>Memos</h1><p><strong>STAR IT</strong> · Short · Scheduled Dec 29, 2026</p>
+<p>Replaces Evernote, whose free plan is limited to 50 notes. Tested Memos 26.11.3 locally: created a private checklist, filtered notes by tag, and restarted the server; all 6 notes remained. Catch: you host it yourself and handle backups.</p><p><a href="https://github.com/usememos/memos">GitHub repository</a> · <a href="https://youtube.com/shorts/r525YHHLnpI">YouTube Short</a> · <a href="results.json">Test results JSON</a></p>
+<h2>Test record</h2><pre>{
+  &quot;test_date&quot;: &quot;2026-12-27 America/Chicago&quot;,
+  &quot;repo&quot;: {
+    &quot;repo&quot;: &quot;usememos/memos&quot;,
+    &quot;stars&quot;: 65321,
+    &quot;license&quot;: &quot;MIT&quot;,
+    &quot;language&quot;: &quot;Go&quot;,
+    &quot;archived&quot;: false,
+    &quot;description&quot;: &quot;Memos is an open-source, self-hosted note-taking app that brings your everyday thoughts together in a personal timeline. Your data stays yours, and you choose what to keep private or share.&quot;,
+    &quot;homepage&quot;: &quot;https://usememos.com&quot;,
+    &quot;pushed&quot;: &quot;2026-12-26T06:05:03Z&quot;,
+    &quot;fetched&quot;: &quot;2026-12-27T14:44:10.662405-06:00&quot;
+  },
+  &quot;version&quot;: &quot;Memos 26.11.3&quot;,
+  &quot;method&quot;: &quot;Ran official Memos Linux release on 127.0.0.1 with SQLite; created a private checklist in Chrome, filtered by #videos, restarted the server and reloaded.&quot;,
+  &quot;results&quot;: {
+    &quot;external&quot;: [],
+    &quot;persisted&quot;: true
+  },
+  &quot;not_tested&quot;: [
+    &quot;Multi-device sync&quot;,
+    &quot;Public internet hosting&quot;,
+    &quot;Backup restoration&quot;
+  ],
+  &quot;database_notes&quot;: [
+    {
+      &quot;content&quot;: &quot;## Weekend trip packing\n\n- [x] Train tickets\n- [ ] Camera batteries\n- [ ] Rain jacket\n\n#personal&quot;,
+      &quot;visibility&quot;: &quot;PRIVATE&quot;
+    },
+    {
+      &quot;content&quot;: &quot;## Client invoice checklist\n\nSend invoice on Friday.\nInclude project name and due date.\n\n#work&quot;,
+      &quot;visibility&quot;: &quot;PRIVATE&quot;
+    },
+    {
+      &quot;content&quot;: &quot;## Video idea: five keyboard shortcuts\n\nOpen with the shortcut that saves the most time.\n\n#videos&quot;,
+      &quot;visibility&quot;: &quot;PRIVATE&quot;
+    },
+    {
+      &quot;content&quot;: &quot;## Subscription renewal dates\n\n- Cloud storage: January 3\n- Music: January 12\n\n#personal&quot;,
+      &quot;visibility&quot;: &quot;PRIVATE&quot;
+    },
+    {
+      &quot;content&quot;: &quot;## Video idea: home office setup\n\nFilm the desk before and after rearranging.\n\n#videos&quot;,
+      &quot;visibility&quot;: &quot;PRIVATE&quot;
+    },
+    {
+      &quot;content&quot;: &quot;January video plan\n\n- [ ] Write the script\n- [ ] Record the demo\n\n#videos\n&quot;,
+      &quot;visibility&quot;: &quot;PRIVATE&quot;
+    }
+  ]
+}</pre></body></html>

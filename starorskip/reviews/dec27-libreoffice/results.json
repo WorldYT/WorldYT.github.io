@@ -1,0 +1,46 @@
+{
+  "test_date": "2026-12-27 America/Chicago",
+  "repo": {
+    "repo": "LibreOffice/core",
+    "stars": 4850,
+    "license": "GPL-3.0",
+    "language": "C++",
+    "archived": false,
+    "description": "Read-only LibreOffice core repo - no pull request (use gerrit instead https://gerrit.libreoffice.org/) - don't download zip, use https://dev-www.libreoffice.org/bundles/  instead",
+    "homepage": "https://www.libreoffice.org/",
+    "pushed": "2026-12-27T20:39:45Z",
+    "fetched": "2026-12-27T14:44:11.895905-06:00"
+  },
+  "version": "LibreOffice 26.8.3.1",
+  "method": "Opened Proposal.docx, Budget.xlsx and Review.pptx in LibreOffice on an isolated Xvfb display. Edited and saved the document and spreadsheet, presented the slides, then converted each file with libreoffice --headless --convert-to pdf.",
+  "results": [
+    {
+      "input": "Proposal.docx",
+      "output": "Proposal.pdf",
+      "exists": true,
+      "seconds": 0.83,
+      "text": "Freelance project proposal\nWebsite design and launch\n\nProject scope\n Five responsive website pages\n Mobile and desktop testing\n Two rounds of revisions\n\nDelivery\nDraft delivery: Wednesday\nThank you for working with me.\n\f",
+      "log": "convert /var/tmp/sos-dec27/libreoffice/Proposal.docx as a Writer document -> /var/tmp/sos-dec27/libreoffice/pdf/Proposal.pdf using filter : writer_pdf_Export\nOverwriting: /var/tmp/sos-dec27/libreoffice/pdf/Proposal.pdf\n"
+    },
+    {
+      "input": "Budget.xlsx",
+      "output": "Budget.pdf",
+      "exists": true,
+      "seconds": 0.68,
+      "text": "Expense     Amount\n\nRent         $1,200\n\nGroceries     $300\n\nInternet       $70\n\nTransport     $120\n\nSavings       $260\n\nTotal       $1,950\n\f",
+      "log": "convert /var/tmp/sos-dec27/libreoffice/Budget.xlsx as a Calc document -> /var/tmp/sos-dec27/libreoffice/pdf/Budget.pdf using filter : calc_pdf_Export\nOverwriting: /var/tmp/sos-dec27/libreoffice/pdf/Budget.pdf\n"
+    },
+    {
+      "input": "Review.pptx",
+      "output": "Review.pdf",
+      "exists": true,
+      "seconds": 1.15,
+      "text": "01\n\n\n\n\nQuarterly review\n\nThree months of progress\n\f02\n\n\n\n\nWhat we delivered\n\n12 projects completed\n98% of clients returned\n\f03\n\n\n\n\nNext quarter\n\nLaunch the new website\nExpand to two new services\n\f",
+      "log": "convert /var/tmp/sos-dec27/libreoffice/Review.pptx as a Impress document -> /var/tmp/sos-dec27/libreoffice/pdf/Review.pdf using filter : impress_pdf_Export\nOverwriting: /var/tmp/sos-dec27/libreoffice/pdf/Review.pdf\n"
+    }
+  ],
+  "not_tested": [
+    "Complex Microsoft formatting",
+    "Real-time collaboration"
+  ]
+}

@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>LibreOffice — Star or Skip proof</title>
+<style>body{font-family:system-ui,sans-serif;max-width:850px;margin:40px auto;padding:0 20px;line-height:1.6;color:#202020;background:#faf8f1}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#eeeae0;padding:18px;border-radius:8px}a{color:#174e78}</style></head>
+<body><p><a href="../../">← Star or Skip repo list</a></p><h1>LibreOffice</h1><p><strong>STAR IT</strong> · Short · Dec 27, 2026</p>
+<p>Replaces Microsoft 365 Personal ($9.99/mo) for everyday documents, spreadsheets, and slides. Tested LibreOffice 26.8.3.1: edited a Word document, recalculated an Excel budget from $2,000 to $1,950, presented PowerPoint slides, and exported all three to PDF. Catch: complex formatting can shift; no equivalent built-in cloud collaboration.</p><p><a href="https://github.com/LibreOffice/core">GitHub repository</a> · <a href="https://youtube.com/shorts/7XbudfLZAJ4">YouTube Short</a> · <a href="results.json">Test results JSON</a></p>
+<h2>Test record</h2><pre>{
+  &quot;test_date&quot;: &quot;2026-12-27 America/Chicago&quot;,
+  &quot;repo&quot;: {
+    &quot;repo&quot;: &quot;LibreOffice/core&quot;,
+    &quot;stars&quot;: 4850,
+    &quot;license&quot;: &quot;GPL-3.0&quot;,
+    &quot;language&quot;: &quot;C++&quot;,
+    &quot;archived&quot;: false,
+    &quot;description&quot;: &quot;Read-only LibreOffice core repo - no pull request (use gerrit instead https://gerrit.libreoffice.org/) - don&#x27;t download zip, use https://dev-www.libreoffice.org/bundles/  instead&quot;,
+    &quot;homepage&quot;: &quot;https://www.libreoffice.org/&quot;,
+    &quot;pushed&quot;: &quot;2026-12-27T20:39:45Z&quot;,
+    &quot;fetched&quot;: &quot;2026-12-27T14:44:11.895905-06:00&quot;
+  },
+  &quot;version&quot;: &quot;LibreOffice 26.8.3.1&quot;,
+  &quot;method&quot;: &quot;Opened Proposal.docx, Budget.xlsx and Review.pptx in LibreOffice on an isolated Xvfb display. Edited and saved the document and spreadsheet, presented the slides, then converted each file with libreoffice --headless --convert-to pdf.&quot;,
+  &quot;results&quot;: [
+    {
+      &quot;input&quot;: &quot;Proposal.docx&quot;,
+      &quot;output&quot;: &quot;Proposal.pdf&quot;,
+      &quot;exists&quot;: true,
+      &quot;seconds&quot;: 0.83,
+      &quot;text&quot;: &quot;Freelance project proposal\nWebsite design and launch\n\nProject scope\n Five responsive website pages\n Mobile and desktop testing\n Two rounds of revisions\n\nDelivery\nDraft delivery: Wednesday\nThank you for working with me.\n\f&quot;,
+      &quot;log&quot;: &quot;convert /var/tmp/sos-dec27/libreoffice/Proposal.docx as a Writer document -&gt; /var/tmp/sos-dec27/libreoffice/pdf/Proposal.pdf using filter : writer_pdf_Export\nOverwriting: /var/tmp/sos-dec27/libreoffice/pdf/Proposal.pdf\n&quot;
+    },
+    {
+      &quot;input&quot;: &quot;Budget.xlsx&quot;,
+      &quot;output&quot;: &quot;Budget.pdf&quot;,
+      &quot;exists&quot;: true,
+      &quot;seconds&quot;: 0.68,
+      &quot;text&quot;: &quot;Expense     Amount\n\nRent         $1,200\n\nGroceries     $300\n\nInternet       $70\n\nTransport     $120\n\nSavings       $260\n\nTotal       $1,950\n\f&quot;,
+      &quot;log&quot;: &quot;convert /var/tmp/sos-dec27/libreoffice/Budget.xlsx as a Calc document -&gt; /var/tmp/sos-dec27/libreoffice/pdf/Budget.pdf using filter : calc_pdf_Export\nOverwriting: /var/tmp/sos-dec27/libreoffice/pdf/Budget.pdf\n&quot;
+    },
+    {
+      &quot;input&quot;: &quot;Review.pptx&quot;,
+      &quot;output&quot;: &quot;Review.pdf&quot;,
+      &quot;exists&quot;: true,
+      &quot;seconds&quot;: 1.15,
+      &quot;text&quot;: &quot;01\n\n\n\n\nQuarterly review\n\nThree months of progress\n\f02\n\n\n\n\nWhat we delivered\n\n12 projects completed\n98% of clients returned\n\f03\n\n\n\n\nNext quarter\n\nLaunch the new website\nExpand to two new services\n\f&quot;,
+      &quot;log&quot;: &quot;convert /var/tmp/sos-dec27/libreoffice/Review.pptx as a Impress document -&gt; /var/tmp/sos-dec27/libreoffice/pdf/Review.pdf using filter : impress_pdf_Export\nOverwriting: /var/tmp/sos-dec27/libreoffice/pdf/Review.pdf\n&quot;
+    }
+  ],
+  &quot;not_tested&quot;: [
+    &quot;Complex Microsoft formatting&quot;,
+    &quot;Real-time collaboration&quot;
+  ]
+}</pre></body></html>

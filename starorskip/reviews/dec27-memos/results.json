@@ -1,0 +1,51 @@
+{
+  "test_date": "2026-12-27 America/Chicago",
+  "repo": {
+    "repo": "usememos/memos",
+    "stars": 65321,
+    "license": "MIT",
+    "language": "Go",
+    "archived": false,
+    "description": "Memos is an open-source, self-hosted note-taking app that brings your everyday thoughts together in a personal timeline. Your data stays yours, and you choose what to keep private or share.",
+    "homepage": "https://usememos.com",
+    "pushed": "2026-12-26T06:05:03Z",
+    "fetched": "2026-12-27T14:44:10.662405-06:00"
+  },
+  "version": "Memos 26.11.3",
+  "method": "Ran official Memos Linux release on 127.0.0.1 with SQLite; created a private checklist in Chrome, filtered by #videos, restarted the server and reloaded.",
+  "results": {
+    "external": [],
+    "persisted": true
+  },
+  "not_tested": [
+    "Multi-device sync",
+    "Public internet hosting",
+    "Backup restoration"
+  ],
+  "database_notes": [
+    {
+      "content": "## Weekend trip packing\n\n- [x] Train tickets\n- [ ] Camera batteries\n- [ ] Rain jacket\n\n#personal",
+      "visibility": "PRIVATE"
+    },
+    {
+      "content": "## Client invoice checklist\n\nSend invoice on Friday.\nInclude project name and due date.\n\n#work",
+      "visibility": "PRIVATE"
+    },
+    {
+      "content": "## Video idea: five keyboard shortcuts\n\nOpen with the shortcut that saves the most time.\n\n#videos",
+      "visibility": "PRIVATE"
+    },
+    {
+      "content": "## Subscription renewal dates\n\n- Cloud storage: January 3\n- Music: January 12\n\n#personal",
+      "visibility": "PRIVATE"
+    },
+    {
+      "content": "## Video idea: home office setup\n\nFilm the desk before and after rearranging.\n\n#videos",
+      "visibility": "PRIVATE"
+    },
+    {
+      "content": "January video plan\n\n- [ ] Write the script\n- [ ] Record the demo\n\n#videos\n",
+      "visibility": "PRIVATE"
+    }
+  ]
+}
