@@ -1,0 +1,18 @@
+{
+  "test_date": "2026-12-29 America/Chicago",
+  "repo": "localsend/localsend",
+  "stars_checked": 107180,
+  "license": "Apache-2.0",
+  "method": "Ran LocalSend on a laptop and a phone on the same local network. Selected vacation-clip.mp4 (30.7 MB), sent it to My Phone, accepted the incoming request, and confirmed the received file showed Done at 30.7 MB.",
+  "results": {
+    "file": "vacation-clip.mp4",
+    "size_mb": 30.7,
+    "sender": "My Laptop",
+    "receiver": "My Phone",
+    "accepted_on_receiver": true,
+    "status": "Done"
+  },
+  "catch": "Both devices need the same Wi-Fi.",
+  "verdict": "STAR IT",
+  "youtube": "https://youtube.com/shorts/cQEY-glZzAM"
+}

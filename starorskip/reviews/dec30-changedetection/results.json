@@ -1,0 +1,17 @@
+{
+  "test_date": "2026-12-29 America/Chicago",
+  "repo": "dgtlmoon/changedetection.io",
+  "version": "changedetection.io 0.71.5",
+  "stars_checked": 36744,
+  "license": "Apache-2.0",
+  "method": "Ran changedetection.io locally, added a Northline Supply Trail Runner GTX product page priced at $129.00, changed the page price to $89.00, rechecked, and opened the text diff.",
+  "results": {
+    "price_before": "$129.00",
+    "price_after": "$89.00",
+    "diff_showed_old_price_crossed_out": true,
+    "diff_showed_new_price": true
+  },
+  "catch": "You host it yourself, and alerts take a little setup.",
+  "verdict": "STAR IT",
+  "youtube": "https://youtube.com/shorts/skzr7S6cYmQ"
+}
